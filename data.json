@@ -1,5 +1,5 @@
 {
- "updated": "11/30 7:17",
+ "updated": "11/30 10:29",
  "fx": {
   "usdjpy": 159.54,
   "date": "2026-11-27"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,308",
+    "value": "20,622",
     "unit": "円/g",
-    "diff": "+323"
+    "diff": "+666"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "231.88",
+    "value": "243.43",
     "unit": "円/g",
-    "diff": "+4.62"
+    "diff": "+14.96"
    },
    {
     "name": "ビットコイン",
-    "value": "9,458,802",
+    "value": "9,577,823",
     "unit": "円",
-    "diff": "+0.0%"
+    "diff": "+1.5%"
    },
    {
     "name": "日経平均",
-    "value": "58,711",
+    "value": "59,761",
     "unit": "円",
-    "diff": "+2,274"
+    "diff": "+1,117"
    },
    {
     "name": "NYダウ",
@@ -53,6 +53,14 @@
   ]
  },
  "items": [
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "４℃「ホリデーコレクション」流星をストーンと地金のデザインで表現、限定商品も登場",
+   "source": "Oggi.jp",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vVW90VHZyRDR2R1IwZFJ0ektGMXp5M3NVVHYwVF90Y1ZVemEyaUxtTndrd1VBbVl2NWtB?oc=5",
+   "published": "2026-11-30T10:01:18+09:00"
+  },
   {
    "cat": "gen",
    "label": "業界",
@@ -88,10 +96,18 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインは今後どうなる？暴落は終わりか、底値か。7人の専門",
-   "source": "note",
-   "link": "https://note.com/clever_worm4902/n/n6da1a7505e5a",
-   "published": "2026-11-29T20:43:00+09:00"
+   "title": "暗号通貨モーニングニュース：ビットコインマイナーの保有量が",
+   "source": "techflowpost",
+   "link": "https://www.techflowpost.com/ja-JP/article/35774/bitcoin-miner-holdings-hit-new-low-binance-dec-1-hk-stock-trading",
+   "published": "2026-11-30T01:00:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン5万8000ドル台に下落、米ETF資金流出続く",
+   "source": "Chosunbiz",
+   "link": "https://biz.chosun.com/jp/jp-finance/2026/11/30/C2RHZHFYEJBMHG3G42ZC7QTQDA/",
+   "published": "2026-11-30T00:25:00+09:00"
   },
   {
    "cat": "mkt",
@@ -140,22 +156,6 @@
    "source": "Sustainable Japan",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2a1Nsakx2OERvNm0yczlxRUs2Q0hIR3VleExxTEhKQWJicW9nTHZjNG5pVWlOTGFOeGlGTnhqR2tnWEg2RDQyR1VtTFRKRXVrbURQaGtaT0dDVzl2Zl9VYkxaOVpianlIX1RHSFRsNUlyV05FeUHSAXtBVV95cUxNM2VheG9uaERHSFNaUmpUdGVwRjBIWllCWVRBNlpGd01TbTdaeGNGNmNNTy1naDhLakhpeWlZek1YSjJxaWREcTVKaGM3MWplWTg4NkRDdWI3RXlZaDYyMTdoc0IxSl9mQnlKLWZtb1JYTTZLal9SMUh1cXM?oc=5",
    "published": "2026-11-28T10:02:01+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコインがスーパーサイクル確立か、最高値突破なら20万3000ドルも視野に＝アナリスト",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1YMDA3eVBXbGhXQmVYeUlYSG5mVjhpbzNZTEg4RzZ0RHNCdU5vWjk0cVo0VXc4MXM1eFpHSEFYX21ENms?oc=5",
-   "published": "2026-11-28T06:12:41+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "金地金をアプリで購入、ご自宅へ--エクスチェンジャーズ、「XJPY（電子マネー）」で金地金1kgの販売を開始",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBham9tMzNRbGdjeEczMFNSbGlVajd3R3F1WkJSc1RHd2VhZ3ZzcFpLd2g5VnB5aE5ZSFNMNTlHZlRzS2Jjckh5SDN5ZUw1MnpNaE5jRkVPbFBFOEllZE0zRC1qUkliM0RQem9ad2U1dmhnUUIzZ3ZpZg?oc=5",
-   "published": "2026-11-28T02:00:18+09:00"
   },
   {
    "cat": "dc",
@@ -208,6 +208,14 @@
    "published": "2026-11-27T16:41:00+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "金地金をアプリで購入、ご自宅へ——エクスチェンジャーズ、「XJPY（電子マネー）」で金地金1kgの販売を開始",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01WDlwTjg3REtPNlBjVUpCcGJrc0o5RnRLWHc3SEljOVp5bWVSNHUzYTJyY0NJaXZXOHdmdkN4YWhrY2w3aF9CWkFmdWszU3VQOXE0djhISThieGRGWW5lMFU2dFl5YlZidFE?oc=5",
+   "published": "2026-11-27T14:05:30+09:00"
+  },
+  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "「銅線」と「光」の間を埋める第3の接続技術 Point2 Technologyが選んだのはプラスチックだった",
@@ -256,20 +264,20 @@
    "published": "2026-11-26T17:53:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "銅建値200万円割れ 鉛35万1000円 亜鉛62万5000円",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/7465d14f76e910db49186699e181bc2b0a172b32",
-   "published": "2026-11-26T15:10:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GRGZWQ3FtMG5tNUFqd1BObmZsamR1bVFQVHFVNU1IS3lOMndYdXBidTFtaHVXZWVmZzQyX2pZZ1JoaG55WjFfdHhYdWlJbzZCZ080M3UwVVVYZG5zbUhuNDZhLUI0ak1GS0JGa25lTzdGQQ?oc=5",
    "published": "2026-11-26T14:15:04+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅建値200万円割れ 鉛35万1000円 亜鉛62万5000円（日刊産業新聞）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fM3ZPdkluMXlpc2doazhLdk90Q2JjencyMlhUbVRLMDFOWjlhTWU4ZDdldV9MM3hIZlh1ZXhWdWduV2tYMHdmQlJLenlUX0FiRkxZUzRMVGxrQzBURWY2M2RQZmVSem1yeG9WUDVoUzVGX2trU3dHSDZEVFRLN00?oc=5",
+   "published": "2026-11-26T14:09:05+09:00"
   },
   {
    "cat": "law",
@@ -352,14 +360,6 @@
    "link": "https://news.yahoo.co.jp/articles/1c776c859755e13818b04b303fc2e808ebfc5a27",
    "published": "2026-11-25T17:56:00+09:00",
    "dups": 2
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "日本株の買付ランキング、1位は「キオクシア」！ ソフトバンクG、JX金属も上位に",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tUkI1MFZnamlxMENDbVVNNExXY0d2RzVTLVMtUDdST0owNzRUZzZfbG80bEwtUnBKM3o0TW9hdU9RZ1U1eGFIOWp1VERvbFlsblJoRzFuX2JheFpJb082cXBBZ3Q0NnVGd1pVcDRJclpfdFprd1I0QmRYODY?oc=5",
-   "published": "2026-11-25T12:30:12+09:00"
   },
   {
    "cat": "gen",
@@ -451,14 +451,6 @@
    "published": "2026-11-24T10:23:15+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "お買い物ついでに不用品を売却！北千住マルイで「トレファク買取イベント」を12月1日(火)より開催",
-   "source": "朝日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oeWNOaUxGcjhqV3MzRmxZMEd1a2g5X1hURW9BR1NyRmtZbmdSM1hKZ1Vtd2swQWgzcTFaN01mTlRXNGdIb2J6OGxjLVlkcFV2cy1CX1pFdFN3bFk?oc=5",
-   "published": "2026-11-24T10:00:00+09:00"
-  },
-  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "金・銀・銅・コインに米国債まで…エブリシングクラッシュ（中央日報日本語版）",
@@ -505,14 +497,6 @@
    "source": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUnQtQXJVRDBQa3I0clN6d3VodGxFdms0dFF4Znk5bS1qZHZuNzlHblotc19xSnhtZzVMMVRiZVBjbmNBRjBKaEs2eVBWcGNzLW9ra3kzYW1KOWJDSGpMMjZBVEVJb0dKLUlpa3UzbURLVEdlT2Fj?oc=5",
    "published": "2026-11-23T12:21:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "改正廃棄物処理法で導入される「買い取ったスクラップの保管",
-   "source": "note",
-   "link": "https://note.com/tanuki_ce/n/nb97e077fea14",
-   "published": "2026-11-23T10:01:00+09:00"
   },
   {
    "cat": "law",
@@ -720,6 +704,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "デンソーがリサイクルプラで補助輪を開発、多様なプラを適材適所で活用：リサイクルニュース（1/2 ページ）",
+   "source": "MONOist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iRXVocWhDUGhreTZBTzRaMFZhcml4YWZaX1gwTl9EOGlFRjcyVzlXcWNpSjJoQ1FLZmRMZS1MM1c3bUFlclRrTnlsdWFaN0thZWQ3RzlSeV9WRDc1U3o5Y1lMZ3JjZjFpMHZLSzlFMA?oc=5",
+   "published": "2026-10-27T16:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "初開催のフロン管理事例アワード、デンカが最優秀賞: ANAなど5社が優秀賞に",
    "source": "オルタナ",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MMGQ3RDNCNXlxeC1xSUV1WUlMbEZqUjBGako2dU1vNjA1V0FReDBWamFCdTNXOUJha0JGek9SVlk1M2R1bDBTbA?oc=5",
@@ -787,14 +779,6 @@
    "title": "今年は東海道新幹線に関する鉄道古物を数量限定販売！天王寺公園で開催の「駅祭ティング2026」に出店",
    "source": "Digital PR Platform",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5kTmppR1NKZUtMQ2o5TWgzTmJtRXFIb0N6R2lZR1l5WXhDaFN3c0lkcDJldEIteGxEMF9hWWFBZGw5a0E?oc=5",
-   "published": "2026-10-13T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "JR東海 駅祭ティング 東海道新幹線鉄道古物 販売（2026年10月18日）",
-   "source": "Tetsudo.com（鉄道コム）",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YMGQ0UW0teGs3TVZsY3hmRC1RNUF6YXNnYy1nS2dtdEVHWjA4R0VqejNXeVJQZlZEbnBfMjNGa1JXS2h5bk55cy1PUVk?oc=5",
    "published": "2026-10-13T16:00:00+09:00"
   },
   {
@@ -914,11 +898,11 @@
      },
      {
       "dealer": "宝源",
-      "value": 1920,
+      "value": 1950,
       "best": false
      }
     ],
-    "spread": 120,
+    "spread": 90,
     "diff": "0"
    },
    {
@@ -937,11 +921,11 @@
      },
      {
       "dealer": "宝源",
-      "value": 1810,
+      "value": 1840,
       "best": false
      }
     ],
-    "spread": 130,
+    "spread": 100,
     "diff": "0"
    },
    {
@@ -973,31 +957,31 @@
     "cells": [
      {
       "dealer": "宝源",
-      "value": 1710,
+      "value": 1740,
       "best": true
      },
      {
       "dealer": "土金",
-      "value": 1600,
+      "value": 1700,
       "best": false
      }
     ],
-    "spread": 110,
-    "diff": "0"
+    "spread": 40,
+    "diff": "+30"
    },
    {
     "group": "電線",
     "name": "雑線(銅率80%)",
     "cells": [
      {
-      "dealer": "大畑",
-      "value": 1500,
+      "dealer": "宝源",
+      "value": 1520,
       "best": true
      },
      {
-      "dealer": "宝源",
+      "dealer": "大畑",
       "value": 1500,
-      "best": true
+      "best": false
      },
      {
       "dealer": "長澤",
@@ -1005,8 +989,8 @@
       "best": false
      }
     ],
-    "spread": 50,
-    "diff": "0"
+    "spread": 70,
+    "diff": "+20"
    },
    {
     "group": "電線",
@@ -1019,8 +1003,8 @@
      },
      {
       "dealer": "宝源",
-      "value": 1090,
-      "best": false
+      "value": 1100,
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1042,7 +1026,7 @@
      },
      {
       "dealer": "宝源",
-      "value": 850,
+      "value": 860,
       "best": false
      },
      {
@@ -1098,11 +1082,11 @@
      },
      {
       "dealer": "宝源",
-      "value": 900,
+      "value": 920,
       "best": false
      }
     ],
-    "spread": 160,
+    "spread": 140,
     "diff": "0"
    },
    {
@@ -1161,12 +1145,12 @@
       "best": true
      },
      {
-      "dealer": "大畑",
-      "value": 1350,
-      "best": false
+      "dealer": "宝源",
+      "value": 1360,
+      "best": true
      },
      {
-      "dealer": "宝源",
+      "dealer": "大畑",
       "value": 1350,
       "best": false
      },
@@ -1190,11 +1174,11 @@
      },
      {
       "dealer": "宝源",
-      "value": 1220,
+      "value": 1230,
       "best": false
      }
     ],
-    "spread": 40,
+    "spread": 30,
     "diff": "0"
    },
    {
@@ -2200,12 +2184,12 @@
       "best": false
      },
      {
-      "dealer": "大畑",
-      "value": 390,
+      "dealer": "宝源",
+      "value": 400,
       "best": false
      },
      {
-      "dealer": "宝源",
+      "dealer": "大畑",
       "value": 390,
       "best": false
      }
@@ -2229,8 +2213,8 @@
      },
      {
       "dealer": "宝源",
-      "value": 130,
-      "best": false
+      "value": 140,
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -2349,7 +2333,7 @@
      },
      {
       "dealer": "宝源",
-      "value": 190,
+      "value": 200,
       "best": false
      },
      {
@@ -2369,10 +2353,10 @@
   ]
  },
  "weekly": {
-  "title": "銀が1週間で-7.5%",
+  "title": "日経平均が1週間で+5.9%",
   "paragraphs": [
-   "この1週間の相場の動き。銅建値1,980,000（-5.7%）、鉄二級51,000（+0.0%）、金20,308（-3.2%）、銀231.9（-7.5%）、ドル円159.5（+0.3%）、日経平均58,711（+4.0%）、NYダウ50,775（+2.4%）、ビットコイン9,461,795（-2.7%）。",
-   "上がったのは 日経平均（+4.0%）、NYダウ（+2.4%）、ドル円（+0.3%）。下がったのは 銀（-7.5%）、銅建値（-5.7%）、金（-3.2%）。",
+   "この1週間の相場の動き。銅建値1,980,000（-5.7%）、鉄二級51,000（+0.0%）、金20,622（-1.7%）、銀243.4（-2.9%）、ドル円159.5（+0.3%）、日経平均59,776（+5.9%）、NYダウ50,775（+2.4%）、ビットコイン9,576,747（-1.5%）。",
+   "上がったのは 日経平均（+5.9%）、NYダウ（+2.4%）、ドル円（+0.3%）。下がったのは 銅建値（-5.7%）、銀（-2.9%）、金（-1.7%）。",
    "この1週間の法規制の記事。藤沢市のヤード問題、地上波で報道。今こそ「ヤード条例」を｜日本保守党 さとうひろかず（11/27）／アニメ『秘密結社 鷹の爪』とコラボ！フロンの排出阻止を伝える（11/27）／寺社や茶畑 金属盗被害防止へ巡回 掛川署員ら注意喚起（11/27）／【徹底調査】買取店は未経験・知識ゼロからでも開業できる？初心（11/27）／2025年9月施行の金属盗対策法違反、滋賀県内で初摘発 ケーブルカッター隠し持った疑い、2人再逮捕（11/26）",
    "同業の価格差が大きい品目（きょう時点）。CPUセラ長方形(金足)は浜屋60,300円・ケイワイ18,900円で差41,400円、CPUセラ(上)は浜屋60,300円・大畑42,000円で差18,300円、CPU黒は浜屋24,200円・大畑15,000円で差9,200円。"
   ],
@@ -2683,7 +2667,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-09-01",
     "2026-09-02",
     "2026-09-03",
     "2026-09-04",
@@ -2776,7 +2759,6 @@
     "2026-11-30"
    ],
    "v": [
-    12548885,
     12402372,
     12282592,
     12648526,
@@ -2866,7 +2848,7 @@
     9638611,
     9552826,
     9466631,
-    9461795
+    9576747
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -3955,7 +3937,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
    ],
    "v": [
     66311.93,
@@ -4016,7 +3999,8 @@
     58644.63,
     57011.62,
     57499.16,
-    58711.11
+    58711.11,
+    59776.1
    ]
   },
   "東鉄名古屋二級": {
@@ -4400,7 +4384,7 @@
     19956.0,
     20308.0,
     20308.0,
-    20308.0
+    20622.0
    ]
   },
   "銀": {
@@ -4592,7 +4576,7 @@
     228.47,
     231.88,
     231.88,
-    231.88
+    243.43
    ]
   },
   "銅建値": {
@@ -4651,9 +4635,9 @@
  "ai": {
   "lines": [
    "・銅建値1,980,000円（-100,000）、鉄二級51,000円（変わらず）",
-   "・金20,308円（+323）、銀231.88円（+4.62）、ドル円159.54円",
+   "・金20,622円（+666）、銀243.43円（+14.96）、ドル円159.54円",
    "・法規制：藤沢市のヤード問題、地上波で報道。今こそ「ヤード条例」を｜日本保守党…（11/27）"
   ],
-  "at": "11/30 7:18"
+  "at": "11/30 10:29"
  }
 }
