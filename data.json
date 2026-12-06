@@ -1,5 +1,5 @@
 {
- "updated": "12/6 7:29",
+ "updated": "12/6 10:03",
  "fx": {
   "usdjpy": 161.05,
   "date": "2026-12-04"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,013,320",
+    "value": "6,930,049",
     "unit": "円",
-    "diff": "-9.1%"
+    "diff": "-1.9%"
    },
    {
     "name": "日経平均",
@@ -62,14 +62,6 @@
    "published": "2026-12-06T01:57:54+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "Glassnode：ビットコインの今回の下落相場は425日目に達し、史上最長",
-   "source": "techflowpost",
-   "link": "https://www.techflowpost.com/ja-JP/newsletter/148511/glassnode-bitcoin-bear-market-425-days-longest-history",
-   "published": "2026-12-05T22:34:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "廃棄物処理法が変わります【豊橋市 廃プラ問題】",
@@ -87,12 +79,13 @@
    "dups": 1
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン急落、火種と乾いた市場の話",
-   "source": "note",
-   "link": "https://note.com/mirai2056/n/n8b95cd3653a0",
-   "published": "2026-12-05T13:33:00+09:00"
+   "cat": "mkt",
+   "label": "相場",
+   "title": "【新店舗】高価買取おたからやが千葉県成田市の「ウニクス成田」に進出！｜「高価買取おたからやウニクス成田店」2026年1",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BWGJSXzVfeUg5Wk5yLTVfSFNXMnJtMmlMUk5SWmFHdm5VY09ydThlZWtOdnJ5XzlfRWEwVWlkX2plQzJ1LThMZXJ2RkhtQjVsMUZLVDJEanFqczNlM3BBdHZzN0o1M1ZI?oc=5",
+   "published": "2026-12-05T11:30:16+09:00",
+   "dups": 1
   },
   {
    "cat": "btc",
@@ -100,7 +93,16 @@
    "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなど",
    "source": "CoinPost",
    "link": "https://coinpost.jp/?p=750830",
-   "published": "2026-12-05T11:15:00+09:00"
+   "published": "2026-12-05T11:15:00+09:00",
+   "dups": 1
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、投資家の含み損が含み益を4年ぶり逆転－底入れ見えず",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ob1Y4cGk3NnhTMERfdWlkQjM5clh4Z0NJYjh1TEhWWkdnd3R5UG1RcnJtakQ3NkVIS3VlN29mWERmU2NjTzBnT1dHcnZyQkZZdXktVFZlUWpkSERvaDVVUTNwc3BOUE5jR0RwQzhhbW9mamJP?oc=5",
+   "published": "2026-12-05T08:30:00+09:00"
   },
   {
    "cat": "gen",
@@ -109,6 +111,14 @@
    "source": "中日新聞Web",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtSW5sWmhyOWtpMlVZY1pmQWdTTGd4Q3d0aHVUUWxlcm9TeWx1YUVFamxrd3RFN1pRZGJJQUxXRVhOOGFwanVtVEZySE16UDNfR3EtYQ?oc=5",
    "published": "2026-12-04T22:44:36+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "EU、金属スクラップと重要原材料を含む廃棄物の輸出制限を計画",
+   "source": "Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXNId3RHTUZobnd3OW9ac3dENUpRc3NfZnF0d0ZXeG0wSDluZ2dCcHFPRzF2bjJCYUdrMFlmY0dkMnp5TnlRbVdqX243SDB1c2VVUkpPNzc2YmF4TFdpV293eFBsbDgzbTdHMldGMFpvZmczNnJyWlY5bGRWUXhWaGxfWExBNWNnMnk0cmpkLTU3OF80dHktUHA1RQ?oc=5",
+   "published": "2026-12-04T19:55:00+09:00"
   },
   {
    "cat": "dc",
@@ -172,7 +182,8 @@
    "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先・契約書点検",
    "source": "環境ビジネスオンライン",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByRG9xcmhtS0UwclEyUDZleU03YzJKcjh5UDZVbWszR1Etcm5iMDJwZUltbWU3REhER1RGdkNfa21zeTBwV2VHVkJIOVJBTkc0dlpPa1BKZ1FaWkJmME9YMlI3WVdndVNDelA2SVlFaWNxOE9yMmIzcXJydEVkcTA?oc=5",
-   "published": "2026-12-03T15:15:53+09:00"
+   "published": "2026-12-03T15:15:53+09:00",
+   "dups": 1
   },
   {
    "cat": "mkt",
@@ -358,15 +369,14 @@
    "title": "海ごみ回収量 年間１２０トン目標 第６次岡山県廃棄物処理計画素案まとまる",
    "source": "山陽新聞",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSFMxS0ZocVE2X2ZZeDk3VEV6N05ZTVlkdXh0UDJEU2VDT3pUY0hfNHdTT3FxZjE4NzY1WkJHR0hmeEtpQVIwLU9vYWF5ZUFjbnlWQ3cyRC1BVHFWdkVEQUVDdHZtek05bGMyRnNR?oc=5",
-   "published": "2026-12-01T21:22:00+09:00",
-   "dups": 1
+   "published": "2026-12-01T21:22:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
    "title": "【リニューアル OPEN】「買取専科 フォリオ佐野店」が12月1日(火)リニューアル OPENしました！",
    "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NdkN3TGItdW43Snp5RzVjZ19DX1k3RFRMUXA4YjNJb3huakxLX1BGVlFEOVJSYTVtNGhPUVAtdE83ejFpcE9JRm1oUGdFWmdPVkdLRllVVTBGcWlXZWg2RnJtUlkyQ0VV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QdHNUeEFtV0J2QWhHb0NGbnl3TTlicllHVkgzd2ZZU25Bb0Fndmo1ZDRwWG9pTHB0OHVleDdrV1I2dkFxb25ESWkxdFJueG4tOTlYdw?oc=5",
    "published": "2026-12-01T20:51:22+09:00"
   },
   {
@@ -412,6 +422,14 @@
    "dups": 1
   },
   {
+   "cat": "law",
+   "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "時事ドットコム",
+   "link": "https://www.jiji.com/jc/article?k=000001925.000080053&g=prt",
+   "published": "2026-12-01T09:16:00+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "東京／銅・黄銅屑／様子見、商い閑散",
@@ -428,12 +446,12 @@
    "published": "2026-12-01T05:10:00+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
-   "published": "2026-12-01T01:00:00+09:00"
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "JX金属が5,828円→1,979円に急落した3つの理由｜銅価格とAI投資の読み方",
+   "source": "note",
+   "link": "https://note.com/yoppi45557/n/nae448078d903",
+   "published": "2026-11-30T22:10:00+09:00"
   },
   {
    "cat": "mkt",
@@ -623,6 +641,22 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "改正廃棄物処理法で導入される「買い取ったスクラップの保管",
+   "source": "note",
+   "link": "https://note.com/tanuki_ce/n/nb97e077fea14",
+   "published": "2026-11-23T10:01:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "金属盗の多発受け“重点警戒” 沼津署が防犯パトロールなど実施",
+   "source": "静岡新聞DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DT1psb2xESHJhZFlLeHQyUTZmb0V1SVBYMXZYcEhTN2lxWXNXNFJITV9uRUxJbFk3U2dSYkt4UjVFcU1pd0VSdlJwQXotdw?oc=5",
+   "published": "2026-11-21T06:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
@@ -712,6 +746,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "解体現場から出るアルミサッシを水平リサイクルへ 富山で清水建設など５社が実現目指し議論",
+   "source": "環境新聞オンライン",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qOERjSWxKRUJTUTZhRTBoT1AtelN4TmFpQW1COXZNUy1fM29GN0V5cExpdUF6bTlSTkYyNm4yU0g0aWV4VlkybTR5M2J4TkNDVktSNjhTNmc3blREOUM2azlQNkY0R2NMQXhaUml0dXhLbHBLVnpRSEdhOA?oc=5",
+   "published": "2026-11-11T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "廃棄物の「終わり」を「はじまり」に変え、工場から地域の土と水を再生する｜石坂産業──リジェネラティブ・カンパニー・アワード2026",
    "source": "WIRED.jp",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2RLNHNvT0h5Q09sYXE0RnpmUzc3OVVVX2owNWZ3elpjazlsOUZjSzhOVUR1OHRxSDd3UHM4NElLeTJFUjFrZWxtb1N2NUk2X3VyYkRJNF9MMTlSNk5KZ1h4eHYxU01CVFBxZXdRc3hjdGg0UmhZMXJqOEpxNzlHQw?oc=5",
@@ -752,11 +794,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "防カメが捉えた金属盗難の一部始終…狙われる金属 神社の屋根から",
+   "title": "防カメが捉えた金属盗難の一部始終…狙われる金属　神社の屋根から銅板盗む被害も　東海地方で相次ぐ被害",
    "source": "名古屋テレビ【メ～テレ】",
-   "link": "https://www.nagoyatv.com/news/?id=037799",
-   "published": "2026-10-29T18:59:00+09:00",
-   "dups": 1
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yd29XQjJNb0ZlNFJRUl9tYlhnUDlHbXhqaVpwUmVhR1JkcWdSYW9kQlJhYkdXaGhIUFpTTVVzTnBQZm9RUWN0bkhQandQbHRQMXfSAWRBVV95cUxPT0dMbktCRHgzVGNaUnBqMmN4Sm1zeWJpeUV1YWI1ajdTU1lJTWFJeENhNS1pMHpJdU1oRUk2Y1dwZnRJSzFjbzkyYTEya3AxZjVRQW42YzkxTEM0SmxTd1hlcGtY?oc=5",
+   "published": "2026-10-29T16:00:00+09:00"
   },
   {
    "cat": "law",
@@ -825,14 +866,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【環境】産業廃棄物の罰金を8桁へ、工業相がリサイクル工業団地構想 車は全方位で",
-   "source": "バンコク週報",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmQVV0NUR2NDJ4Um42SHNCSk5UZTREc3IyTmllekN2NHZjc1pJWW41Mm5nQmUyTk9nZmNpYmduRFN2dDJpZ2t1SEhvNVZSY01W?oc=5",
-   "published": "2026-10-19T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "経産省・環境省、小型家電リサイクル制度の評価報告書を公表。処理費を払う「逆有償」の取引が依然半数超",
    "source": "Circular Economy Hub",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CaHVFSUxvS05CRlA5MGRxT2l4OFNsV2M3bXJtVlg3Z0dJWmJwUV9HTGdFZ0tHanN2TjRMYTN6Slk5TjZ2MGRXajY1NXhRbGJQaHRyVml2dWxQUjNBN0hmSUtKOXN6T1FGODlRZWVMa3U4RGgzM0E?oc=5",
@@ -869,14 +902,6 @@
    "source": "日本農業新聞",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuc2Y5WXRoQmpwY2lCQ3prSGpZaHNYMTVnbHVBb1I3U0U3SGFiMjh4b3pXTnpKV3J6Umc0bGl1TTRBc0xibms1cHNfVWk2SkllZzFHOU5JQXpJM1U?oc=5",
    "published": "2026-10-09T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【東京都渋谷区】ヴィンテージブランド専門店「NUIR VINTAGE」が買取窓口「買取ぬあ」開始",
-   "source": "STRAIGHT PRESS",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWZHQydXh0NDg5Y3BOc3czR3VZeW5jNU01U25TeUo1WFBFaktaNDJod2JCVFdZdkhrTlo0bDhhOWcxQzdXS1JzMUJrY0pCeUtiNWJN?oc=5",
-   "published": "2026-10-08T16:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2732,7 +2757,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-09-07",
     "2026-09-08",
     "2026-09-09",
     "2026-09-10",
@@ -2825,7 +2849,6 @@
     "2026-12-06"
    ],
    "v": [
-    12548047,
     12166644,
     12038700,
     12020257,
@@ -2915,7 +2938,7 @@
     9457802,
     8510771,
     7291307,
-    7019814
+    6936937
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4691,6 +4714,6 @@
    "・金21,288円（+198）、銀246.51円（-12.32）、ドル円161.05円",
    "・法規制：廃棄物処理法が変わります【豊橋市 廃プラ問題】（12/5）"
   ],
-  "at": "12/6 7:29"
+  "at": "12/6 10:03"
  }
 }
