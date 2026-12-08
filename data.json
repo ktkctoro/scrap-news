@@ -1,5 +1,5 @@
 {
- "updated": "12/8 11:36",
+ "updated": "12/8 13:39",
  "fx": {
   "usdjpy": 160.43,
   "date": "2026-12-07"
@@ -34,15 +34,15 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,603,095",
+    "value": "7,570,683",
     "unit": "円",
-    "diff": "+0.7%"
+    "diff": "-0.6%"
    },
    {
     "name": "日経平均",
-    "value": "59,189",
+    "value": "59,635",
     "unit": "円",
-    "diff": "-1,443"
+    "diff": "-998"
    },
    {
     "name": "NYダウ",
@@ -64,10 +64,10 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "なぜビットコインは暴落したのか？投資家が見落としていた恐ろしい弱点",
-   "source": "ダイヤモンド・オンライン",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KcHFVV3B1ckRYX2ZZMVhVS2p5UjU1X1dqeDNzT3hWazBoaTRWcEswZW13aWtDRmZ1OVAweklBR254cFF5QkN4TVFNcEM0NldUWDU5bDVB?oc=5",
-   "published": "2026-12-08T09:51:42+09:00"
+   "title": "ビットコイン週間22％安、米中間選挙後の値動きは2018年と酷似＝DWF Labsレポート",
+   "source": "CoinPost",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA0OUc0bC1TNkxMeVR5RUlpd2pOLXRLM3dtYl9Lc0k1TUJjT2hmdTI1NWkycG5FaWxZMS1UamN4cnFNWTg?oc=5",
+   "published": "2026-12-08T09:05:53+09:00"
   },
   {
    "cat": "mkt",
@@ -105,10 +105,26 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインの価格が4万8000ドル台に到達し、9週連続の下落で2022年の記録に並んでいます。",
-   "source": "Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVml6VDlZSld3SXE3VnhFc0pxb2JXOWEzdmRINHNBRFUwanBXS0xwSUdVR3RzOGxuSk9YZm1EVUMyMTJkek9pcHhDd2lkeUNzWEJ2eTJLTDRxekhaUVZLal8xc3ZvSDhWLUZWRnRLQWYwbFl6T05vZ1hWWnJleXlkSm8zcGpPb2ZuQVhWRVdDcVZwemhOanU2UHB4SklERmdGbWZfaWxfZjRzQ2hadFEyQ3o3OHBhZUVlUXBJckNLQU9teE5fNkFPNVF1V3Q2NmsxdVE?oc=5",
-   "published": "2026-12-08T07:28:24+09:00"
+   "title": "バイナンス、約34万ビットコインを新アドレスへ 量子リスク露出は週3.7％減",
+   "source": "Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mTzZhalBRNEpaeW9KVWFtdS1SQk45Q295OTJqVllDVUg5dU8wLWg4dm5MZGp2Sk5UQ2pnZGZpdnBCREdjeXBFN1pnVjdZSU5R?oc=5",
+   "published": "2026-12-08T07:30:33+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、4万7000ドル台で底固め｜米国の売りに一服感、ETFは",
+   "source": "CoinOtaku",
+   "link": "https://coinotaku.com/news/articles/258068",
+   "published": "2026-12-08T05:38:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "なぜビットコインは暴落したのか？投資家が見落としていた恐ろしい弱点",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KcHFVV3B1ckRYX2ZZMVhVS2p5UjU1X1dqeDNzT3hWazBoaTRWcEswZW13aWtDRmZ1OVAweklBR254cFF5QkN4TVFNcEM0NldUWDU5bDVB?oc=5",
+   "published": "2026-12-08T05:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -117,22 +133,6 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SbFpndmowQVF4dGI3Z2dBTmotQ3Y5YUFUT2M5NjB1SXhDRUxpNG9rZ25ZNXQzcmlOS3ROd3pFNHZPcWhoYmZBRGpkVzVPNlZEX0E5TVpJSFVyUnlBb0w3X2tpV2t1TjV3YkhiLVdsTzFSRTRhQ19BSXJCLWh3VWc?oc=5",
    "published": "2026-12-08T04:32:13+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "米エンペリー・デジタル、保有ビットコインをすべて売却──借入",
-   "source": "jinacoin",
-   "link": "https://jinacoin.ne.jp/empery-btc-sale-20261208/",
-   "published": "2026-12-08T01:00:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、4万7000ドル台に反発 AIによる暗号脆弱性に警戒",
-   "source": "Chosunbiz",
-   "link": "https://biz.chosun.com/jp/jp-finance/2026/12/08/X7GMYUN6QVFYDPJ5OTHOR6GFQE/",
-   "published": "2026-12-08T00:39:00+09:00"
   },
   {
    "cat": "law",
@@ -151,14 +151,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
    "published": "2026-12-07T20:30:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "gen",
-   "label": "業界",
-   "title": "車から大量の銅線ケーブル 300万円相当を盗んだ疑いで男逮捕",
-   "source": "テレ朝NEWS",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JNU1jdU8tWm1YdzlwdFE0RTN0eFZxNXQ0eFQtaktqQnBWTTEyUUxUUUQ5cG5OeV9tZnlMeksxRHloQUZCbTk5bzJGSkViNGJWY3RsMVcxWE1zR2ItUVFEZWFYQTd4cEVidzZsTTRDRTZJQQ?oc=5",
-   "published": "2026-12-07T18:03:56+09:00"
   },
   {
    "cat": "mkt",
@@ -208,14 +200,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlktV0tfLXRLdXdMaTJrenlscWlpUmppNWJVTGw0b2tzQ2hBb3BCanY4dUZJLWstNWdBOUVSM3RtbWlueC1FYVpsYjNZRHhsR29iQjlZalJmR3d5Z0JrcTRMd0RmVUdHcU9QZkR2WmIxYnMxWlBfWTc3MFJIbEZMUdIBgAFBVV95cUxPTlktV0tfLXRLdXdMaTJrenlscWlpUmppNWJVTGw0b2tzQ2hBb3BCanY4dUZJLWstNWdBOUVSM3RtbWlueC1FYVpsYjNZRHhsR29iQjlZalJmR3d5Z0JrcTRMd0RmVUdHcU9QZkR2WmIxYnMxWlBfWTc3MFJIbEZMUQ?oc=5",
    "published": "2026-12-07T10:00:00+09:00",
    "dups": 2
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "古物営業法違反などの疑い、ブラジル国籍の男2人を再逮捕 群馬県警",
-   "source": "上毛新聞社",
-   "link": "https://www.jomo-news.co.jp/articles/-/1081479",
-   "published": "2026-12-07T07:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -289,14 +273,6 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTGFXOFM2bnBqQzJRc1RzNVFQT094QlRDWDNMWUt6SGhxbWppR1F4eGl0amxrNkwzWGN2QWVVcWZNczM3bHR2YjUzVWhYNjdkV2wxRUo5Y2pHOFA0Y0VV?oc=5",
    "published": "2026-12-05T18:03:28+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン10%下落し5万ドル、イーサは底堅く推移 金・銀はFastラインを試す - ニュースと統計",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkVpeEdncUFuNU5SaWFRZWpZMHdmeUYxOFFTVVBQb3FBOVZPekNiZjgzUDBCM1Z4eWNkZmVGQlFOd2pYYlE0S29vR0x0RzNNUm5qdy04M05odFpoYmpNSXhGUEZXVTFtdVdNZ0RDMDJHSFZFeGNnZ0pFT1Zhd1BEbm4zZTR3NHUzODg0MnlfTDJHd0s2dnhyMXNNM0NIeEZlaEJfNTZ2ZnpFVmJTVTloOGd4ci0?oc=5",
-   "published": "2026-12-05T02:01:42+09:00"
   },
   {
    "cat": "gen",
@@ -392,8 +368,7 @@
    "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先・契約書点検",
    "source": "環境ビジネスオンライン",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByRG9xcmhtS0UwclEyUDZleU03YzJKcjh5UDZVbWszR1Etcm5iMDJwZUltbWU3REhER1RGdkNfa21zeTBwV2VHVkJIOVJBTkc0dlpPa1BKZ1FaWkJmME9YMlI3WVdndVNDelA2SVlFaWNxOE9yMmIzcXJydEVkcTA?oc=5",
-   "published": "2026-12-03T15:15:53+09:00",
-   "dups": 1
+   "published": "2026-12-03T15:15:53+09:00"
   },
   {
    "cat": "mkt",
@@ -484,6 +459,15 @@
    "published": "2026-12-02T17:08:16+09:00"
   },
   {
+   "cat": "law",
+   "label": "法規制",
+   "title": "海ごみ回収量 年間１２０トン目標 第６次岡山県廃棄物処理計画素案まとまる",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OelhfbUw3TGRoZDdWMFVYNFlYdUx4ZXpacTB0SS1hNTliZmE2bmV0MGs0XzhnejNzYWlMZFZucHJxWXVHQS1yaWdwUHZXb0xsMXc?oc=5",
+   "published": "2026-12-02T15:56:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "11月国内企業物価指数・前年同月比は＋6.9％程度を予測、AI投資に不透明感が出て銅など鈍化も、原油高の影響などがタイムラグを伴って国内価格に反映。―日本の主要経済指標予測（2026年12月2日）｜宅森昭吉（景気探検家・エコノミスト）",
@@ -557,15 +541,6 @@
    "published": "2026-12-01T23:42:55+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "海ごみ回収量 年間１２０トン目標 第６次岡山県廃棄物処理計画素案まとまる",
-   "source": "山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSFMxS0ZocVE2X2ZZeDk3VEV6N05ZTVlkdXh0UDJEU2VDT3pUY0hfNHdTT3FxZjE4NzY1WkJHR0hmeEtpQVIwLU9vYWF5ZUFjbnlWQ3cyRC1BVHFWdkVEQUVDdHZtek05bGMyRnNR?oc=5",
-   "published": "2026-12-01T21:22:00+09:00",
-   "dups": 1
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "【鉄鋼市況・形鋼編】東鉄名古屋スクラップ500円下げ・SUS304系も",
@@ -616,18 +591,18 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VWlEY1NrakJzVUhZaHMwbE10ZFZLcmJZNUhvSTYxVzdwanJGUk1ZVlMyYUVCRnIyZlItdGpiOXBoT3ptdUc4SlNVNTh3SG8yT1JCYW12NmFyTmJQX2VWX0lZNEZhcHZXZ3c?oc=5",
+   "title": "2025年9月施行の金属盗対策法違反、滋賀県内で初摘発 ケーブルカッター隠し持った疑い、2人再逮捕",
+   "source": "中日新聞Web",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Md1BYS1pGMXhWTlNnVzVlOFRHcmVCOWhITGY3TFdZbW1XY1dCemlad05tN2NtM2N3aVBjSnhESTh2QmE1Z0pqR2RZR0JVSUNJODJaSQ?oc=5",
    "published": "2026-11-26T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2025年9月施行の金属盗対策法違反、滋賀県内で初摘発 ケーブル",
-   "source": "中日新聞Web",
-   "link": "https://www.chunichi.co.jp/article/1345147",
-   "published": "2026-11-26T11:13:00+09:00"
+   "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VWlEY1NrakJzVUhZaHMwbE10ZFZLcmJZNUhvSTYxVzdwanJGUk1ZVlMyYUVCRnIyZlItdGpiOXBoT3ptdUc4SlNVNTh3SG8yT1JCYW12NmFyTmJQX2VWX0lZNEZhcHZXZ3c?oc=5",
+   "published": "2026-11-26T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -668,14 +643,6 @@
    "source": "note",
    "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
    "published": "2026-11-24T11:05:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "「明け方に『バリバリ』と剥がれる音」神社仏閣の銅板の盗難相次ぐ…県警が「一斉金属盗重点警戒」（読売新聞オンライン）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tUm5iVXJMeTVxbTlvMjVtb1lMZU5XMU1ZaDdUckZkWGFaUUxSTHNxYVVvaks0Y25qYnJVT0ZpNnJKcHY3d2oxdjRxcXNYVnpVa1NVcERVLXRsbHdWcG9hOWVIcGs3djNaT0swZjBJSjlQU2FyOXdSUHN4SlVydFU?oc=5",
-   "published": "2026-11-24T10:23:15+09:00"
   },
   {
    "cat": "law",
@@ -2631,7 +2598,7 @@
     51257.32,
     51156.87,
     50760.79,
-    50420.61
+    50420.6
    ]
   },
   "ドル円": {
@@ -2957,7 +2924,7 @@
     7291307,
     6917990,
     7459016,
-    7600951
+    7561450
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4093,7 +4060,7 @@
     61609.9,
     59944.73,
     59623.36,
-    59188.48
+    59640.1
    ]
   },
   "東鉄名古屋二級": {
@@ -4733,6 +4700,6 @@
    "・金21,216円（-324）、銀255.42円（-11.11）、ドル円160.43円",
    "・法規制：【日本】環境省、プラ資源循環実証の3次公募で2件採択。人工芝と油入り…（12/8）"
   ],
-  "at": "12/8 11:36"
+  "at": "12/8 13:39"
  }
 }
