@@ -1,5 +1,5 @@
 {
- "updated": "12/10 14:57",
+ "updated": "12/10 17:22",
  "fx": {
   "usdjpy": 161.19,
   "date": "2026-12-09"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "21,412",
+    "value": "21,219",
     "unit": "円/g",
-    "diff": "+178"
+    "diff": "-15"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "257.62",
+    "value": "241.67",
     "unit": "円/g",
-    "diff": "+4.62"
+    "diff": "-11.33"
    },
    {
     "name": "ビットコイン",
-    "value": "7,828,570",
+    "value": "7,773,654",
     "unit": "円",
-    "diff": "+2.3%"
+    "diff": "+0.3%"
    },
    {
     "name": "日経平均",
-    "value": "59,805",
+    "value": "59,814",
     "unit": "円",
-    "diff": "-140"
+    "diff": "-131"
    },
    {
     "name": "NYダウ",
@@ -53,6 +53,46 @@
   ]
  },
  "items": [
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "JX金属、設備投資27年度1500億円 AIDC需要拡大",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iWmN5bHgzUVVDWF9FX2xLZXRlNndaYWxmVTRudUJOODRySkFCamNWTWcyVDMwVmhFTm9ybkV6QlpfNElwZWd5SC1BdmlpenBrc0s0Rzc2T0s?oc=5",
+   "published": "2026-12-10T17:00:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "お酒買取リンクサス、年末の片づけで出てきた古いブランデーに向けヘネシー・カミュ・マーテル・レミーマルタンの買取価格と売",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15MXBiaXl6R3o0amJMUy1ZUy1sNWxnQjhobUFYVjZpcmY1Zm9qUTdpaGNDSnFCWXFwT0Y5bldTaUYwSGFKaUdlRm1FbUlxV1RqMk1nb1pqU0JiLXc0ZEhUM1pyQzJwX0kx?oc=5",
+   "published": "2026-12-10T16:09:14+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "田中貴金属、2027年1月から店頭で金を売り買いするにも会員登録が必須に。50gの地金を買ってすぐ売るといくら減る？（LIMO）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UWltaWdDTEhRcHhrRkprRU9UZlJNZVpTRS10dC1WMDZubFd6WlpCN05IVTloVGpQTkc4cS1jRXRmbVBGUUpra25mMG5ITVB2eFdYR0F3Vm4xWTFlUk1UQkNKLXdreEhBek05TGdkdUVmeGZIdWRzY1VfdkRTRWM?oc=5",
+   "published": "2026-12-10T16:01:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "金の地金を年末に売るか、年明けに売るか。田中貴金属は2027年1月から店頭の売買も会員登録が必須で、本人確認は原則マイナンバーカード",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OWHVXa21ST1hZNmVKdF8wMGZrMnF3UDNKNTFqY0JJajF4aEVOR085NzdDU1RheGVxdkZRQWliTHliNFVEZDVvSFNCT2s?oc=5",
+   "published": "2026-12-10T16:01:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "リンクサス買取、年末年始の機種変更に向けiPhone 17・iPhone Air・iPhone 16・iPhone 15の買取価格と売る前の準備を案内",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HRG9kM0dGNXVYZ19DU0hhcVF5aWlERVlfUFB3OVRLS0Q5N3prWjVab1ZIUmpKRHg3d3pHSm53dGQ5STJ2NFd6T3AxYnBFb0R6aVlZ?oc=5",
+   "published": "2026-12-10T14:30:00+09:00"
+  },
   {
    "cat": "mkt",
    "label": "相場",
@@ -84,6 +124,22 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZmcxaWtyR0pZQ0hHNTJTSGFHRnBBcXhCcXVHckdjaEN6WVNOcWFPcWMydUFjV2VrQllmQnoyaGNwS3JtUUNPQkt3c0pYNUdUSGNEU1FFVTRiZWhJWWs0WVNrcTZaRS14T3VZa0gxb1NRb0YzTF9OWFBIM0RKazA?oc=5",
    "published": "2026-12-10T10:11:29+09:00"
+  },
+  {
+   "cat": "gen",
+   "label": "業界",
+   "title": "【大紀アルミニウム】 利益急拡大の背景とは？ リサイクル需要が",
+   "source": "note",
+   "link": "https://note.com/apt_hebe8902/n/n6f52c29027de",
+   "published": "2026-12-10T08:14:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "【FOMC通過】ビットコイン5万ドル攻防戦へ。本当の勝負はこれから",
+   "source": "note",
+   "link": "https://note.com/tori_1980/n/n7c588e4541b3",
+   "published": "2026-12-10T08:12:00+09:00"
   },
   {
    "cat": "btc",
@@ -144,14 +200,6 @@
    "dups": 3
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "リミックスポイント、ビットコイン追加購入を決議 上限5億円",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=751590",
-   "published": "2026-12-10T01:50:00+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "コニック C [FB12-081](ブースターパック「リーチ ザ ゴッド」)通販・買取・相場｜スニダン",
@@ -192,14 +240,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdER1T1Ywc1hHVVFEelVIaWxJcVMzWkl5bzdwUl9FbnNjQTFVenhMVzd0TGdoSmtVdkExWGp2czRwVTNuYUEyVHJlWXpEbnByN1NWd1hESnUwb0w3?oc=5",
    "published": "2026-12-09T18:44:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "gen",
-   "label": "業界",
-   "title": "【大紀アルミニウム】 利益急拡大の背景とは？ リサイクル需要が",
-   "source": "note",
-   "link": "https://note.com/apt_hebe8902/n/n6f52c29027de",
-   "published": "2026-12-09T18:15:00+09:00"
   },
   {
    "cat": "mkt",
@@ -260,20 +300,20 @@
    "published": "2026-12-08T14:22:00+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AIデータセンターは銅にも光にも払う 売上・購入約束・工場の増産",
-   "source": "note",
-   "link": "https://note.com/wise_snail6284/n/n6c8492260178",
-   "published": "2026-12-08T14:06:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "【緊急シェア×物販攻略】 古物商を持っていてもアウト",
    "source": "note",
    "link": "https://note.com/poplar_32205/n/nd21200247616",
    "published": "2026-12-08T11:09:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "【現場の言葉】#22 SWCC（5805）の増収312億円で読む「銅価影響",
+   "source": "note",
+   "link": "https://note.com/iqoys/n/n01285a57041e",
+   "published": "2026-12-08T08:21:00+09:00"
   },
   {
    "cat": "mkt",
@@ -425,6 +465,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
+   "source": "選挙ドットコム",
+   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
+   "published": "2026-12-07T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "こっこー東広島リサイクルセンターが全面リニューアル完了、本格稼働体制を整える",
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqT0ZzSFNpeS00UExiYlE3NlhNekM3Z24yNVprYzc0NFhpN1plbDRoRThqdkRwaFVfN2RfYUdKdE9PbW15T3Jn?oc=5",
@@ -459,7 +507,7 @@
    "cat": "dc",
    "label": "AI・DC",
    "title": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTnRXVEN4ejJJcF9mMl9NTmpvVS1ubEFyTFJEME5jeGNFdmF2b3N0SXB0ZGV0RGY0czhtTVVYaFY1b0ZWMHlPcFd0Zmp3Y0MtRTAycDdnZEwtdGc3TVNWSnFuMlR3RmpDbmpFVzY1QThCM3V3S3dR?oc=5",
    "published": "2026-12-04T18:24:47+09:00"
   },
@@ -486,22 +534,6 @@
    "source": "新周南新聞社",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40M0FLS1BTd1VhSHJJX1YzNEtnZGdXRFZxSmlmRFRoZjJKd2lxZHN4X3Z3QjExbFpTRkYyTnJWQkZjajZOMG5PT3B1dXM5YzZ0bnBoSWUtVVhrdGVZTkdSVVgzdmtSRXRCVXFLZmI3MFIwanFRUkE?oc=5",
    "published": "2026-12-04T10:07:46+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "銅建値、5万円上げ JX金属",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MWVDV0sxRW5QSzBDMHlZby1aVFhZbWFpRXRneDlFYlVUUGx6UTIxNUlndHJkWEMyaEluNG5rdUJTSjVOUmRnSkhUVHIyaWh6cVVsZFRFLWQ0ZDllZGVSU0YzZmFUVjNOMlBjRA?oc=5",
-   "published": "2026-12-03T16:05:51+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "BHPとルンディン、アルゼンチンで87億ドルの銅・金鉱山開発を承認",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03NUZqVnNXRVRpelZaR2VuUTlHSVI0NkVQeVlkNlVMNnJGQnJhRE9ONVNsMHJHWW5rV0NYOTJqNHlKN3Zlc00wb1Q0N1B2S1pnV3h5dU5HVmN5ZEZTd0RTTnRqNWtFalFVUGQ3TmVmZjhsOUtMRWZr?oc=5",
-   "published": "2026-12-03T15:57:00+09:00"
   },
   {
    "cat": "law",
@@ -555,18 +587,18 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【リニューアル OPEN】「買取専科 フォリオ佐野店」が12月1日(火)リニューアル OPENしました！",
-   "source": "イザ！",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05OVlFQi1QSUg4STF3YXd0cm9jZ0VpeHpRaVFyTEpCQTRwaWY5ZDlVeVdPR0Z1ZVdFT1hubGNEU2pMU3B5R1BHdHQ2bjZqTnRkR0Q4STZCUWVIemhUSkNKSGdQY3JRMlhvQmJudWFaZzFHSkwxdWo0SUt3?oc=5",
-   "published": "2026-12-01T11:00:01+09:00"
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
-   "published": "2026-12-01T01:00:00+09:00"
+   "title": "【リニューアル OPEN】「買取専科 フォリオ佐野店」が12月1日(火)リニューアル OPENしました！",
+   "source": "イザ！",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05OVlFQi1QSUg4STF3YXd0cm9jZ0VpeHpRaVFyTEpCQTRwaWY5ZDlVeVdPR0Z1ZVdFT1hubGNEU2pMU3B5R1BHdHQ2bjZqTnRkR0Q4STZCUWVIemhUSkNKSGdQY3JRMlhvQmJudWFaZzFHSkwxdWo0SUt3?oc=5",
+   "published": "2026-12-01T11:00:01+09:00"
   },
   {
    "cat": "law",
@@ -643,14 +675,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
-   "source": "note",
-   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
-   "published": "2026-11-24T11:05:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
@@ -695,6 +719,14 @@
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwTmtld2IyaFZfYktRVHpnTExQTXoxM29aZXY2T1ctb1N4TkxkdHgxMGxRZXBOSjVRenRxRXFUOV9fdzV6d2c5Q1lyTUdfX3AxbWVPMzFkRzRkbTlBOU9DMFI3aTV1bEhoUjFpRlBKYWk0MEZnOGpwSk45TQ?oc=5",
    "published": "2026-11-18T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "環境省、廃棄物選別にフィジカルAI導入へ官民コンソーシアム設立。リチウムイオン電池や廃プラの自動選別を想定",
+   "source": "Circular Economy Hub",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cGl5RElUN2FyOGVSODEtZVZhSDRaN3c1RE4xUXN0eGhtU1k4TW5ObEhzbG5iUnB0TlZETHROTXJyaktIUlNjNWN5UlUyMkE4WFlQWWswMUdfT3B5TEt3alZRWTE1UEZ0UFBWaDVXdjc?oc=5",
+   "published": "2026-11-17T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2912,7 +2944,7 @@
     7459016,
     7602576,
     7603188,
-    7838166
+    7774722
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4044,7 +4076,7 @@
     59623.36,
     60012.33,
     59354.99,
-    59796.34
+    59814.04
    ]
   },
   "東鉄名古屋二級": {
@@ -4428,7 +4460,7 @@
     21540.0,
     21216.0,
     21234.0,
-    21412.0
+    21219.0
    ]
   },
   "銀": {
@@ -4620,7 +4652,7 @@
     266.53,
     258.39,
     253.0,
-    257.62
+    241.67
    ]
   },
   "銅建値": {
@@ -4681,9 +4713,9 @@
  "ai": {
   "lines": [
    "・銅建値2,070,000円（+50,000）、鉄二級51,000円（変わらず）",
-   "・金21,412円（+178）、銀257.62円（+4.62）、ドル円161.19円",
+   "・金21,219円（-15）、銀241.67円（-11.33）、ドル円161.19円",
    "・法規制：フロン法点検不要の新冷凍機を1月発売、日立GLS 新冷媒R474Bに…（12/10）"
   ],
-  "at": "12/10 14:57"
+  "at": "12/10 17:22"
  }
 }
