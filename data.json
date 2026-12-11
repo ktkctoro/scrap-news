@@ -1,5 +1,5 @@
 {
- "updated": "12/11 16:48",
+ "updated": "12/11 18:48",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-10"
@@ -22,21 +22,21 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,722",
+    "value": "20,805",
     "unit": "円/g",
-    "diff": "-825"
+    "diff": "-742"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "239.91",
+    "value": "236.06",
     "unit": "円/g",
-    "diff": "-21.01"
+    "diff": "-24.86"
    },
    {
     "name": "ビットコイン",
-    "value": "7,495,906",
+    "value": "7,511,687",
     "unit": "円",
-    "diff": "-4.1%"
+    "diff": "-2.7%"
    },
    {
     "name": "日経平均",
@@ -87,6 +87,14 @@
    "published": "2026-12-11T13:30:21+09:00"
   },
   {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "BTC（ビットコイン）は暗号解読への懸念後退が反発の鍵、主要中銀",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/articles/b92fee4fb6de7d9151e07993a6a4a99ebe8faa6b",
+   "published": "2026-12-11T10:30:00+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "スクラップヤードに全国共通の許可制が導入されます。",
@@ -107,7 +115,7 @@
    "label": "AI・DC",
    "title": "日本のアクティブ光ケーブル（AOC）市場が成長機会を拡大",
    "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ORDZDYWl3MHo1UzEtdWUwc0R1SDFXNE5RRjdFUGZxRExIbEh3eEpjWHJvbWh5OHl5M2xObE8yLWFnMVZIaXAtNVhNY21ZeXgyOWZ2M2tpcWVFTTlfZGdwa2ozQVh3a293SkpWTVphd3A1SXVYVURlNFdZSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZXhYWUMwc1E0M0QycGNidVZzOWdXVnFfUkZuUGhJLXl3ZkpPZkdiaTdCaEdocDNod1ljdW53MmJGZXlvZFIxeE1CN0tJZUlFblEyQ3NPbk42dklxRHI2Q3MwZkMtUVdaZzVrOTVQWHZzeHNZQ1E?oc=5",
    "published": "2026-12-11T09:15:32+09:00"
   },
   {
@@ -119,20 +127,20 @@
    "published": "2026-12-11T08:29:00+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、底打ちモデル8つ中7つが点灯＝NoodlesResearch",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=751658",
-   "published": "2026-12-11T08:03:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す",
    "source": "プラジャーナル",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BU2pTbnpxWTgwcjNUZFUyczJQUEUyTFk4RU5CRWRqenE2WDBsTnJuN193VjlnZENGU3oydFczbTZiem5CeU1HVGVTeTVmOXhsMjU5VGRNbWstRjNseUFzaWdHejRoQQ?oc=5",
    "published": "2026-12-11T08:00:37+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "トウカイテイオー SR★★★ [UA59BT/UPD-1-039](ブースターパック「ウマ娘 プリティーダービー」)通販・買取・相場｜スニダン",
+   "source": "SNKRDUNK",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wYXRTUFJwNGJZM0YtcG5qZXBEWnpoUzUwdnhObUpVV09ibWpOQml4SktRYjBVNXcwbVkzanVHZHdibHBqZTNHMDhsYVk?oc=5",
+   "published": "2026-12-11T06:03:18+09:00"
   },
   {
    "cat": "mkt",
@@ -150,6 +158,14 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaDgtSW51TzlRdzUwSTg5NlI5UDd5bzVybE5YNUtvdkRMVUFXVVVWdlBlRmhZTnByQVRRU19RRU81UTU1cUk5OHZPdFl4LWZra2htMWt4QkpKZG5KQmxlTVBMWDFxcDBhc3N5MWlHbk9fcjdUQk12c0JtLXB2MEU?oc=5",
    "published": "2026-12-11T06:00:00+09:00"
+  },
+  {
+   "cat": "gen",
+   "label": "業界",
+   "title": "平林金属",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nR1BIUkYyY3JTVS1SNXFCbS14aTVXU3YwLTZ1bkpRb0tXLTFoaVl5ZEExYWJXMzNnVUxua19La0NwLVZWQ0s0ZW11QklpdXkyYkhGSF90WFVKY3NpNWkwMw?oc=5",
+   "published": "2026-12-11T05:20:00+09:00"
   },
   {
    "cat": "dc",
@@ -241,14 +257,6 @@
    "published": "2026-12-10T08:14:00+09:00"
   },
   {
-   "cat": "gen",
-   "label": "業界",
-   "title": "宮本工業所 アルミ溶解装置受注好調",
-   "source": "WEB産業新聞",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mSlBQUjhpanZHT18yTWhZZEEyTkNWX0ppdDdZSkNpQWFJR1VyM3M1QTFnQ3NQcnlsRUhLZ2tBa1A4UEhpbjlMMDFBTnRRSktGR3dPLUUtbUN0Qk5XZjdYWjNB?oc=5",
-   "published": "2026-12-10T05:59:00+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "鉄スクラップ輸出入札、3カ月ぶり下落 関東鉄源12月契約",
@@ -256,6 +264,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hMGJnVEFJcnhBYXF2RGNldGlfdEgyZEU0Mk1OLXIway0xOFZoX3BTc2xoeVVwc1NNTm1TNkpFemhBa252ekNGZ3NOVV9lVHhnbDY0dGRIYTM?oc=5",
    "published": "2026-12-10T05:00:00+09:00",
    "dups": 2
+  },
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "ダイレクトアタッチケーブルの主要プレイヤー10社",
+   "source": "pando.life",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90Tl9yMnlkQUI2UjVRejQtRkhYQ3ZrMzE1Q0tiM0ZNeVVOTkZUT2N2bHBkUTFWSGhXa0M1aUIxMERaSVM5VU8xa1pR?oc=5",
+   "published": "2026-12-10T03:53:39+09:00"
   },
   {
    "cat": "dc",
@@ -391,6 +407,14 @@
   {
    "cat": "mkt",
    "label": "相場",
+   "title": "天皇陛下御在位10年記念1万円金貨は1枚「43万800円」（12月7日の金の買取価格で計算）。販売価格の約10.5倍",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Va2RfdS1wRzA3bXVJUm9JOWNXcUNXVS1WbFI2MTJ4eTB4V0ZxMk9JcG4yUzVIN1RtS0JQcF9xck1uOU5tYkgxVlQ1MWE?oc=5",
+   "published": "2026-12-08T04:59:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
    "title": "サイバー不安で金地金に新たな需要、超富裕層が売らずに担保で活用－シティは融資拡大",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V1QxQnFtaGtlVXFvNjN5ZlNYZ2VkazFRYURJU1JUc3dqbmVhSzlZMUJLNkdNdXFkQkJ0b2dMQzY2alBRWkdvRkthTkdBYS1OdzBQOWFOenZfTWU4UzRPbzV1ZFFVNlF1eGpsSnJrSS00aDdkLXI4?oc=5",
@@ -514,6 +538,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
+   "source": "選挙ドットコム",
+   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
+   "published": "2026-12-07T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "こっこー東広島リサイクルセンターが全面リニューアル完了、本格稼働体制を整える",
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqT0ZzSFNpeS00UExiYlE3NlhNekM3Z24yNVprYzc0NFhpN1plbDRoRThqdkRwaFVfN2RfYUdKdE9PbW15T3Jn?oc=5",
@@ -553,14 +585,6 @@
    "published": "2026-12-05T05:00:00+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTnRXVEN4ejJJcF9mMl9NTmpvVS1ubEFyTFJEME5jeGNFdmF2b3N0SXB0ZGV0RGY0czhtTVVYaFY1b0ZWMHlPcFd0Zmp3Y0MtRTAycDdnZEwtdGc3TVNWSnFuMlR3RmpDbmpFVzY1QThCM3V3S3dR?oc=5",
-   "published": "2026-12-04T18:24:47+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "スクラップヤード公害についての院内集会を開催します",
@@ -583,14 +607,6 @@
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
    "published": "2026-12-03T09:22:49+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
-   "source": "環境ビジネスオンライン",
-   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
-   "published": "2026-12-03T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -710,7 +726,7 @@
    "title": "ヤード条例はわたしが掲げる政策のひとつ 藤沢市は「注視」から「行動」へ｜日本保守党 さとうひろかず",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pVXVTOUNwaXU5NzVrZWlqYW1kbVFUQVZKOHFtOHRqemVkSmNBZ1pLUHVMQktQUGw4alJSLUhhbFpmMWRRTXZXSGN6Qkp3dkxXM0MxQzBRZkVkSnpaa3VV?oc=5",
-   "published": "2026-11-24T20:47:57+09:00"
+   "published": "2026-11-24T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2992,7 +3008,7 @@
     7602576,
     7603188,
     8123029,
-    7511638
+    7541828
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4506,7 +4522,7 @@
     21216.0,
     21234.0,
     21219.0,
-    20722.0
+    20805.0
    ]
   },
   "銀": {
@@ -4698,7 +4714,7 @@
     258.39,
     253.0,
     241.67,
-    239.91
+    236.06
    ]
   },
   "銅建値": {
@@ -4759,9 +4775,9 @@
  "ai": {
   "lines": [
    "・銅建値2,070,000円（+50,000）、鉄二級51,000円（変わらず）",
-   "・金20,722円（-825）、銀239.91円（-21.01）、ドル円161.2円",
+   "・金20,805円（-742）、銀236.06円（-24.86）、ドル円161.2円",
    "・法規制：スクラップヤードに全国共通の許可制が導入されます。（12/11）"
   ],
-  "at": "12/11 16:48"
+  "at": "12/11 18:48"
  }
 }
