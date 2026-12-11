@@ -1,5 +1,5 @@
 {
- "updated": "12/11 15:11",
+ "updated": "12/11 16:48",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-10"
@@ -34,15 +34,15 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,520,614",
+    "value": "7,495,906",
     "unit": "円",
     "diff": "-4.1%"
    },
    {
     "name": "日経平均",
-    "value": "57,788",
+    "value": "57,565",
     "unit": "円",
-    "diff": "-1,835"
+    "diff": "-2,059"
    },
    {
     "name": "NYダウ",
@@ -54,12 +54,20 @@
  },
  "items": [
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "JX金属株が一時8.9%安 SMBC日興証券が判断下げ「懸念事項増加」",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JakdTeDFodDF1V0dXMnFLZFBpM0pxTmcyQWhET3N2M3E2X2tURi1uU3MxQS05RnN5elU3eFhwcjBWZDlyUG8tMWJoeFp6RHh1d1VseHVtNWY4UjBGVUlnVE9IVXV4dTN6RjNGTQ?oc=5",
-   "published": "2026-12-11T13:52:46+09:00"
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ゴールドマン、ビットコインのインカム型ETF計画を運用開始前に撤回",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONU54bG8tSXQ2ajVsOGs0SlF5MUhrQzBPMlhRM3B4MlRKQThfM1hXbi12WFgxUUJYNkY2Z2xQRktuRnhOWnhMQlhHS3FwS0l2ZkdjOEpfUE9uaDlGSTdZVHRyVjFPaTctRG9CbERwdDZZREduNjBXR3JHVkJTQjNqUGFuTjdfYVh0aGtqOEs4ZFJvbXRvXzBPSmhrTXZ0WUVqN1IzU0F2WXFuRk5IN3p1NWkwM3RmTkE0S3Mw?oc=5",
+   "published": "2026-12-11T15:06:46+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、5％近く下落し4万6700ドルに AIを巡る懸念でアジアのハイテク株急落",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGdRRlluMHpzM1FtYkZ1QTEtSlNGdkVmQTE2VVZQYWFyaXNDUGRLOUdjbVBCMW1obUpPYnRsVXctT2NsRFBYT0lpTzE0V3Z4eHF6ZkVidWlGdFhmd214RXlVSDUwWC1jVkN0VUZ6SjlhdDMxNklvc1hST0p5eE9ndnhVcVBXZDJIODBDVzBXRHNCcFNpNDNyMU5sUW51dU81eE5EdVVDMFJ1NWVfSUh2WTdBQlhkcXZvRE1V?oc=5",
+   "published": "2026-12-11T14:50:37+09:00"
   },
   {
    "cat": "mkt",
@@ -103,6 +111,22 @@
    "published": "2026-12-11T09:15:32+09:00"
   },
   {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "日本のメタプラネットも売却を視野に、ビットコイン・トレジャ",
+   "source": "Forbes JAPAN",
+   "link": "https://forbesjapan.com/articles/detail/109626",
+   "published": "2026-12-11T08:29:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、底打ちモデル8つ中7つが点灯＝NoodlesResearch",
+   "source": "CoinPost",
+   "link": "https://coinpost.jp/?p=751658",
+   "published": "2026-12-11T08:03:00+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す",
@@ -128,14 +152,6 @@
    "published": "2026-12-11T06:00:00+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン安、香港関連株に逆風 政府の育成産業に試練",
-   "source": "日本経済新聞",
-   "link": "https://www.nikkei.com/article/DGXZQOFL046RQTU6A201C2000000/",
-   "published": "2026-12-11T05:30:00+09:00"
-  },
-  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "BHPが豪州で銅増産に2.4兆円 40年までに倍増、水源確保に課題",
@@ -151,23 +167,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTlJekIwM3ZaRXN3dl9XcWpDNzZvOWU5RXlud0NlTW5pRUxuRklfMUdFcUxDNXZ4THRNSmZrUGM4SUtYS0VvUExpaExVVEdGWC1ldFVIcks4bE91WTA1UnNVVmRHSlI5TVJ3SEhwbEFMVEJJUHVKYldqOXJPMTdRRHU3ZTV5NGYyR21yMy1hdUp3NzdBbDFmeV84Qk91WHJXWEswMldzZzV1dGZXUXNLUEN4a3dHWlRPSTlOVjVB?oc=5",
    "published": "2026-12-11T01:26:14+09:00",
    "dups": 1
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン取引所純流入が約2年ぶり規模、売り圧力に警戒感",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=751604",
-   "published": "2026-12-10T23:30:00+09:00",
-   "dups": 1
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコインのトレーダー なお警戒を緩めず",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzdBcmx1c2NfSXF0dFEtRUx4ck5LZndILUNnZTg3ZzhuZW5XbGIwT1pPa3F0QUlRZFFGS3ZhM0Z6QzJoVHhiWHpMUi05Z2duRkp4M1cxa2s4MnN2LThhNmFOZWpxT2dScmxSVDdrZTNoNGU2bGhQOG45T0dkdzVoeHB6T2JVVUNKVkNGcTFZVklwM0laRFo3bE95TEU?oc=5",
-   "published": "2026-12-10T21:27:17+09:00"
   },
   {
    "cat": "mkt",
@@ -393,7 +392,7 @@
    "cat": "mkt",
    "label": "相場",
    "title": "サイバー不安で金地金に新たな需要、超富裕層が売らずに担保で活用－シティは融資拡大",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V1QxQnFtaGtlVXFvNjN5ZlNYZ2VkazFRYURJU1JUc3dqbmVhSzlZMUJLNkdNdXFkQkJ0b2dMQzY2alBRWkdvRkthTkdBYS1OdzBQOWFOenZfTWU4UzRPbzV1ZFFVNlF1eGpsSnJrSS00aDdkLXI4?oc=5",
    "published": "2026-12-08T02:40:03+09:00"
   },
@@ -422,14 +421,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUkxHZElicW5IR3BVdDZXLUhjcllrRmFrNUl3YS1IM2x2MmMycGdOMEJaSDRhUVdmRHdUckRJaXZVR19uUFNRZEF6SzN3eklQZ051cWRMdGZjMlFqVmNaRkJkZ3BSaGs?oc=5",
    "published": "2026-12-07T20:30:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "三菱マテと日本酸素、銅の3Dプリント事業化へ共同検証 半導体部品用",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRm9xZTduMzM4RWQtZXNZeS1JMks3eU9JbWxpRzdvQmI4U21mMkFIblphVG9pY29vNE5GSGotbG9oVUN6VnlKZXgxT0Ywc1pnYlFNU0hkN0p4ZGNvb2xOWUtPdWFRUk1CSUFpXw?oc=5",
-   "published": "2026-12-07T19:54:13+09:00"
   },
   {
    "cat": "mkt",
@@ -523,14 +514,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
-   "source": "選挙ドットコム",
-   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
-   "published": "2026-12-07T01:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "こっこー東広島リサイクルセンターが全面リニューアル完了、本格稼働体制を整える",
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqT0ZzSFNpeS00UExiYlE3NlhNekM3Z24yNVprYzc0NFhpN1plbDRoRThqdkRwaFVfN2RfYUdKdE9PbW15T3Jn?oc=5",
@@ -580,6 +563,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "スクラップヤード公害についての院内集会を開催します",
+   "source": "note",
+   "link": "https://note.com/no_yard/n/n30af6d1e8fcb",
+   "published": "2026-12-04T13:37:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "【周南】使用済みパネルの適正処理へ 県太陽光パネル資源循環協議会発足",
    "source": "新周南新聞社",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40M0FLS1BTd1VhSHJJX1YzNEtnZGdXRFZxSmlmRFRoZjJKd2lxZHN4X3Z3QjExbFpTRkYyTnJWQkZjajZOMG5PT3B1dXM5YzZ0bnBoSWUtVVhrdGVZTkdSVVgzdmtSRXRCVXFLZmI3MFIwanFRUkE?oc=5",
@@ -596,11 +587,18 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
+   "source": "環境ビジネスオンライン",
+   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
+   "published": "2026-12-03T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "海ごみ回収量 年間１２０トン目標 第６次岡山県廃棄物処理計画素案まとまる",
    "source": "山陽新聞",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jTGxtOEFfc3JDZjhwc1ExMGVsMEIyTWZTeXZjYms1YnNDbjF6X1JGMTJJNkdKU0hTRWRUdm1LLTFpSEFXMW5mbWtjYkRBUE9TX19sbTNJc3luWG1RelVn?oc=5",
-   "published": "2026-12-02T15:56:00+09:00",
-   "dups": 1
+   "published": "2026-12-02T15:56:00+09:00"
   },
   {
    "cat": "law",
@@ -725,26 +723,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "お買い物ついでに不用品を売却！北千住マルイで「トレファク買取イベント」を12月1日(火)より開催",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WUp6UzdVVnhoY3Jtc3RDT0hkX19ZNlI4V2NSR1VDNmdrdUUteVZjQzM4b3R6VzJsZDlRdlRXVzRTZU1sV2RETmRDaWI3blo1a1l5SkhYRy0xOEJxdHA0d1RrX19jaTJFWnc?oc=5",
-   "published": "2026-11-24T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "【独自】静岡県｢金属くず営業条例｣、6月施行後初の違反疑い 買い取り業経営の中国籍男を逮捕",
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tNExmaHQwcTcyZFUzVGRWdHdza19NN1dSYmRaQlNQZE9VSXhZQ0hWZk5KLURnTXVwalRQdGQ1d1A4VHhTUk9Kb3JXQUsxUQ?oc=5",
    "published": "2026-11-24T12:04:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
-   "source": "note",
-   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
-   "published": "2026-11-24T11:05:00+09:00"
   },
   {
    "cat": "law",
@@ -760,14 +742,6 @@
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
-   "published": "2026-11-20T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "TASS2026 台湾最大級サステナ展開催 行政院のCE戦略 台湾政府環境部（環境省に相当）資源循環署副署長 許智倫氏 法改正、広報活動も強化",
-   "source": "WEB産業新聞",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NTlhaaU56M2xVa2NxT1NTeGZybDVjbS1zb2hCV2RsWmlTWlE1UzIzS3JCRHFLZzh6UHczVFd0M3lPY2NTV0pzcnNVU2k5dGFyeWI4RFRzVlRwNTQ5QWRnWWJGdw?oc=5",
    "published": "2026-11-20T17:00:00+09:00"
   },
   {
@@ -882,14 +856,6 @@
    "source": "日テレNEWS NNN",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4S2czUzdXM3BuVk9JaHhtN0gtdUc2M1dGLTU3OG44WTh5QjFZU1lhM3Y0Q2hYeFdhdVB3MDhPekFzbTQ5TGxPUWs4RUw2eHFWSGFGS082bEpGZ3FnanBsT2FJWENfMWprcllNaWZCVnpiS0ZvbjJLd2NBcHo?oc=5",
    "published": "2026-11-02T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "「明細を見ながら1行ずつ入力する」仕事をなくす。古物商",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000000002.000191744.html",
-   "published": "2026-11-01T01:16:00+09:00"
   },
   {
    "cat": "law",
@@ -3026,7 +2992,7 @@
     7602576,
     7603188,
     8123029,
-    7522340
+    7511638
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4156,7 +4122,7 @@
     60012.33,
     59354.99,
     59814.04,
-    57777.09
+    57564.61
    ]
   },
   "東鉄名古屋二級": {
@@ -4796,6 +4762,6 @@
    "・金20,722円（-825）、銀239.91円（-21.01）、ドル円161.2円",
    "・法規制：スクラップヤードに全国共通の許可制が導入されます。（12/11）"
   ],
-  "at": "12/11 15:11"
+  "at": "12/11 16:48"
  }
 }
