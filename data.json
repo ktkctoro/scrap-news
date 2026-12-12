@@ -1,5 +1,5 @@
 {
- "updated": "12/12 15:11",
+ "updated": "12/12 16:52",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,656,552",
+    "value": "7,662,345",
     "unit": "円",
-    "diff": "+1.7%"
+    "diff": "+2.7%"
    },
    {
     "name": "日経平均",
@@ -73,18 +73,18 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1wcjg4bzJfd244UWY4NWhvWWJEczRYRmZieWpjbFUyUjFBRUJCMUlRTE50cHZheWFkclNSQmJPaDROdEk?oc=5",
-   "published": "2026-12-12T09:50:59+09:00"
+   "title": "「半値」のビットコイン、さらに下落か…「3万ドル台前半まで下押し」との見方、その理由は",
+   "source": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91ZnVaS09KbDc5aE03ZDRRXzRRdWNuZmEtQ3I1UnNOSHQ1YVdkWDExOTUxQW9qRnF6bjZjeFpYYlVRWDFNeHJodXpXZmhxUWs?oc=5",
+   "published": "2026-12-12T11:07:43+09:00"
   },
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "【速報】ビットコイン5万ドル割れ／金が10％上昇、量子技術の脅威がビットコインと米銀行株に打撃【週末に読みたい厳選5本_相場編】（NADA NEWS）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mQ3pycU5jVS1qSDU3dm9GZzdKeU1GdXZLcUlZN1FyOWlKeEEtSGQ1dzZYNTFuME9rNDZhSjBfQkFLSTN2NEZjRDU4S3hubzZydlktMmVGbGZwZ3BHVmZoYTVZclNPSkUzYTdpTEtLSWJBQ1U2TjhKYzM0R1pKN1U?oc=5",
-   "published": "2026-12-12T07:00:00+09:00"
+   "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
+   "source": "CoinPost",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1wcjg4bzJfd244UWY4NWhvWWJEczRYRmZieWpjbFUyUjFBRUJCMUlRTE50cHZheWFkclNSQmJPaDROdEk?oc=5",
+   "published": "2026-12-12T09:50:59+09:00"
   },
   {
    "cat": "law",
@@ -118,14 +118,6 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QR0lhcE9ZU1p2dU5oYk5ZcVF1WkNlMDFxdjFHa2FVTi14SjlsRzNqTy1md25SRm1rMU5lbjlKcjc3T0tZN3BTVjJ1aVpRMFZpVkp3eURKZjVEMllhWGNJ?oc=5",
    "published": "2026-12-11T10:15:44+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AIデータセンターの電力変換に新技術 半導体変圧器を実証",
-   "source": "エコノミックニュース",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QeVdGS0dKOVFibzdneDhkTVRVUlpldHFDekpleWhOb0x0NGxnZmZuam9SUXUxc3dXckpMLUhwN0JRUQ?oc=5",
-   "published": "2026-12-11T09:27:00+09:00"
   },
   {
    "cat": "dc",
@@ -314,8 +306,7 @@
    "title": "第２回「資源循環と環境を考える全国大会」開催 循環経済実現へ鹿児島で業界の役割を共有",
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BekgxMDZSbk1WM0RRdUd0SS11ZkZHaGE4UENyTGNiRFBBUXJnZFU1SWVaOGJsMlhQYm1DSFpVNUIzR2dBR1loUWtpcjdSMm90ZjZVTHVBVi01SkxyUWxlalZadEpBc3RoZzNkajdnRWF4ajdpZzBiMUJRTQ?oc=5",
-   "published": "2026-12-09T07:00:00+09:00",
-   "dups": 1
+   "published": "2026-12-09T07:00:00+09:00"
   },
   {
    "cat": "law",
@@ -425,12 +416,20 @@
    "published": "2026-12-07T17:00:00+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "光ファイバーパッチケーブル市場2035年予測：データセンター需要とFTTP展開が年率6〜9%の成長を牽引",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYlUtQjZHdHQ0aGI1allqUmZNd0dwOVFiNkE5eG5iLVFURlNYNk9fSWsybWZBbHpyY1Zhcmw1aVBzSjk0TXJTNWwzQkxkcG52Z1NRMTA4enhpN3MyWDVZRlkzWGNaRFRxLTM3Nkl2V0VXXzNVZHRoZ2ZXR1IteW1FOXZHclNWUWdTQUQwcGctbENBaUl3MXVJcDZuX2g3Z2NtMFFPeUlsZ2Z3WUpqSG5RX3FzbjAtUWtvdVlzS3QzaXRySDZkY1J1S0xWa0l5Nl91?oc=5",
+   "published": "2026-12-07T14:26:07+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
-   "title": "亜鉛建値64万円 2.4万円下げ",
+   "title": "亜鉛建値64万円 2.4万円下げ（日刊産業新聞）",
    "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/a2ddde3c0f75928a4e1be4f7d40e38a451142170",
-   "published": "2026-12-07T12:47:00+09:00"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41S0x5M1Jka3U3NzJuU3JxRHJmaktfN2p1ZmRUdTZreUZzekhDNTBMdjJ1c1d2T1hjMlhvb1lmR1E5X2xkMEpnZ1g4S0RCb3RlaVo0a0hSdkZmZVBXLVVMNGhVR2ZFaUVxTS1rNFZGazgwdXFhbnN6blNrUHcxcFU?oc=5",
+   "published": "2026-12-07T11:46:22+09:00"
   },
   {
    "cat": "mkt",
@@ -500,14 +499,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
-   "source": "選挙ドットコム",
-   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
-   "published": "2026-12-07T01:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "エアコンの冷媒（フロン）を補充した年は、Scope1に入る？ 年度末",
    "source": "note",
    "link": "https://note.com/co2_emission/n/n3b4082b3e50d",
@@ -536,14 +527,6 @@
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
    "published": "2026-12-03T09:22:49+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
-   "source": "環境ビジネスオンライン",
-   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
-   "published": "2026-12-03T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -890,30 +873,6 @@
    "source": "Circular Economy Hub",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CaHVFSUxvS05CRlA5MGRxT2l4OFNsV2M3bXJtVlg3Z0dJWmJwUV9HTGdFZ0tHanN2TjRMYTN6Slk5TjZ2MGRXajY1NXhRbGJQaHRyVml2dWxQUjNBN0hmSUtKOXN6T1FGODlRZWVMa3U4RGgzM0E?oc=5",
    "published": "2026-10-19T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "今年は東海道新幹線に関する鉄道古物を数量限定販売！天王寺公園で開催の「駅祭ティング2026」に出店",
-   "source": "Digital PR Platform",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5kTmppR1NKZUtMQ2o5TWgzTmJtRXFIb0N6R2lZR1l5WXhDaFN3c0lkcDJldEIteGxEMF9hWWFBZGw5a0E?oc=5",
-   "published": "2026-10-13T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "能代駅 鉄道古物販売イベント（2026年10月25日）",
-   "source": "Tetsudo.com（鉄道コム）",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VQkRfaHNpNGNsTWNMQ1lrb2RTcWU2YXExaXBNYkdQTEhMS0ZPWjBfVUJjclVEOUd3aWhycFRzRjFvNDBNbVVmNm5Qbkg?oc=5",
-   "published": "2026-10-13T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "環境省、プラスチック資源循環の実証事業に2件を採択。バイオエタノール由来原料と電材の水平リサイクル",
-   "source": "Circular Economy Hub",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWpvcXlNMTFLdjJ6TURGNXI0cWFzd0FocmpoS0xfZTVzeGZBVUlGYS1iTGpfdWdqZFRIUnFmWGRfbEpwblN2Q2VjWmNIRDlGZGpiYlNzaXU3cUZnaUV5ZmdUeDJjTHdpbjdXUDVzU29NZzA0WngydlN2c1J6RFJ6dTZqcw?oc=5",
-   "published": "2026-10-13T16:00:00+09:00"
   }
  ],
  "boards": {
@@ -989,7 +948,7 @@
      }
     ],
     "spread": 120,
-    "diff": "-30"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1012,7 +971,7 @@
      }
     ],
     "spread": 140,
-    "diff": "-20"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1035,7 +994,7 @@
      }
     ],
     "spread": 30,
-    "diff": "-30"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1076,7 +1035,7 @@
      }
     ],
     "spread": 60,
-    "diff": "+40"
+    "diff": "0"
    },
    {
     "group": "電線",
@@ -2365,7 +2324,7 @@
      }
     ],
     "spread": 42,
-    "diff": "+2"
+    "diff": "0"
    },
    {
     "group": "雑品",
@@ -2938,7 +2897,7 @@
     7603188,
     8123029,
     7577369,
-    7658875
+    7665154
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4704,6 +4663,6 @@
    "・金21,025円（+303）、銀235.51円（-4.40）、ドル円161.2円",
    "・法規制：神奈川県とDLE、フロン排出抑制を呼びかける動画を公開（12/11）"
   ],
-  "at": "12/12 15:11"
+  "at": "12/12 16:52"
  }
 }
