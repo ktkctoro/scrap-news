@@ -1,5 +1,5 @@
 {
- "updated": "12/12 16:52",
+ "updated": "12/12 19:12",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,662,345",
+    "value": "7,690,073",
     "unit": "円",
-    "diff": "+2.7%"
+    "diff": "+1.8%"
    },
    {
     "name": "日経平均",
@@ -73,18 +73,18 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "「半値」のビットコイン、さらに下落か…「3万ドル台前半まで下押し」との見方、その理由は",
-   "source": "매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91ZnVaS09KbDc5aE03ZDRRXzRRdWNuZmEtQ3I1UnNOSHQ1YVdkWDExOTUxQW9qRnF6bjZjeFpYYlVRWDFNeHJodXpXZmhxUWs?oc=5",
-   "published": "2026-12-12T11:07:43+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
    "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
    "source": "CoinPost",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1wcjg4bzJfd244UWY4NWhvWWJEczRYRmZieWpjbFUyUjFBRUJCMUlRTE50cHZheWFkclNSQmJPaDROdEk?oc=5",
    "published": "2026-12-12T09:50:59+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "【速報】ビットコイン5万ドル割れ／金が10％上昇、量子技術の脅威がビットコインと米銀行株に打撃【週末に読みたい厳選5本_相場編】（NADA NEWS）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mQ3pycU5jVS1qSDU3dm9GZzdKeU1GdXZLcUlZN1FyOWlKeEEtSGQ1dzZYNTFuME9rNDZhSjBfQkFLSTN2NEZjRDU4S3hubzZydlktMmVGbGZwZ3BHVmZoYTVZclNPSkUzYTdpTEtLSWJBQ1U2TjhKYzM0R1pKN1U?oc=5",
+   "published": "2026-12-12T07:00:00+09:00"
   },
   {
    "cat": "law",
@@ -118,6 +118,14 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QR0lhcE9ZU1p2dU5oYk5ZcVF1WkNlMDFxdjFHa2FVTi14SjlsRzNqTy1md25SRm1rMU5lbjlKcjc3T0tZN3BTVjJ1aVpRMFZpVkp3eURKZjVEMllhWGNJ?oc=5",
    "published": "2026-12-11T10:15:44+09:00"
+  },
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "AIデータセンターの電力変換に新技術 半導体変圧器を実証",
+   "source": "エコノミックニュース",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QeVdGS0dKOVFibzdneDhkTVRVUlpldHFDekpleWhOb0x0NGxnZmZuam9SUXUxc3dXckpMLUhwN0JRUQ?oc=5",
+   "published": "2026-12-11T09:27:00+09:00"
   },
   {
    "cat": "dc",
@@ -267,13 +275,12 @@
    "published": "2026-12-09T23:51:20+09:00"
   },
   {
-   "cat": "gen",
-   "label": "業界",
-   "title": "鉛・銀製錬で「鉱石と廃バッテリー」を扱える国内2社の一角、原料",
+   "cat": "mkt",
+   "label": "相場",
+   "title": "鉛・銀製錬で「鉱石と廃バッテリー」を扱える国内2社の一角、原料構成で再建を図る非鉄金属株",
    "source": "みんかぶ",
-   "link": "https://minkabu.jp/news/4681605",
-   "published": "2026-12-09T20:30:00+09:00",
-   "dups": 1
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoaEdwUHJXZ0M2OE9ROWM5TmFKVjBjRlZKNHZfN1BGWXV3a2FlTlRGdk92eXN0WUFwOVdBRzRRSHhXUTdHR18xLQ?oc=5",
+   "published": "2026-12-09T19:30:01+09:00"
   },
   {
    "cat": "law",
@@ -306,7 +313,8 @@
    "title": "第２回「資源循環と環境を考える全国大会」開催 循環経済実現へ鹿児島で業界の役割を共有",
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BekgxMDZSbk1WM0RRdUd0SS11ZkZHaGE4UENyTGNiRFBBUXJnZFU1SWVaOGJsMlhQYm1DSFpVNUIzR2dBR1loUWtpcjdSMm90ZjZVTHVBVi01SkxyUWxlalZadEpBc3RoZzNkajdnRWF4ajdpZzBiMUJRTQ?oc=5",
-   "published": "2026-12-09T07:00:00+09:00"
+   "published": "2026-12-09T07:00:00+09:00",
+   "dups": 1
   },
   {
    "cat": "law",
@@ -480,14 +488,6 @@
    "published": "2026-12-07T05:20:00+09:00"
   },
   {
-   "cat": "gen",
-   "label": "業界",
-   "title": "井上機材／金属リサイクルに進出／フクズミ（東京）を子会社化",
-   "source": "ニッキンONLINE",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9feXBfR2xRQXE4blJuNElUUm8zZm14bWwwemd0c1Q5anU3eVRsOUM3ckVSeTVsWnIxeU5yTlJQaENvRGsyNlpFSzk4WmJDMzVRZ2RlWFp3?oc=5",
-   "published": "2026-12-07T05:10:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "神奈川県がアニメ『秘密結社 鷹の爪』とコラボ! フロンの排出阻止",
@@ -531,9 +531,17 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
+   "source": "環境ビジネスオンライン",
+   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
+   "published": "2026-12-03T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "海ごみ回収量 年間１２０トン目標 第６次岡山県廃棄物処理計画素案まとまる",
    "source": "山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jTGxtOEFfc3JDZjhwc1ExMGVsMEIyTWZTeXZjYms1YnNDbjF6X1JGMTJJNkdKU0hTRWRUdm1LLTFpSEFXMW5mbWtjYkRBUE9TX19sbTNJc3luWG1RelVn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OelhfbUw3TGRoZDdWMFVYNFlYdUx4ZXpacTB0SS1hNTliZmE2bmV0MGs0XzhnejNzYWlMZFZucHJxWXVHQS1yaWdwUHZXb0xsMXc?oc=5",
    "published": "2026-12-02T15:56:00+09:00"
   },
   {
@@ -559,14 +567,6 @@
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY2RlV1k4cmNRb2hiWk5UbUtwVERiTFRDUE9OQTNhbVUtenl4Sk9VSGEybVkwSU5DMXJvdHUtODRQNnYzWW85WUVla0VVak05dFlLaWoxZ283bEpKLXJYS2VfcjFrUlNEbkE?oc=5",
    "published": "2026-12-01T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
-   "published": "2026-12-01T14:55:00+09:00"
   },
   {
    "cat": "law",
@@ -651,14 +651,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
-   "source": "note",
-   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
-   "published": "2026-11-24T11:05:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "金属盗の多発受け“重点警戒” 沼津署が防犯パトロールなど実施",
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DT1psb2xESHJhZFlLeHQyUTZmb0V1SVBYMXZYcEhTN2lxWXNXNFJITV9uRUxJbFk3U2dSYkt4UjVFcU1pd0VSdlJwQXotdw?oc=5",
@@ -670,14 +662,6 @@
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
-   "published": "2026-11-20T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "TASS2026 台湾最大級サステナ展開催 行政院のCE戦略 台湾政府環境部（環境省に相当）資源循環署副署長 許智倫氏 法改正、広報活動も強化",
-   "source": "WEB産業新聞",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NTlhaaU56M2xVa2NxT1NTeGZybDVjbS1zb2hCV2RsWmlTWlE1UzIzS3JCRHFLZzh6UHczVFd0M3lPY2NTV0pzcnNVU2k5dGFyeWI4RFRzVlRwNTQ5QWRnWWJGdw?oc=5",
    "published": "2026-11-20T17:00:00+09:00"
   },
   {
@@ -2897,7 +2881,7 @@
     7603188,
     8123029,
     7577369,
-    7665154
+    7687746
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4663,6 +4647,6 @@
    "・金21,025円（+303）、銀235.51円（-4.40）、ドル円161.2円",
    "・法規制：神奈川県とDLE、フロン排出抑制を呼びかける動画を公開（12/11）"
   ],
-  "at": "12/12 16:52"
+  "at": "12/12 19:12"
  }
 }
