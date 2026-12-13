@@ -1,5 +1,5 @@
 {
- "updated": "12/13 15:06",
+ "updated": "12/13 17:01",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,816,108",
+    "value": "7,848,463",
     "unit": "円",
-    "diff": "+2.0%"
+    "diff": "+2.5%"
    },
    {
     "name": "日経平均",
@@ -60,6 +60,14 @@
    "source": "TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTW9RVHVSU0lmUEljSnRGS3RyNG1JZGk3eDNBbVJzTE9RcERtQlF4VmcwZmtFX0FLWXF1TWtqSnZzajdOZDlMVUtOYWlXaGt3NnNQTmEwRDBuR1JBYzR2S3c2N3ZxcjlTaXBtYlVGd25sOGtDQVFrTHRtSjRFVDhkWlZxZDk2Q2VJNDJWaDU2a1p6cGFVajlGdG5JMVI3d0RXNk1Mbi1PdENtS2RPV0F2UzdvaE5FTEY4dWZKbEM4Y1FlRlpGTFI3WnJGc0x0T1g2S0xQZGVidV9FdDhGS3dja0k3SS0wWjJLYnppV1N6R1lOSnFUMW91WFhVVDZYY0NWdV9FWGFjMno?oc=5",
    "published": "2026-12-13T09:30:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
+   "source": "CoinPost",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zZ0tmd09BNHBfVmstSzR1TjRhVGRQcmF0ekxUcHJrTDhqdVFOa0U0SFBjVGtlQktYZE9kTVhwcWpZLXM?oc=5",
+   "published": "2026-12-13T09:10:57+09:00"
   },
   {
    "cat": "law",
@@ -100,14 +108,6 @@
    "source": "CoinPost",
    "link": "https://coinpost.jp/?p=751853",
    "published": "2026-12-12T22:30:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "サトシの110万ビットコインが量子攻撃で売却されても影響は一時的",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=751965",
-   "published": "2026-12-12T20:11:00+09:00"
   },
   {
    "cat": "law",
@@ -191,21 +191,20 @@
    "published": "2026-12-11T06:03:18+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "記者座談会／非鉄この1年／1／鉱山・製錬／非鉄価格高騰が業績に",
-   "source": "日刊鉄鋼新聞",
-   "link": "https://www.japanmetaldaily.com/articles/-/272356",
-   "published": "2026-12-11T06:01:00+09:00",
-   "dups": 1
-  },
-  {
    "cat": "gen",
    "label": "業界",
    "title": "平林金属",
    "source": "山陽新聞",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03M1BteUFtRjBHTmg1MzIwTFFmX0g5VllwV3Y3WnpKbExRWF9vRTRaMHVWSVNqSjdaVVJEdlpvR0lXSXZtOUZYWF9qYmpFOUlzLWc?oc=5",
    "published": "2026-12-11T05:20:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "記者座談会／非鉄この１年／１／鉱山・製錬／非鉄価格高騰が業績に追い風／リサイクル関連の取り組みも活発化",
+   "source": "日刊鉄鋼新聞 Japan Metal Daily",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5US3d3eG5HdE9MdENsYURhVVY1ZVVtalhpcUZvcEs3X3hmbVl2WUd1WFYwVEcyaUl0UkYzbHJ5WVZvYmQ2dkNQYlh2OWR5bTNFVGlxWW9YX3pGZXJiTUE?oc=5",
+   "published": "2026-12-11T05:00:00+09:00"
   },
   {
    "cat": "dc",
@@ -385,7 +384,8 @@
    "title": "非シールドケーブル市場の2035年予測：データセンターとFTTxの需要が成長を後押し - ニュースと統計",
    "source": "IndexBox",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3l0U3k0UjFVZnFTaUtNWU5zVUZ4dWh6NWJINnAtYVJwZVFYUUVZY1pwRy1US1ZlRDdwUnZRcDdWU09ELVI3TXNBZ18tZTVwNW95NU9oczVFelZxRUNUcHRWTHZ5THNpeVIwVTgtWWJQNnJMQU96Ri1udUswNEIwWmNXVE8wX0ZLWFEtTnlNQ1ZQbk9naklVd0RRN3BvTU5xN3pMMFpkc2Zmck5kQ1N0REVaUkEtQTRHOU5PdURKaFBUcThRT0lvWmMwTQ?oc=5",
-   "published": "2026-12-08T08:11:13+09:00"
+   "published": "2026-12-08T08:11:13+09:00",
+   "dups": 1
   },
   {
    "cat": "mkt",
@@ -414,10 +414,19 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "本人確認せずに銅線ケーブルを買い取り…東京・あきる野市の金属買い取り業者に90日間の営業停止命令 「金属盗対策法」施行後全国初 (TBS NEWS DIG Powered by JNN)",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVotVGtla0xPVy1tQ2t6ZjB5dUIzRVl6YnlYMjlSSWR3VnI4RVVOT0ZZU0ZzX0RUWmxSZk91WmIyU0JOZDBqVG81M2p6VmFUaHFkcGwycnBkcmF4Rk1lNjU1UlRSX0RwVTNyX0g1ejY3dE40aThXR2QyRUZ3T3FRZ1FNdy1pM09va21fWFFR?oc=5",
-   "published": "2026-12-07T22:19:05+09:00",
+   "title": "金属買い取り業者に営業停止命令",
+   "source": "mixiニュース",
+   "link": "https://news.mixi.jp/view_news.pl?id=9058671&media_id=266",
+   "published": "2026-12-07T23:27:00+09:00",
+   "dups": 1
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "本人確認せずに銅線ケーブルを買い取り…東京・あきる野市の金属",
+   "source": "TBS NEWS DIG",
+   "link": "https://newsdig.tbs.co.jp/articles/-/3140617",
+   "published": "2026-12-07T23:19:00+09:00",
    "dups": 1
   },
   {
@@ -428,14 +437,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
    "published": "2026-12-07T20:30:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "銅線ケーブル買い取り業者に営業停止命令、新法初適用 本人確認せず",
-   "source": "日本経済新聞",
-   "link": "https://www.nikkei.com/article/DGXZQOUD26ABH0W6A121C2000000/",
-   "published": "2026-12-07T20:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -452,6 +453,14 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41S0x5M1Jka3U3NzJuU3JxRHJmaktfN2p1ZmRUdTZreUZzekhDNTBMdjJ1c1d2T1hjMlhvb1lmR1E5X2xkMEpnZ1g4S0RCb3RlaVo0a0hSdkZmZVBXLVVMNGhVR2ZFaUVxTS1rNFZGazgwdXFhbnN6blNrUHcxcFU?oc=5",
    "published": "2026-12-07T11:46:22+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "【純烈コラボ第7弾】高価買取おたからや「純烈オリジナルクリアファイル」を無料配布！金・腕時計・ブランドバッグなど品物を",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzY3g3OXlMRHd6VjRnOWtGejVuRTZGanpmSVNVOGRUY25tbGlWRm1QdmtqRGhHa0YzUDBTZG9OQ01KYno0R2Y4OUY3NkRfV1M5X2R0ZGxXb1ZzbGtkbFFYMWtEWG05SklSMjR2bVNGaHBSQzdjalE?oc=5",
+   "published": "2026-12-07T11:45:28+09:00"
   },
   {
    "cat": "law",
@@ -486,6 +495,14 @@
    "published": "2026-12-07T05:20:00+09:00"
   },
   {
+   "cat": "gen",
+   "label": "業界",
+   "title": "井上機材／金属リサイクルに進出／フクズミ（東京）を子会社化",
+   "source": "ニッキンONLINE",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9feXBfR2xRQXE4blJuNElUUm8zZm14bWwwemd0c1Q5anU3eVRsOUM3ckVSeTVsWnIxeU5yTlJQaENvRGsyNlpFSzk4WmJDMzVRZ2RlWFp3?oc=5",
+   "published": "2026-12-07T05:10:00+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "神奈川県がアニメ『秘密結社 鷹の爪』とコラボ! フロンの排出阻止",
@@ -493,14 +510,6 @@
    "link": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E3%81%8C%E3%82%A2%E3%83%8B%E3%83%A1-%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BE-%E9%B7%B9%E3%81%AE%E7%88%AA-%E3%81%A8%E3%82%B3%E3%83%A9%E3%83%9C-%E3%83%95%E3%83%AD%E3%83%B3%E3%81%AE%E6%8E%92%E5%87%BA%E9%98%BB%E6%AD%A2%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E5%8B%95%E7%94%BB%E3%82%92%E4%BD%9C%E6%88%90-%E5%8D%97%E8%B6%B3%E6%9F%84%E5%B8%82-%E5%A4%A7%E4%BA%95%E7%94%BA-%E6%9D%BE%E7%94%B0%E7%94%BA-%E5%B1%B1%E5%8C%97%E7%94%BA-%E9%96%8B%E6%88%90%E7%94%BA/ar-AA2iYNbQ",
    "published": "2026-12-07T02:04:21+09:00",
    "dups": 1
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
-   "source": "選挙ドットコム",
-   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
-   "published": "2026-12-07T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -661,14 +670,6 @@
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tNExmaHQwcTcyZFUzVGRWdHdza19NN1dSYmRaQlNQZE9VSXhZQ0hWZk5KLURnTXVwalRQdGQ1d1A4VHhTUk9Kb3JXQUsxUQ?oc=5",
    "published": "2026-11-24T12:04:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
-   "source": "note",
-   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
-   "published": "2026-11-24T11:05:00+09:00"
   },
   {
    "cat": "law",
@@ -2893,7 +2894,7 @@
     8123029,
     7577369,
     7576567,
-    7813577
+    7849090
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4653,6 +4654,6 @@
    "・金21,025円（+303）、銀235.51円（-4.40）、ドル円161.2円",
    "・法規制：世界の海運大手、3K産業の代名詞「船舶解体」に続々参入（12/13）"
   ],
-  "at": "12/13 15:06"
+  "at": "12/13 17:01"
  }
 }
