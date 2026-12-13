@@ -1,5 +1,5 @@
 {
- "updated": "12/13 13:55",
+ "updated": "12/13 15:06",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,755,593",
+    "value": "7,816,108",
     "unit": "円",
-    "diff": "+0.9%"
+    "diff": "+2.0%"
    },
    {
     "name": "日経平均",
@@ -53,6 +53,14 @@
   ]
  },
  "items": [
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン68%急落、過去の弱気相場と異なる様相－AIが新たな脅威に フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTW9RVHVSU0lmUEljSnRGS3RyNG1JZGk3eDNBbVJzTE9RcERtQlF4VmcwZmtFX0FLWXF1TWtqSnZzajdOZDlMVUtOYWlXaGt3NnNQTmEwRDBuR1JBYzR2S3c2N3ZxcjlTaXBtYlVGd25sOGtDQVFrTHRtSjRFVDhkWlZxZDk2Q2VJNDJWaDU2a1p6cGFVajlGdG5JMVI3d0RXNk1Mbi1PdENtS2RPV0F2UzdvaE5FTEY4dWZKbEM4Y1FlRlpGTFI3WnJGc0x0T1g2S0xQZGVidV9FdDhGS3dja0k3SS0wWjJLYnppV1N6R1lOSnFUMW91WFhVVDZYY0NWdV9FWGFjMno?oc=5",
+   "published": "2026-12-13T09:30:00+09:00"
+  },
   {
    "cat": "law",
    "label": "法規制",
@@ -80,6 +88,14 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
+   "title": "ビットコイン、まだ下がるか戻るか──銀行「10万ドル」、批判派",
+   "source": "nadanews",
+   "link": "https://www.nadanews.com/396200/",
+   "published": "2026-12-13T01:00:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
    "title": "ビットコイン、暗号解読懸念後退も上げ幅失う 焦点はAI投資に",
    "source": "CoinPost",
    "link": "https://coinpost.jp/?p=751853",
@@ -92,22 +108,6 @@
    "source": "CoinPost",
    "link": "https://coinpost.jp/?p=751965",
    "published": "2026-12-12T20:11:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "「半値」のビットコイン、さらに下落か…「3万ドル台前半まで",
-   "source": "Maeil Business Newspaper",
-   "link": "https://www.mk.co.kr/jp/world/12232554",
-   "published": "2026-12-12T12:07:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbWVId29DZVVCRlRpaHZlRDNSa0hNbEJwQW1iMUxjR2dYTm83NXVLU1Q5dHNBVjVUNGFFdnl0TUV5VWs?oc=5",
-   "published": "2026-12-12T11:25:36+09:00"
   },
   {
    "cat": "law",
@@ -191,20 +191,21 @@
    "published": "2026-12-11T06:03:18+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "記者座談会／非鉄この1年／1／鉱山・製錬／非鉄価格高騰が業績に",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272356",
+   "published": "2026-12-11T06:01:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "gen",
    "label": "業界",
    "title": "平林金属",
    "source": "山陽新聞",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03M1BteUFtRjBHTmg1MzIwTFFmX0g5VllwV3Y3WnpKbExRWF9vRTRaMHVWSVNqSjdaVVJEdlpvR0lXSXZtOUZYWF9qYmpFOUlzLWc?oc=5",
    "published": "2026-12-11T05:20:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "記者座談会／非鉄この１年／１／鉱山・製錬／非鉄価格高騰が業績に追い風／リサイクル関連の取り組みも活発化",
-   "source": "日刊鉄鋼新聞 Japan Metal Daily",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5US3d3eG5HdE9MdENsYURhVVY1ZVVtalhpcUZvcEs3X3hmbVl2WUd1WFYwVEcyaUl0UkYzbHJ5WVZvYmQ2dkNQYlh2OWR5bTNFVGlxWW9YX3pGZXJiTUE?oc=5",
-   "published": "2026-12-11T05:00:00+09:00"
   },
   {
    "cat": "dc",
@@ -433,8 +434,8 @@
    "label": "法規制",
    "title": "銅線ケーブル買い取り業者に営業停止命令、新法初適用 本人確認せず",
    "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ualdSdVhXNXBWVWZZNjNzY1JTUnJBZnRxM2NEcW9KSVg3dlZMcjJWaUkta3ZjWDN6Y21kamlGR0c4a19QdEFNUlkxMENiRWo1UzhwUVNzM2gzUWF3bnVORGRXWEJjZnRfaE5DRw?oc=5",
-   "published": "2026-12-07T19:00:00+09:00"
+   "link": "https://www.nikkei.com/article/DGXZQOUD26ABH0W6A121C2000000/",
+   "published": "2026-12-07T20:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -451,14 +452,6 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41S0x5M1Jka3U3NzJuU3JxRHJmaktfN2p1ZmRUdTZreUZzekhDNTBMdjJ1c1d2T1hjMlhvb1lmR1E5X2xkMEpnZ1g4S0RCb3RlaVo0a0hSdkZmZVBXLVVMNGhVR2ZFaUVxTS1rNFZGazgwdXFhbnN6blNrUHcxcFU?oc=5",
    "published": "2026-12-07T11:46:22+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "【純烈コラボ第7弾】高価買取おたからや「純烈オリジナルクリアファイル」を無料配布！金・腕時計・ブランドバッグなど品物を",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzY3g3OXlMRHd6VjRnOWtGejVuRTZGanpmSVNVOGRUY25tbGlWRm1QdmtqRGhHa0YzUDBTZG9OQ01KYno0R2Y4OUY3NkRfV1M5X2R0ZGxXb1ZzbGtkbFFYMWtEWG05SklSMjR2bVNGaHBSQzdjalE?oc=5",
-   "published": "2026-12-07T11:45:28+09:00"
   },
   {
    "cat": "law",
@@ -504,6 +497,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
+   "source": "選挙ドットコム",
+   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
+   "published": "2026-12-07T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "警察署に2回行った。会社員のぼくが古物商許可を取るまでにやった",
    "source": "note",
    "link": "https://note.com/kimiken_55/n/nd309180de042",
@@ -540,14 +541,6 @@
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
    "published": "2026-12-03T09:22:49+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
-   "source": "環境ビジネスオンライン",
-   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
-   "published": "2026-12-03T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -790,14 +783,6 @@
    "source": "Tokyo Brief",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHB1R1ROQmJTWVlRbHJvUlFOOHNsb2UwUFJhMm1CcFc4d3BGYmV3aV8wM2UtbFpNaUUzaEdGNEwzdmtQYlNYNkoxd1FmdGt3WnJvdlpJSWQ4aDY0X25ZanZFQVRZT3dqZ0VpbVFhRjk2VVN0Y09mUmgyU0cxUWFXVDM3dlRXUzBxWnc?oc=5",
    "published": "2026-11-04T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "古物商許可があれば出張買取はできる？買取できる場所・行商の",
-   "source": "note",
-   "link": "https://note.com/fabikobutsu/n/na2c672970d77",
-   "published": "2026-11-03T19:01:00+09:00"
   },
   {
    "cat": "law",
@@ -2908,7 +2893,7 @@
     8123029,
     7577369,
     7576567,
-    7754886
+    7813577
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4668,6 +4653,6 @@
    "・金21,025円（+303）、銀235.51円（-4.40）、ドル円161.2円",
    "・法規制：世界の海運大手、3K産業の代名詞「船舶解体」に続々参入（12/13）"
   ],
-  "at": "12/13 13:55"
+  "at": "12/13 15:06"
  }
 }
