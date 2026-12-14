@@ -1,5 +1,5 @@
 {
- "updated": "12/14 13:00",
+ "updated": "12/14 14:55",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "21,150",
+    "value": "20,930",
     "unit": "円/g",
-    "diff": "+125"
+    "diff": "-95"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "247.06",
+    "value": "242.66",
     "unit": "円/g",
-    "diff": "+11.55"
+    "diff": "+7.15"
    },
    {
     "name": "ビットコイン",
-    "value": "7,652,662",
+    "value": "7,641,741",
     "unit": "円",
-    "diff": "-1.1%"
+    "diff": "-2.3%"
    },
    {
     "name": "日経平均",
-    "value": "58,660",
+    "value": "58,643",
     "unit": "円",
-    "diff": "-1,352"
+    "diff": "-1,369"
    },
    {
     "name": "NYダウ",
@@ -63,6 +63,15 @@
    "dups": 1
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "東京／銅・黄銅屑、先行き不透明",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272390",
+   "published": "2026-12-14T06:01:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "記者座談会／非鉄この１年／２電線・伸銅／ＡＩ・データセンター向け好調／相次ぎ大型増強投資実施へ",
@@ -77,6 +86,15 @@
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1UxR19LUndrRmg2MEs5UnJ6SS1OMjhxUTJlVG9aUVlzNkE4RTktYnR0M2FCeWFVTlRtMDdkVmJaUTRRWjR3UTZfSnIyb2lYSFZSUFowb0lTdFNBMEZtOHYzTXF6c3pNSFRHN3lIUmF6NzI3RFBialQ0VFZEWXhwcUNzTjNubnI4RHhCTVMtMU50X1hGR2tKSTN0NUV5c0UyWXdKd1YyS3dja0Q2VHdRSVpxRm5vdFAzMndQVlE2LWF6RGdCV1BBSA?oc=5",
    "published": "2026-12-14T02:35:40+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅建値、5万円下げ 亜鉛は1万8000円上げ",
+   "source": "日本経済新聞",
+   "link": "https://www.nikkei.com/article/DGXZQOUB143XD0U6A211C2000000/",
+   "published": "2026-12-14T01:42:00+09:00",
+   "dups": 1
   },
   {
    "cat": "law",
@@ -96,22 +114,12 @@
    "published": "2026-12-13T19:30:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "東京／銅・黄銅屑、先行き不透明",
-   "source": "日刊鉄鋼新聞",
-   "link": "https://www.japanmetaldaily.com/articles/-/272390",
-   "published": "2026-12-13T16:00:00+09:00",
-   "dups": 1
-  },
-  {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン、暗号解読懸念後退も上げ幅失う 焦点はAI投資に",
+   "title": "ビットコイン、暗号解読懸念後退も上げ幅失う 焦点はAI投資に｜bitbankアナリスト寄稿",
    "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=751853",
-   "published": "2026-12-13T12:30:00+09:00",
-   "dups": 1
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ZTS1VUUlZalJCbzJwemdSejJ6LW9jbEFzUlJLYS1UTGJERzZEN2RybUZQLXoxTnRqem41YUNWbGhTX00?oc=5",
+   "published": "2026-12-13T11:30:10+09:00"
   },
   {
    "cat": "btc",
@@ -130,6 +138,14 @@
    "published": "2026-12-13T04:21:46+09:00"
   },
   {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、4万8000ドルに向け反発 9週連続安に歯止めか",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2VtRmxiaFRGS2IzblFxbmxRWDhWZXhpVUtxbk50YkktalRYSnFmdWstMHVheno1bFdjYkVZUnc3b1RHd19mdUJEQ1BJcllPMWViOGJrQ25mMm9WNVFuaFV5R1BzOWhTbHBWdW9XaUdXQlFQUnZ2dFhvNnlhQWphNWdRWmNCNG8zSjdNZlhqWmwyTGMxLWNCN244Y1hXbl9yMGFpOVo1QjEtWUdNZzUyTjd2RHp6bFBkRFItbE9UU0FHdw?oc=5",
+   "published": "2026-12-13T01:03:32+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "世界の銅価格、2週間ぶりの安値を記録",
@@ -144,7 +160,7 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.yahoo.co.jp/articles/3ab741913fd2d41eb91c37c3f29e34216cfff2f5",
    "published": "2026-12-11T14:36:00+09:00",
-   "dups": 2
+   "dups": 1
   },
   {
    "cat": "mkt",
@@ -169,14 +185,6 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QR0lhcE9ZU1p2dU5oYk5ZcVF1WkNlMDFxdjFHa2FVTi14SjlsRzNqTy1md25SRm1rMU5lbjlKcjc3T0tZN3BTVjJ1aVpRMFZpVkp3eURKZjVEMllhWGNJ?oc=5",
    "published": "2026-12-11T10:15:44+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AIデータセンターの電力変換に新技術 半導体変圧器を実証",
-   "source": "エコノミックニュース",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QeVdGS0dKOVFibzdneDhkTVRVUlpldHFDekpleWhOb0x0NGxnZmZuam9SUXUxc3dXckpMLUhwN0JRUQ?oc=5",
-   "published": "2026-12-11T09:27:00+09:00"
   },
   {
    "cat": "dc",
@@ -459,6 +467,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
+   "source": "選挙ドットコム",
+   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
+   "published": "2026-12-07T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "警察署に2回行った。会社員のぼくが古物商許可を取るまでにやった",
    "source": "note",
    "link": "https://note.com/kimiken_55/n/nd309180de042",
@@ -527,14 +543,6 @@
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY2RlV1k4cmNRb2hiWk5UbUtwVERiTFRDUE9OQTNhbVUtenl4Sk9VSGEybVkwSU5DMXJvdHUtODRQNnYzWW85WUVla0VVak05dFlLaWoxZ283bEpKLXJYS2VfcjFrUlNEbkE?oc=5",
    "published": "2026-12-01T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "時事ドットコム",
-   "link": "https://www.jiji.com/jc/article?k=000001925.000080053&g=prt",
-   "published": "2026-12-01T09:16:00+09:00"
   },
   {
    "cat": "law",
@@ -675,17 +683,17 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "破砕・選別ラインで混合廃棄物を徹底リサイクル こっこー、東広島リサイクルセンターを全面刷新 地域の再資源化促進に貢献",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwTmtld2IyaFZfYktRVHpnTExQTXoxM29aZXY2T1ctb1N4TkxkdHgxMGxRZXBOSjVRenRxRXFUOV9fdzV6d2c5Q1lyTUdfX3AxbWVPMzFkRzRkbTlBOU9DMFI3aTV1bEhoUjFpRlBKYWk0MEZnOGpwSk45TQ?oc=5",
+   "title": "ギロチンダスト、埋め立てずリサイクル率7割 中四国初の破砕・選別設備稼働",
+   "source": "環境ビジネスオンライン",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q29SakdVRUgyMG9LU21xOFgyQlMwQm5uYXcwcnQ0N3QzazVEeER2Ulc3MWdJMzg3TlJRTkdoWXVKSWRXWm05dW1XTHVib3NnMEVLMVlGemNqcDBHNmVxNmV2b3NQcmRnZUg0YXRLTXZNUXk4T0U2MHk0V3g?oc=5",
    "published": "2026-11-18T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "ギロチンダスト、埋め立てずリサイクル率7割 中四国初の破砕・選別設備稼働",
-   "source": "環境ビジネスオンライン",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q29SakdVRUgyMG9LU21xOFgyQlMwQm5uYXcwcnQ0N3QzazVEeER2Ulc3MWdJMzg3TlJRTkdoWXVKSWRXWm05dW1XTHVib3NnMEVLMVlGemNqcDBHNmVxNmV2b3NQcmRnZUg0YXRLTXZNUXk4T0U2MHk0V3g?oc=5",
+   "title": "破砕・選別ラインで混合廃棄物を徹底リサイクル こっこー、東広島リサイクルセンターを全面刷新 地域の再資源化促進に貢献",
+   "source": "環境新聞オンライン",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwTmtld2IyaFZfYktRVHpnTExQTXoxM29aZXY2T1ctb1N4TkxkdHgxMGxRZXBOSjVRenRxRXFUOV9fdzV6d2c5Q1lyTUdfX3AxbWVPMzFkRzRkbTlBOU9DMFI3aTV1bEhoUjFpRlBKYWk0MEZnOGpwSk45TQ?oc=5",
    "published": "2026-11-18T17:00:00+09:00"
   },
   {
@@ -2373,10 +2381,10 @@
   ]
  },
  "weekly": {
-  "title": "銀が1週間で-7.3%",
+  "title": "銀が1週間で-9.0%",
   "paragraphs": [
-   "この1週間の相場の動き。銅建値2,020,000（-2.9%）、鉄二級51,000（+0.0%）、金21,150（-1.8%）、銀247.1（-7.3%）、ドル円161.2（+0.5%）、日経平均58,712（-1.5%）、NYダウ48,994（-2.8%）、ビットコイン7,650,920（+2.6%）。",
-   "上がったのは ビットコイン（+2.6%）、ドル円（+0.5%）。下がったのは 銀（-7.3%）、銅建値（-2.9%）、NYダウ（-2.8%）。",
+   "この1週間の相場の動き。銅建値2,020,000（-2.9%）、鉄二級51,000（+0.0%）、金20,930（-2.8%）、銀242.7（-9.0%）、ドル円161.2（+0.5%）、日経平均58,637（-1.7%）、NYダウ48,994（-2.8%）、ビットコイン7,636,021（+2.4%）。",
+   "上がったのは ビットコイン（+2.4%）、ドル円（+0.5%）。下がったのは 銀（-9.0%）、銅建値（-2.9%）、金（-2.8%）。",
    "この1週間の法規制の記事。新たな収益源「船舶解体」、世界の海運大手も参入（12/14）／第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略（12/13）／スクラップヤードに全国共通の許可制が導入されます。（12/11）／【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す（12/11）／温室効果ほぼ0＋高い冷凍能力＋フロン法対象外 新冷媒R474Bの冷凍設備（12/10）",
    "同業の価格差が大きい品目（きょう時点）。CPUセラ長方形(金足)は浜屋60,300円・ケイワイ18,900円で差41,400円、CPUセラ(上)は浜屋60,300円・大畑42,000円で差18,300円、CPU黒は浜屋24,200円・大畑15,000円で差9,200円。"
   ],
@@ -2870,7 +2878,7 @@
     7577369,
     7576567,
     7684162,
-    7650920
+    7636021
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -3994,7 +4002,7 @@
     59354.99,
     59814.04,
     57564.61,
-    58711.64
+    58636.55
    ]
   },
   "東鉄名古屋二級": {
@@ -4378,7 +4386,7 @@
     20805.0,
     21025.0,
     21025.0,
-    21150.0
+    20930.0
    ]
   },
   "銀": {
@@ -4570,7 +4578,7 @@
     236.06,
     235.51,
     235.51,
-    247.06
+    242.66
    ]
   },
   "銅建値": {
@@ -4629,9 +4637,9 @@
  "ai": {
   "lines": [
    "・銅建値2,020,000円（-50,000）、鉄二級51,000円（変わらず）",
-   "・金21,150円（+125）、銀247.06円（+11.55）、ドル円161.2円",
+   "・金20,930円（-95）、銀242.66円（+7.15）、ドル円161.2円",
    "・法規制：新たな収益源「船舶解体」、世界の海運大手も参入（12/14）"
   ],
-  "at": "12/14 13:01"
+  "at": "12/14 14:55"
  }
 }
