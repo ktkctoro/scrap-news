@@ -1,5 +1,5 @@
 {
- "updated": "12/14 14:55",
+ "updated": "12/14 17:39",
  "fx": {
   "usdjpy": 161.2,
   "date": "2026-12-11"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,930",
+    "value": "20,958",
     "unit": "円/g",
-    "diff": "-95"
+    "diff": "-67"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "242.66",
+    "value": "231.11",
     "unit": "円/g",
-    "diff": "+7.15"
+    "diff": "-4.40"
    },
    {
     "name": "ビットコイン",
-    "value": "7,641,741",
+    "value": "7,583,269",
     "unit": "円",
-    "diff": "-2.3%"
+    "diff": "-2.9%"
    },
    {
     "name": "日経平均",
-    "value": "58,643",
+    "value": "58,684",
     "unit": "円",
-    "diff": "-1,369"
+    "diff": "-1,329"
    },
    {
     "name": "NYダウ",
@@ -53,6 +53,30 @@
   ]
  },
  "items": [
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "金（ゴールド）、再び輝きはじめる。ビットコインに感謝しよう",
+   "source": "Business Insider Japan",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2d6RTA2cVMtOVRoSWZZaG9mdkJhaldGMnpmWEdsNS1zTi1CNGVyR3lILWV2ZWJrZmJ6Sk1XZy1sYUZ0MTZEUjJwMGUxbUpNa1BGUVhWMW8xTnNZUDcxdmtUUE9YajRDejNOZkROMzkzdE1qS3kxZHZNWUZid0pnMnNkNnBlb29nV0ZYaGNRdm1xaUhKbXhTRQ?oc=5",
+   "published": "2026-12-14T17:30:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "小型家電リサイクル法に基づく「再資源化事業計画」の認定を取得",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQjgxaTJLQnA5WHFMa1lEdV9sUjNLN2RJbEdPN2dGaVFVa3dRNXFfbWhsUFNueUlTMzZGX19YZ3pEamJnM19mLW4wd3RvLVVPbE0yUlRNUi1oRGpiNHMxejVfLTlkN2xBVkE?oc=5",
+   "published": "2026-12-14T15:01:26+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "アルミ割増金1〜2割下げ提示 1〜3月、需給緩和続く",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLQVhOS2tjY09fZF9jSkczM1dXQ2dxcE1HSkZERWZNbnY4MzI0TGZKTzdMQkFmb3puM2JHV3RKWDdEQ1NlcWE5OU1BNWp4Yk5mTk52cHBzajlldU5leldja0dROUZUT2V3UDNpOQ?oc=5",
+   "published": "2026-12-14T14:00:00+09:00"
+  },
   {
    "cat": "mkt",
    "label": "相場",
@@ -88,6 +112,14 @@
    "published": "2026-12-14T02:35:40+09:00"
   },
   {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン取引所入金アドレス、7月の2倍に 量子懸念が背景か",
+   "source": "CoinPost",
+   "link": "https://coinpost.jp/?p=752017",
+   "published": "2026-12-14T02:00:00+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "銅建値、5万円下げ 亜鉛は1万8000円上げ",
@@ -95,6 +127,14 @@
    "link": "https://www.nikkei.com/article/DGXZQOUB143XD0U6A211C2000000/",
    "published": "2026-12-14T01:42:00+09:00",
    "dups": 1
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "【暗号資産】BTC（ビットコイン）は底値圏で停滞か？ ECB・日銀の",
+   "source": "マネクリ",
+   "link": "https://media.monex.co.jp/articles/-/30707",
+   "published": "2026-12-14T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -108,26 +148,10 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインの熱狂的支持者、信念揺らぎ売却に動く－長期保有を断念",
-   "source": "TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tajhsSWV4ck1SNTFkalRkQVA1cG85WUVjMzFiemJhS3hHVmNNMU9OMVQ1MHRRZVlndWg5RnM1czBnSVJQejRvTXRwR2owTkt3UVpHVkJoOUZxTjN5WHVWelFTZkR2REpWZ202VGQxY2hZbEZa?oc=5",
-   "published": "2026-12-13T19:30:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、暗号解読懸念後退も上げ幅失う 焦点はAI投資に｜bitbankアナリスト寄稿",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ZTS1VUUlZalJCbzJwemdSejJ6LW9jbEFzUlJLYS1UTGJERzZEN2RybUZQLXoxTnRqem41YUNWbGhTX00?oc=5",
-   "published": "2026-12-13T11:30:10+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zZ0tmd09BNHBfVmstSzR1TjRhVGRQcmF0ekxUcHJrTDhqdVFOa0U0SFBjVGtlQktYZE9kTVhwcWpZLXM?oc=5",
-   "published": "2026-12-13T09:10:57+09:00"
+   "title": "ビットコイン採掘の収益性低下 報酬が過去最低",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1McWpObUk2RWVLa3E5dlpQWFBpSm02S2VsY3J4aVl1cFFQSkRXUDFEemE4U3ZobGdIR3JzUEVGbkowMlBOTnFZNjl4cUNlTGlwZmMtUGMzcGRsbGdMSlpZSU40SnVmLVBiWWdQZ29vRQ?oc=5",
+   "published": "2026-12-13T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -136,14 +160,6 @@
    "source": "PwC",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnJqU3dsWENwamdjcDE1dUY0V2g3Z0NBRm04YzVIV1lVMWc3Z2xKN3BXLTNISU9hZXdCc2xMM2VHUFZMZ25aVlFLazdRd3YzeHFBWG5zQmM5RS1lWkpzVDBtVWd0d0VWLWQ4cXQtV3VENXVKczd2WXJ3THh1S1hZSVVmVTBEbmFBR1N0UHNhYlJVaGpoZVNrVXBfelFOZw?oc=5",
    "published": "2026-12-13T04:21:46+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、4万8000ドルに向け反発 9週連続安に歯止めか",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2VtRmxiaFRGS2IzblFxbmxRWDhWZXhpVUtxbk50YkktalRYSnFmdWstMHVheno1bFdjYkVZUnc3b1RHd19mdUJEQ1BJcllPMWViOGJrQ25mMm9WNVFuaFV5R1BzOWhTbHBWdW9XaUdXQlFQUnZ2dFhvNnlhQWphNWdRWmNCNG8zSjdNZlhqWmwyTGMxLWNCN244Y1hXbl9yMGFpOVo1QjEtWUdNZzUyTjd2RHp6bFBkRFItbE9UU0FHdw?oc=5",
-   "published": "2026-12-13T01:03:32+09:00"
   },
   {
    "cat": "mkt",
@@ -185,6 +201,14 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QR0lhcE9ZU1p2dU5oYk5ZcVF1WkNlMDFxdjFHa2FVTi14SjlsRzNqTy1md25SRm1rMU5lbjlKcjc3T0tZN3BTVjJ1aVpRMFZpVkp3eURKZjVEMllhWGNJ?oc=5",
    "published": "2026-12-11T10:15:44+09:00"
+  },
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "AIデータセンターの電力変換に新技術 半導体変圧器を実証",
+   "source": "エコノミックニュース",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QeVdGS0dKOVFibzdneDhkTVRVUlpldHFDekpleWhOb0x0NGxnZmZuam9SUXUxc3dXckpMLUhwN0JRUQ?oc=5",
+   "published": "2026-12-11T09:27:00+09:00"
   },
   {
    "cat": "dc",
@@ -233,6 +257,14 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlLXlkMkxIMTROWVJiN0ZLU0xwazdnVEpRT1BYcjlTWE5KMzRYak9BUXRIVFdweWJDZFozOElpdU9ZZFF5b0RidmpEUG1hOW85dVhadG1kV2dFdG8tV3NrODJMeE9HN05OUWRvXw?oc=5",
    "published": "2026-12-11T05:00:00+09:00"
+  },
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "AI開発競争に伴い銅の需要が増加",
+   "source": "ja.laodong",
+   "link": "https://ja.laodong.vn/cong-nghe/nhu-cau-dong-gia-tang-cung-cuoc-dua-phat-trien-ai-1815036.ldo",
+   "published": "2026-12-10T21:46:00+09:00"
   },
   {
    "cat": "mkt",
@@ -391,6 +423,14 @@
    "published": "2026-12-08T14:22:00+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "AIデータセンターは銅にも光にも払う 売上・購入約束・工場の増産",
+   "source": "note",
+   "link": "https://note.com/wise_snail6284/n/n6c8492260178",
+   "published": "2026-12-08T14:06:00+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "【現場の言葉】#22 SWCC（5805）の増収312億円で読む「銅価影響",
@@ -447,14 +487,6 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ualdSdVhXNXBWVWZZNjNzY1JTUnJBZnRxM2NEcW9KSVg3dlZMcjJWaUkta3ZjWDN6Y21kamlGR0c4a19QdEFNUlkxMENiRWo1UzhwUVNzM2gzUWF3bnVORGRXWEJjZnRfaE5DRw?oc=5",
    "published": "2026-12-07T19:00:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "AI株に振り回される銅価格 供給不足なのに下落傾向",
-   "source": "日経ビジネス電子版",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZVJaa2x2YlN1Nk1ib0wtd2FWMVFpcU9GcXNwTWppazB1eEQ3UTRBUk4wRTFSWDJxU3J1NV83c3IyU1Y0UEh6d0N1cUFFUjRfQWlFV3lZdFB5S2YxeXJYVS1R?oc=5",
-   "published": "2026-12-07T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -543,6 +575,14 @@
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY2RlV1k4cmNRb2hiWk5UbUtwVERiTFRDUE9OQTNhbVUtenl4Sk9VSGEybVkwSU5DMXJvdHUtODRQNnYzWW85WUVla0VVak05dFlLaWoxZ283bEpKLXJYS2VfcjFrUlNEbkE?oc=5",
    "published": "2026-12-01T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
   },
   {
    "cat": "law",
@@ -915,13 +955,13 @@
       "best": true
      },
      {
-      "dealer": "長澤",
-      "value": 2020,
+      "dealer": "大畑",
+      "value": 2000,
       "best": false
      },
      {
-      "dealer": "大畑",
-      "value": 2000,
+      "dealer": "長澤",
+      "value": 1970,
       "best": false
      },
      {
@@ -966,17 +1006,17 @@
       "best": true
      },
      {
-      "dealer": "長澤",
-      "value": 1910,
-      "best": false
-     },
-     {
       "dealer": "大畑",
       "value": 1900,
       "best": false
+     },
+     {
+      "dealer": "長澤",
+      "value": 1860,
+      "best": false
      }
     ],
-    "spread": 30,
+    "spread": 70,
     "diff": "0"
    },
    {
@@ -1013,11 +1053,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 1480,
+      "value": 1445,
       "best": false
      }
     ],
-    "spread": 60,
+    "spread": 95,
     "diff": "0"
    },
    {
@@ -1036,11 +1076,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 1060,
+      "value": 1035,
       "best": false
      }
     ],
-    "spread": 40,
+    "spread": 65,
     "diff": "0"
    },
    {
@@ -1064,11 +1104,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 790,
+      "value": 770,
       "best": false
      }
     ],
-    "spread": 90,
+    "spread": 110,
     "diff": "0"
    },
    {
@@ -1076,18 +1116,18 @@
     "name": "家電線",
     "cells": [
      {
-      "dealer": "長澤",
-      "value": 560,
+      "dealer": "大畑",
+      "value": 550,
       "best": true
      },
      {
-      "dealer": "大畑",
-      "value": 550,
+      "dealer": "長澤",
+      "value": 545,
       "best": false
      }
     ],
-    "spread": 10,
-    "diff": "0"
+    "spread": 5,
+    "diff": "-10"
    },
    {
     "group": "電線",
@@ -1100,7 +1140,7 @@
      },
      {
       "dealer": "長澤",
-      "value": 1080,
+      "value": 1050,
       "best": false
      },
      {
@@ -1133,11 +1173,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 1780,
+      "value": 1730,
       "best": false
      }
     ],
-    "spread": 100,
+    "spread": 150,
     "diff": "0"
    },
    {
@@ -1156,11 +1196,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 1550,
+      "value": 1500,
       "best": false
      }
     ],
-    "spread": 280,
+    "spread": 330,
     "diff": "0"
    },
    {
@@ -1184,11 +1224,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 1280,
+      "value": 1230,
       "best": false
      }
     ],
-    "spread": 140,
+    "spread": 190,
     "diff": "0"
    },
    {
@@ -1196,18 +1236,18 @@
     "name": "込真鍮",
     "cells": [
      {
-      "dealer": "長澤",
-      "value": 1280,
+      "dealer": "宝源",
+      "value": 1240,
       "best": true
      },
      {
-      "dealer": "宝源",
-      "value": 1240,
+      "dealer": "長澤",
+      "value": 1230,
       "best": false
      }
     ],
-    "spread": 40,
-    "diff": "0"
+    "spread": 10,
+    "diff": "-40"
    },
    {
     "group": "真鍮・砲金",
@@ -1220,11 +1260,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 990,
+      "value": 940,
       "best": false
      }
     ],
-    "spread": 10,
+    "spread": 60,
     "diff": "0"
    },
    {
@@ -2203,8 +2243,8 @@
      },
      {
       "dealer": "長澤",
-      "value": 430,
-      "best": true
+      "value": 425,
+      "best": false
      },
      {
       "dealer": "安城貿易",
@@ -2320,11 +2360,11 @@
      },
      {
       "dealer": "長澤",
-      "value": 90,
+      "value": 85,
       "best": false
      }
     ],
-    "spread": 80,
+    "spread": 85,
     "diff": "0"
    },
    {
@@ -2381,11 +2421,11 @@
   ]
  },
  "weekly": {
-  "title": "銀が1週間で-9.0%",
+  "title": "銀が1週間で-13.3%",
   "paragraphs": [
-   "この1週間の相場の動き。銅建値2,020,000（-2.9%）、鉄二級51,000（+0.0%）、金20,930（-2.8%）、銀242.7（-9.0%）、ドル円161.2（+0.5%）、日経平均58,637（-1.7%）、NYダウ48,994（-2.8%）、ビットコイン7,636,021（+2.4%）。",
-   "上がったのは ビットコイン（+2.4%）、ドル円（+0.5%）。下がったのは 銀（-9.0%）、銅建値（-2.9%）、金（-2.8%）。",
-   "この1週間の法規制の記事。新たな収益源「船舶解体」、世界の海運大手も参入（12/14）／第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略（12/13）／スクラップヤードに全国共通の許可制が導入されます。（12/11）／【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す（12/11）／温室効果ほぼ0＋高い冷凍能力＋フロン法対象外 新冷媒R474Bの冷凍設備（12/10）",
+   "この1週間の相場の動き。銅建値2,020,000（-2.9%）、鉄二級51,000（+0.0%）、金20,958（-2.7%）、銀231.1（-13.3%）、ドル円161.2（+0.5%）、日経平均58,684（-1.6%）、NYダウ48,994（-2.8%）、ビットコイン7,565,921（+1.4%）。",
+   "上がったのは ビットコイン（+1.4%）、ドル円（+0.5%）。下がったのは 銀（-13.3%）、銅建値（-2.9%）、NYダウ（-2.8%）。",
+   "この1週間の法規制の記事。小型家電リサイクル法に基づく「再資源化事業計画」の認定を取得（12/14）／新たな収益源「船舶解体」、世界の海運大手も参入（12/14）／第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略（12/13）／スクラップヤードに全国共通の許可制が導入されます。（12/11）／【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す（12/11）",
    "同業の価格差が大きい品目（きょう時点）。CPUセラ長方形(金足)は浜屋60,300円・ケイワイ18,900円で差41,400円、CPUセラ(上)は浜屋60,300円・大畑42,000円で差18,300円、CPU黒は浜屋24,200円・大畑15,000円で差9,200円。"
   ],
   "date": "2026-12-14",
@@ -2878,7 +2918,7 @@
     7577369,
     7576567,
     7684162,
-    7636021
+    7565921
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4002,7 +4042,7 @@
     59354.99,
     59814.04,
     57564.61,
-    58636.55
+    58683.56
    ]
   },
   "東鉄名古屋二級": {
@@ -4386,7 +4426,7 @@
     20805.0,
     21025.0,
     21025.0,
-    20930.0
+    20958.0
    ]
   },
   "銀": {
@@ -4578,7 +4618,7 @@
     236.06,
     235.51,
     235.51,
-    242.66
+    231.11
    ]
   },
   "銅建値": {
@@ -4637,9 +4677,9 @@
  "ai": {
   "lines": [
    "・銅建値2,020,000円（-50,000）、鉄二級51,000円（変わらず）",
-   "・金20,930円（-95）、銀242.66円（+7.15）、ドル円161.2円",
-   "・法規制：新たな収益源「船舶解体」、世界の海運大手も参入（12/14）"
+   "・金20,958円（-67）、銀231.11円（-4.40）、ドル円161.2円",
+   "・法規制：小型家電リサイクル法に基づく「再資源化事業計画」の認定を取得（12/14）"
   ],
-  "at": "12/14 14:55"
+  "at": "12/14 17:39"
  }
 }
