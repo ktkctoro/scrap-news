@@ -1,5 +1,5 @@
 {
- "updated": "12/15 21:14",
+ "updated": "12/15 23:44",
  "fx": {
   "usdjpy": 161.87,
   "date": "2026-12-14"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,367,298",
+    "value": "7,278,153",
     "unit": "円",
-    "diff": "-2.7%"
+    "diff": "-3.9%"
    },
    {
     "name": "日経平均",
@@ -46,13 +46,29 @@
    },
    {
     "name": "NYダウ",
-    "value": "48,500",
+    "value": "48,459",
     "unit": "$",
-    "diff": "-1,921"
+    "diff": "-2,280"
    }
   ]
  },
  "items": [
+  {
+   "cat": "gen",
+   "label": "業界",
+   "title": "大畑商事、全4ヤードで「クリスマス大抽選会」を12月24日・25日に開催",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PYjhHOFgyRHRkWFV3c0VOc3Y1UnBSTHQ4bmdRWExrTHJyLUdVc0YxcTdoTFY1QTJUZXdwOE1RcTk5aWtqMmo3eWpnNTFQQzhiYnVlaThfQlFKS240N1dzTl83YlNwYm9obGxiZGVjS3kxQQ?oc=5",
+   "published": "2026-12-15T22:40:02+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、半減期前の価格パターンが再び出現＝グラスノード",
+   "source": "CoinPost",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Cd3RzVFpaaUZ1V01LQ3ZWVDJ0UzFHWHhDcGhtY2dSbnpIaXVhaHdlWXc3QmU3NU56QUJmLTE1d01vSXc?oc=5",
+   "published": "2026-12-15T21:30:36+09:00"
+  },
   {
    "cat": "mkt",
    "label": "相場",
@@ -81,10 +97,10 @@
   {
    "cat": "mkt",
    "label": "相場",
-   "title": "銅建値202万円 亜鉛63万7000円 鉛37万5000円に（日刊産業新聞）",
+   "title": "銅建値202万円 亜鉛63万7000円 鉛37万5000円に",
    "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PTTFGM0JkZ0RWd1YyeGttX21YajRLS1ZoYk1QRC1pRGJLSXNsa0FPUHA1M3RiQmgyRFBvbXdlVmtsOFZMTXBGYlJlcm44ODVudE9NYjI1dEhXX28zWnpfVE1jbW1lMzFJM0s3dHRqb0gydEM4Q25HNTdlWUVlaXc?oc=5",
-   "published": "2026-12-15T15:35:06+09:00"
+   "link": "https://news.yahoo.co.jp/articles/93ee5ec98969a96cfcda3d8827cad9f1c028b0fe",
+   "published": "2026-12-15T15:42:00+09:00"
   },
   {
    "cat": "mkt",
@@ -137,19 +153,18 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン保有最大手の米企業に約3.8兆円の含み損、買い増し",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/52d5c4cdd985f84b7ab44e8ce64b04692bb2c81d",
-   "published": "2026-12-15T08:15:00+09:00",
-   "dups": 1
+   "title": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
+   "source": "CoinPost",
+   "link": "https://coinpost.jp/?p=752304",
+   "published": "2026-12-15T09:30:00+09:00"
   },
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン4年周期は健在 次の下値予想",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvcHMtWFVCSm1KUld5NkxaWVlub0xfMWhtSVRYN3hIdjUyemZQOVd4c1c0Q0tIT0JiRVM4RTJ1UXNsclp3TkFsQ0o0dWQ4eDBkcDdEc0FaSlJtd0gyc3FTSm5FMXVTR2p4Tllqa3VXVnlhbEU?oc=5",
-   "published": "2026-12-15T07:00:00+09:00"
+   "title": "ビットコイン保有最大手の米企業に約3.8兆円の含み損、買い増し",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/articles/52d5c4cdd985f84b7ab44e8ce64b04692bb2c81d",
+   "published": "2026-12-15T08:15:00+09:00"
   },
   {
    "cat": "mkt",
@@ -187,9 +202,9 @@
    "cat": "dc",
    "label": "AI・DC",
    "title": "データセンター向け DAC ケーブル市場：2026 年規模 10.17 億米ドル",
-   "source": "CNET Japan",
-   "link": "https://japan.cnet.com/release/31233027/",
-   "published": "2026-12-15T01:00:00+09:00"
+   "source": "Game*Spark",
+   "link": "https://www.gamespark.jp/release/dreamnews/20261215/335999.html",
+   "published": "2026-12-15T03:00:00+09:00"
   },
   {
    "cat": "law",
@@ -214,6 +229,14 @@
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSzdVNmN2dHA0SGwzUHlZcVBHQjhkSC1EYnN6NEUxTXFYOWg5cVhrVzNLbGZBQy1LenFTdndtX3VMb2hVb2o5R185RkNPRE5kTDB4QjFyYlVJNnNRSUxuOUY2R01sTFB4QWVlLU93?oc=5",
    "published": "2026-12-14T18:51:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅建値、5万円下げ 亜鉛は1万8000円上げ",
+   "source": "日本経済新聞",
+   "link": "https://www.nikkei.com/article/DGXZQOUB143XD0U6A211C2000000/",
+   "published": "2026-12-14T15:42:00+09:00"
   },
   {
    "cat": "mkt",
@@ -674,6 +697,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "お買い物ついでに不用品を売却！北千住マルイで「トレファク買取イベント」を12月1日(火)より開催",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WUp6UzdVVnhoY3Jtc3RDT0hkX19ZNlI4V2NSR1VDNmdrdUUteVZjQzM4b3R6VzJsZDlRdlRXVzRTZU1sV2RETmRDaWI3blo1a1l5SkhYRy0xOEJxdHA0d1RrX19jaTJFWnc?oc=5",
+   "published": "2026-11-24T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "【独自】静岡県｢金属くず営業条例｣、6月施行後初の違反疑い 買い取り業経営の中国籍男を逮捕",
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tNExmaHQwcTcyZFUzVGRWdHdza19NN1dSYmRaQlNQZE9VSXhZQ0hWZk5KLURnTXVwalRQdGQ1d1A4VHhTUk9Kb3JXQUsxUQ?oc=5",
@@ -730,17 +761,17 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "破砕・選別ラインで混合廃棄物を徹底リサイクル こっこー、東広島リサイクルセンターを全面刷新 地域の再資源化促進に貢献",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwTmtld2IyaFZfYktRVHpnTExQTXoxM29aZXY2T1ctb1N4TkxkdHgxMGxRZXBOSjVRenRxRXFUOV9fdzV6d2c5Q1lyTUdfX3AxbWVPMzFkRzRkbTlBOU9DMFI3aTV1bEhoUjFpRlBKYWk0MEZnOGpwSk45TQ?oc=5",
+   "title": "ギロチンダスト、埋め立てずリサイクル率7割 中四国初の破砕・選別設備稼働",
+   "source": "環境ビジネスオンライン",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q29SakdVRUgyMG9LU21xOFgyQlMwQm5uYXcwcnQ0N3QzazVEeER2Ulc3MWdJMzg3TlJRTkdoWXVKSWRXWm05dW1XTHVib3NnMEVLMVlGemNqcDBHNmVxNmV2b3NQcmRnZUg0YXRLTXZNUXk4T0U2MHk0V3g?oc=5",
    "published": "2026-11-18T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "ギロチンダスト、埋め立てずリサイクル率7割 中四国初の破砕・選別設備稼働",
-   "source": "環境ビジネスオンライン",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q29SakdVRUgyMG9LU21xOFgyQlMwQm5uYXcwcnQ0N3QzazVEeER2Ulc3MWdJMzg3TlJRTkdoWXVKSWRXWm05dW1XTHVib3NnMEVLMVlGemNqcDBHNmVxNmV2b3NQcmRnZUg0YXRLTXZNUXk4T0U2MHk0V3g?oc=5",
+   "title": "破砕・選別ラインで混合廃棄物を徹底リサイクル こっこー、東広島リサイクルセンターを全面刷新 地域の再資源化促進に貢献",
+   "source": "環境新聞オンライン",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwTmtld2IyaFZfYktRVHpnTExQTXoxM29aZXY2T1ctb1N4TkxkdHgxMGxRZXBOSjVRenRxRXFUOV9fdzV6d2c5Q1lyTUdfX3AxbWVPMzFkRzRkbTlBOU9DMFI3aTV1bEhoUjFpRlBKYWk0MEZnOGpwSk45TQ?oc=5",
    "published": "2026-11-18T17:00:00+09:00"
   },
   {
@@ -839,6 +870,14 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lcXY1Nkt6YnFUMjMyTTY2a3VrcVJtOUU1OVZwTjZFZUVwUlJBV1VOamt1VG84cklNRjJJNkp5SHZmRDZLdWRzSS1teXBFLXlxR1NfMDlHbTNHTzBsbkVlQmFmc0I1Z1UzOUZPb0luSFVHZVZRaWlqbU1HYWVTaTg?oc=5",
    "published": "2026-10-29T16:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "相次ぐ金属盗被害、流通経路断ちへ 稲沢署が買い取り事業所での検査公開：ニュース",
+   "source": "中日BIZナビ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4clJqbEU2RzVaRGpLUEV5ZUNiRGh0UVFpZEZENkhRbjZUR3h2cnVabkkzU0xCdWJwLUdmS2k5VHhLdWxLQTg2NzhsQjVOZ1d0OVVmdjlQZXNYZEVIWlEw?oc=5",
+   "published": "2026-10-28T16:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2535,7 +2574,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "v": [
     52093.11,
@@ -2601,7 +2641,8 @@
     50735.17,
     49148.59,
     48993.88,
-    48499.55
+    48499.55,
+    48473.22
    ]
   },
   "ドル円": {
@@ -2927,7 +2968,7 @@
     7576567,
     7684162,
     7679469,
-    7353498
+    7273950
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4689,6 +4730,6 @@
    "・金20,962円（-188）、銀229.46円（-17.60）、ドル円161.87円",
    "・法規制：【発電事業者・EPC向け】「太陽光パネルリサイクル法の最新動向と（12/15）"
   ],
-  "at": "12/15 21:14"
+  "at": "12/15 23:44"
  }
 }
