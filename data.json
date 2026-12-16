@@ -1,5 +1,5 @@
 {
- "updated": "12/17 6:24",
+ "updated": "12/17 7:47",
  "fx": {
   "usdjpy": 162.01,
   "date": "2026-12-16"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,099,805",
+    "value": "7,140,265",
     "unit": "円",
-    "diff": "-3.0%"
+    "diff": "-1.6%"
    },
    {
     "name": "日経平均",
@@ -64,6 +64,14 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
+   "title": "ビットコイン、他の暗号資産を上回る下落率 3年ぶり",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmxwbTZ3bXJZZ2IxcHZxeENaNjlVNDBnMlcydlZMQ25ZTEw1WnVfNlJ3YmJZVmVaS0ZITDZYYzRRenVweGhKckFoREdNUmhtcWZ5OFVQRFp0dHAzeWllS2ZqRUxld2lHa2VxeUdrOTZVZ29oNGc4Nl9mNkN1SzZNUS1MazAxVzBHck1ETW55clZqTl94UklDdHZFN3dSTklKUU1CUlI5VURlN3dBRjFLdXR0QmNXVEtFZE5JQ3dCQWw?oc=5",
+   "published": "2026-12-17T03:22:25+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
    "title": "2026年の市場総括 AIブームとその崩壊、ビットコイン暴落、ドル復活",
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWtnaDNvdGZsYnVlT3B2ekZtV3d5bjg4Q0ZQMjdCRkVsSFFKRktUVm05dVUwMkVaODJrQkJHbXR0LXdseWloSmE0Y09uR3Q3d2R6UzcxYUpuUFQyUTBUWHc3Tm9TMS1pblUzOHVfcW1JSTdPY1d6ZTNlMkFEYlhEam0yU0VvYkV5S0ptUUFJZ3lSV0Q0SFV5X0RzcG1Ga0VhU3pLUVB3TV9OWVgwRFE?oc=5",
@@ -72,9 +80,9 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン終焉論が再浮上 むしろ朗報",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjJPTHdBNnFISTg0bFZmNnFrTnp2OGFmZlRQLVZCeDJDSGljaTFlejNGZFZPc19UaU9IcmM0TDNidzZCUWdNSXQwLWYxRFdFVVoteGJsT0RudlVINEUyTFFCbEd0WGZmU015bkJHOUdmV1RtNDRRcVA5LW9wYzg5a3lBb1NMMnNiU3huYmtON1FZZjg2MVBYYWhBcVEySHY1Ync?oc=5",
+   "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か",
+   "source": "CoinPost",
+   "link": "https://coinpost.jp/?p=752488",
    "published": "2026-12-16T23:00:00+09:00"
   },
   {
@@ -92,6 +100,14 @@
    "source": "Tokyo Brief",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2NTa3hVWlpqeGRyYkt0Q1pwV2JkZU5TRm8zNmVqS2R2Nk54QzFZVkNLa3pKUFR1dUgzeFo4dTVTM2FKaTZQTkE4YmEzQ1gwakVOc3hreFJSdWpGcW5zbXlDc1JacnZxUTdsOGN5dG56OG51Y19FS3ZtbXFMM2ZJcVV2MVNUdm5GU2k2d2t6ME95Q1U?oc=5",
    "published": "2026-12-16T20:00:19+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコインETFの上昇分が消失 = 4万ドルに2億5000万ドルの買い需要",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lTzBuakx2SDZheXdpREtjSVRQYW9ZLVNwbFpvTUg1Uk5jSUxUNFdrUXQ4WG1Zbk9YX25pemxjakJ0dkZDbXhTUVhCUHhXTVhQb3d5ejQzNzhFUDVIdURxaTNyUzgyWVNMb3JVSmk0eDM1cXc?oc=5",
+   "published": "2026-12-16T18:31:27+09:00"
   },
   {
    "cat": "dc",
@@ -117,22 +133,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CUmpMLTFIeENZdXpOczl2UTVPSy1KUlB0Y2s1U3l3c1ZNSzVlZENXTXZwS05kU3k1Uk5EZlhSb1RscWhOZFNZT0RfUlhTUGNmcmFWcjVleGwwSTVJdnV6Sks5YVJrNEFvUnVUczQzMlhoWDZzVHNxbVFSck0?oc=5",
    "published": "2026-12-16T13:55:33+09:00",
    "dups": 1
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、4万4000ドル台に続落｜米国の売り続き一時4万3600ドル台",
-   "source": "CoinOtaku",
-   "link": "https://coinotaku.com/news/articles/258517",
-   "published": "2026-12-16T12:46:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ストラテジーのビットコイン「下限価格」が1万6152ドルに低下 STRC買い戻し後",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzlXOGUxbXRlZmVPYXZ0QXpKczBLVnh2dTVwb1NqVHFiQlhFY2k5SThiekgyVHU1Uk1DdzdhNXktaVczdzdQY1JfYktoWmZvUDRuOXBTaU9wcndIM01jZlhJYU1TcGZmZ0lZNmNnbTVpbnFDVkx5eEt1STMtaDVjS19Za2lLWkp0TkNlRGZvUmg3VEJaX3FLUGljUGMtMm1xemhqU2t1WkdYM2RZOExEYjdUeGQ4YmtXM2c?oc=5",
-   "published": "2026-12-16T12:20:00+09:00"
   },
   {
    "cat": "gen",
@@ -202,10 +202,10 @@
   {
    "cat": "mkt",
    "label": "相場",
-   "title": "銅建値202万円 亜鉛63万7000円 鉛37万5000円に",
+   "title": "銅建値202万円 亜鉛63万7000円 鉛37万5000円に（日刊産業新聞）",
    "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/93ee5ec98969a96cfcda3d8827cad9f1c028b0fe",
-   "published": "2026-12-15T16:35:00+09:00"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PTTFGM0JkZ0RWd1YyeGttX21YajRLS1ZoYk1QRC1pRGJLSXNsa0FPUHA1M3RiQmgyRFBvbXdlVmtsOFZMTXBGYlJlcm44ODVudE9NYjI1dEhXX28zWnpfVE1jbW1lMzFJM0s3dHRqb0gydEM4Q25HNTdlWUVlaXc?oc=5",
+   "published": "2026-12-15T15:35:06+09:00"
   },
   {
    "cat": "mkt",
@@ -240,14 +240,6 @@
    "published": "2026-12-15T12:40:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "【新店舗】高価買取おたからやが山形県新庄市の「ヤマザワ新庄店」に進出！｜「高価買取おたからやヤマザワ新庄店」2026年",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LNHo2cFI0aVV2WGotNFFLTU5qX1FkNXlSaktONmZRZnZTZ2ZmbDVkQWIzeXZEQS1mdV9BQ01MNEUyXzRpSmRoTE9CWm1haTlSOW1MNg?oc=5",
-   "published": "2026-12-15T11:15:25+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "【豊橋市 廃プラ参考ニュース】スクラップ保管・再生に許可制へ",
@@ -278,6 +270,14 @@
    "source": "テレ東BIZ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GaXBva0ZGLVdGVmcwWDVZR1Y4SGk1alNQVEdXR2VMdXZqZW9BcVpxQzhoTnpUeGxSSzZGSWtIUVljTzM3NkhHdzZlekpmYk5PUEprRDRkWVBjcjdsWTRlekN0VQ?oc=5",
    "published": "2026-12-15T05:45:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅の過去最高値、要因は関税か地質か 米政権の動向が鍵",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vREhUbkNEVEhZek9BT0lmZDdmdzZsVTdNa3pjRXJpRmtHWVJqSFBwc25iNjU1ck4td1BXOGhhaHlraHYwajk2SjJiMjNGd1hRLVN2VXRsN2RGWVRZLTc5ZXFZcWVLMmJ2N1ZEQzVjc0dtZw?oc=5",
+   "published": "2026-12-15T05:17:08+09:00"
   },
   {
    "cat": "mkt",
@@ -393,6 +393,14 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZXhYWUMwc1E0M0QycGNidVZzOWdXVnFfUkZuUGhJLXl3ZkpPZkdiaTdCaEdocDNod1ljdW53MmJGZXlvZFIxeE1CN0tJZUlFblEyQ3NPbk42dklxRHI2Q3MwZkMtUVdaZzVrOTVQWHZzeHNZQ1E?oc=5",
    "published": "2026-12-11T09:15:32+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "トウカイテイオー SR★★★ [UA59BT/UPD-1-039](ブースターパック「ウマ娘 プリティーダービー」)通販・買取・相場｜スニダン",
+   "source": "SNKRDUNK",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wYXRTUFJwNGJZM0YtcG5qZXBEWnpoUzUwdnhObUpVV09ibWpOQml4SktRYjBVNXcwbVkzanVHZHdibHBqZTNHMDhsYVk?oc=5",
+   "published": "2026-12-11T06:03:18+09:00"
   },
   {
    "cat": "gen",
@@ -553,10 +561,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "警察署に2回行った。会社員のぼくが古物商許可を取るまでにやった",
-   "source": "note",
-   "link": "https://note.com/kimiken_55/n/nd309180de042",
-   "published": "2026-12-06T13:59:00+09:00"
+   "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
+   "source": "選挙ドットコム",
+   "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
+   "published": "2026-12-07T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -593,6 +601,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
+   "source": "環境ビジネスオンライン",
+   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
+   "published": "2026-12-03T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "「廃棄物を売る」から「資源を循環させる」へ…物流大手NXが挑む新しい収益モデル",
    "source": "ビジネスジャーナル",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5eDBpUF9FbXNvU1RRT2NrM29CNDZRWkpwYzVkVDM2eW5jTEVxMXZLWWF1Uk81anpvbUhtVjVqVll4ZVltVi1DTVNnYnJOWjFxeEdMb1dUZVZmZVk?oc=5",
@@ -625,10 +641,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
-   "published": "2026-12-01T14:55:00+09:00"
+   "title": "環境省、高品位鉄スクラップ生産の実証事業に2件採択。解体時の選別とシュレッダー処理で不純物低減へ",
+   "source": "Circular Economy Hub",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMHhBQzJfNWNVYm4xaWliUlgxZzY2X2lQa0tqRXNSNUdlZ0VfZVVsMnR2eTNYaWxpbWpIeWxWSW1qSEFoVG9vMHNuYzVVLVZCS2R5NFI4RE5NbnZjRW9jZUQ1aGRwa2Vtb3BhY25ra1ViZl9BRkhiRTNaZw?oc=5",
+   "published": "2026-11-30T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -674,8 +690,8 @@
    "cat": "law",
    "label": "法規制",
    "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VWlEY1NrakJzVUhZaHMwbE10ZFZLcmJZNUhvSTYxVzdwanJGUk1ZVlMyYUVCRnIyZlItdGpiOXBoT3ptdUc4SlNVNTh3SG8yT1JCYW12NmFyTmJQX2VWX0lZNEZhcHZXZ3c?oc=5",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GRGZWQ3FtMG5tNUFqd1BObmZsamR1bVFQVHFVNU1IS3lOMndYdXBidTFtaHVXZWVmZzQyX2pZZ1JoaG55WjFfdHhYdWlJbzZCZ080M3UwVVVYZG5zbUhuNDZhLUI0ak1GS0JGa25lTzdGQQ?oc=5",
    "published": "2026-11-26T17:00:00+09:00"
   },
   {
@@ -717,14 +733,6 @@
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tNExmaHQwcTcyZFUzVGRWdHdza19NN1dSYmRaQlNQZE9VSXhZQ0hWZk5KLURnTXVwalRQdGQ1d1A4VHhTUk9Kb3JXQUsxUQ?oc=5",
    "published": "2026-11-24T12:04:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
-   "source": "note",
-   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
-   "published": "2026-11-24T11:05:00+09:00"
   },
   {
    "cat": "law",
@@ -886,14 +894,6 @@
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40X09KY1pfdGxldC1TQndwWmRvamRQT2VIQ25LblR2UURjTlVKY3Q2dHB4Y3VkaHphT3Fjc19FT2lGLWdLYnJWSFhVRUF4V0lLUDFfSy1FOC1XOU1vUkJJSzdua09vb185dGFIX05pcFczU0ttX2d5NDg2dw?oc=5",
    "published": "2026-10-28T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "「世界のゴミ捨て場」健在！ タイ税関、港で金属スクラップに有害な電子廃棄物混入コンテナ発見。",
-   "source": "タイニュース・クロスボンバー",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPY3BCX25KcnNRdXgxWDkyQU9SWjljb2o0Qm9pZnhSUWtueGVTTWtUTTFfUm1yT0pUem0xekxBNlJESW8zR2lZVWU0Z0s4WXM?oc=5",
-   "published": "2026-10-27T16:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2976,7 +2976,7 @@
     7679469,
     7394518,
     7159552,
-    7088494
+    7126233
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4730,6 +4730,6 @@
    "・金20,816円（-47）、銀227.04円（-9.90）、ドル円162.01円",
    "・法規制：【発電事業者・EPC向け】「太陽光パネルリサイクル法の最新動向と（12/15）"
   ],
-  "at": "12/17 6:24"
+  "at": "12/17 7:47"
  }
 }
