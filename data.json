@@ -1,5 +1,5 @@
 {
- "updated": "12/16 16:29",
+ "updated": "12/16 17:58",
  "fx": {
   "usdjpy": 162.04,
   "date": "2026-12-15"
@@ -22,21 +22,21 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,943",
+    "value": "20,816",
     "unit": "円/g",
-    "diff": "+80"
+    "diff": "-47"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "242.99",
+    "value": "227.04",
     "unit": "円/g",
-    "diff": "+6.05"
+    "diff": "-9.90"
    },
    {
     "name": "ビットコイン",
-    "value": "7,165,948",
+    "value": "7,179,205",
     "unit": "円",
-    "diff": "+0.4%"
+    "diff": "-0.4%"
    },
    {
     "name": "日経平均",
@@ -95,21 +95,21 @@
    "published": "2026-12-16T10:19:57+09:00"
   },
   {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、4万4000ドル台に続落｜米国の売り続き一時4万3600ドル台",
+   "source": "CoinOtaku",
+   "link": "https://coinotaku.com/news/articles/258517",
+   "published": "2026-12-16T09:57:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "gen",
    "label": "業界",
    "title": "名古屋駅前のシンボルだったモニュメント「飛翔」、移設断念しスクラップに…９４０万円で売却済み",
    "source": "ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JT1JqdU1Hck9IVUE2YmhqN1oyaXZjZ0xsSHpQOE55OG95MkoyN3BGSXBoeTNJN2NGblNUVjBqOE1fTzFJaFZCdW9ndGZRYTZxbEcxeXpQLWlJTEIxWFZB?oc=5",
    "published": "2026-12-16T09:00:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、4万4000ドル台に続落｜米国の売り続き一時4万3600ドル台",
-   "source": "CoinOtaku",
-   "link": "https://coinotaku.com/news/articles/258517",
-   "published": "2026-12-16T08:28:00+09:00",
-   "dups": 1
   },
   {
    "cat": "gen",
@@ -136,13 +136,20 @@
    "published": "2026-12-16T06:00:00+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "東京製鉄、海上輸送を強化 ＳＹ集荷の鉄スクラップ 長期チャーター3船体制 内航船を長期チャーターし、国内海上輸送能力を強化",
+   "source": "WEB産業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3Uml6d3pUVDd2SmhlZGlqZW9PUGlsblQybTVTbUM0aFBjdXJydThjMS02YnpVUWRMLTREUGtfLVZfeUtab0FYZVJ5Y1NoODFUMW13ZVhzUURBQmxLbkk1Tk1R?oc=5",
+   "published": "2026-12-16T05:50:00+09:00"
+  },
+  {
    "cat": "gen",
    "label": "業界",
    "title": "大畑商事、全4ヤードで「クリスマス大抽選会」を12月24日・25日に開催",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PYjhHOFgyRHRkWFV3c0VOc3Y1UnBSTHQ4bmdRWExrTHJyLUdVc0YxcTdoTFY1QTJUZXdwOE1RcTk5aWtqMmo3eWpnNTFQQzhiYnVlaThfQlFKS240N1dzTl83YlNwYm9obGxiZGVjS3kxQQ?oc=5",
-   "published": "2026-12-15T22:40:02+09:00",
-   "dups": 1
+   "published": "2026-12-15T22:40:02+09:00"
   },
   {
    "cat": "dc",
@@ -341,14 +348,6 @@
    "published": "2026-12-13T00:00:00+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す",
-   "source": "プラジャーナル",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Y003SUpBQjdvOEpCb1k4SHgzLTNqbng0TUMycFJEcHVObXZ5N3VZTm50TWNET05jZWRaUnhtY0ZZVG81cUJSTA?oc=5",
-   "published": "2026-12-11T17:00:00+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "JX金属株が一時8.9%安 SMBC日興証券が判断下げ「懸念事項増加」",
@@ -419,14 +418,6 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlLXlkMkxIMTROWVJiN0ZLU0xwazdnVEpRT1BYcjlTWE5KMzRYak9BUXRIVFdweWJDZFozOElpdU9ZZFF5b0RidmpEUG1hOW85dVhadG1kV2dFdG8tV3NrODJMeE9HN05OUWRvXw?oc=5",
    "published": "2026-12-11T05:00:00+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AI開発競争に伴い銅の需要が増加",
-   "source": "ja.laodong",
-   "link": "https://ja.laodong.vn/cong-nghe/nhu-cau-dong-gia-tang-cung-cuoc-dua-phat-trien-ai-1815036.ldo",
-   "published": "2026-12-10T21:46:00+09:00"
   },
   {
    "cat": "mkt",
@@ -502,12 +493,12 @@
    "dups": 1
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "鉄スクラップ12月輸出入札、3カ月ぶり下落 運賃負担を懸念",
-   "source": "日本経済新聞",
-   "link": "https://www.nikkei.com/article/DGXZQOUB094260Z01C26A2000000/",
-   "published": "2026-12-09T17:35:00+09:00"
+   "cat": "law",
+   "label": "法規制",
+   "title": "秘密結社 鷹の爪と神奈川県とのコラボ動画を公開！CO2よりヤバいやつ！？鷹の爪団と学ぶ「フロン」の影響と家庭でできるフロン対策！",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpSmU1b3l3Vl9FMGtQZmw4YkljMTh1c1hsNHdvdGVVMFU2dmNkWjF6OHlGa1FRSk85X1lxSEN4cnN0elhrYmM5dm1Cd2FtYlAzZ29kcXdSdW5zbExrcVJBMnlVS3hTanVJLUE?oc=5",
+   "published": "2026-12-09T15:00:02+09:00"
   },
   {
    "cat": "law",
@@ -589,14 +580,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "警察署に2回行った。会社員のぼくが古物商許可を取るまでにやった",
-   "source": "note",
-   "link": "https://note.com/kimiken_55/n/nd309180de042",
-   "published": "2026-12-06T13:59:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "廃棄物処理法が変わります【豊橋市 廃プラ問題】",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTGFXOFM2bnBqQzJRc1RzNVFQT094QlRDWDNMWUt6SGhxbWppR1F4eGl0amxrNkwzWGN2QWVVcWZNczM3bHR2YjUzVWhYNjdkV2wxRUo5Y2pHOFA0Y0VV?oc=5",
@@ -661,6 +644,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "藤沢市のヤード問題、地上波で報道。今こそ「ヤード条例」を｜日本保守党 さとうひろかず",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDUlFjODVnd0JlVDFLWC1VODR5V3htQ0NXSUozZ21rVFBoTWVVLUdLdENTYUxaWXlGQjJjSzFaVGZWYWVIeGZvSURpYThMd2wwcFd4cHZkaE5XYkxId2JV?oc=5",
@@ -717,6 +708,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "全日本古物鑑定士協会の理事に誠報社代表の松尾匠が就任へ。買取現場の不正を、業界横断の仕組みで防ぐ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbjNDUTJpUUY4XzRTMk43NmNOTnI3YVJkTFZyV2ZvOG1FR0w3UnZQNGpkYXVCd1l3Mm5mM2FPNnZLRlc5NDFfNl8zWk95M25DRVFMTzdQSVFzMUUxNVZIRGtLUXBaeVdQZ0E?oc=5",
+   "published": "2026-11-24T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "お買い物ついでに不用品を売却！北千住マルイで「トレファク買取イベント」を12月1日(火)より開催",
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WUp6UzdVVnhoY3Jtc3RDT0hkX19ZNlI4V2NSR1VDNmdrdUUteVZjQzM4b3R6VzJsZDlRdlRXVzRTZU1sV2RETmRDaWI3blo1a1l5SkhYRy0xOEJxdHA0d1RrX19jaTJFWnc?oc=5",
@@ -729,6 +728,14 @@
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tNExmaHQwcTcyZFUzVGRWdHdza19NN1dSYmRaQlNQZE9VSXhZQ0hWZk5KLURnTXVwalRQdGQ1d1A4VHhTUk9Kb3JXQUsxUQ?oc=5",
    "published": "2026-11-24T12:04:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "2026年の法改正で、スクラップヤードはなぜ都道府県知事の「許可",
+   "source": "note",
+   "link": "https://note.com/kurosaki2b3c/n/nd7f0eb9ec9b4",
+   "published": "2026-11-24T11:05:00+09:00"
   },
   {
    "cat": "law",
@@ -878,6 +885,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "相次ぐ金属盗被害、流通経路断ちへ 稲沢署が買い取り事業所での検査公開：ニュース",
+   "source": "中日BIZナビ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4clJqbEU2RzVaRGpLUEV5ZUNiRGh0UVFpZEZENkhRbjZUR3h2cnVabkkzU0xCdWJwLUdmS2k5VHhLdWxLQTg2NzhsQjVOZ1d0OVVmdjlQZXNYZEVIWlEw?oc=5",
+   "published": "2026-10-28T16:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "リサイクルビジネスが挑むパラダイムシフト（3） 「ヤード規制」の意義と衝撃 廃棄物処理法が直面する分岐点",
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40X09KY1pfdGxldC1TQndwWmRvamRQT2VIQ25LblR2UURjTlVKY3Q2dHB4Y3VkaHphT3Fjc19FT2lGLWdLYnJWSFhVRUF4V0lLUDFfSy1FOC1XOU1vUkJJSzdua09vb185dGFIX05pcFczU0ttX2d5NDg2dw?oc=5",
@@ -922,14 +937,6 @@
    "source": "ブライトイノベーション",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdFZvYy02ODhoMlNnd1ZBUnNXZ0dLaHJHd0w4d215TjBRZER3UWt4dEt3VVBELTFLQzhROGlqdmZxRlNIay1UUjktbUR5Zk43SmNRWUZMN2VNdw?oc=5",
    "published": "2026-10-21T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "金属リサイクルが見逃せない成長機会である理由",
-   "source": "World Economic Forum",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHQ2RFFkQXVfVXlmNXYwNlVUUkdYMDd3eGVFR1RkYTN1VmcwVS1sdGNtR1dUVldtaWR1MHRISnJLd1U2bXJKanVQTkRkQUV0bjRfMTQtc0sxVUpPclFFMVNQanQ3QTdKM0Q2UUFVd21iczhNX3VmYW1DV1d0RlhTeWIwV2dzQi1kSkltcWtiUmxfaGpRV09rR0xLWVVHTGtRSUgzaldJZw?oc=5",
-   "published": "2026-10-20T05:54:08+09:00"
   },
   {
    "cat": "law",
@@ -2968,7 +2975,7 @@
     7684162,
     7679469,
     7394518,
-    7160567
+    7170458
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4470,7 +4477,7 @@
     21025.0,
     20958.0,
     20962.0,
-    20943.0
+    20816.0
    ]
   },
   "銀": {
@@ -4662,7 +4669,7 @@
     235.51,
     231.11,
     229.46,
-    242.99
+    227.04
    ]
   },
   "銅建値": {
@@ -4723,9 +4730,9 @@
  "ai": {
   "lines": [
    "・銅建値1,960,000円（-60,000）、鉄二級51,000円（変わらず）",
-   "・金20,943円（+80）、銀242.99円（+6.05）、ドル円162.04円",
+   "・金20,816円（-47）、銀227.04円（-9.90）、ドル円162.04円",
    "・法規制：【発電事業者・EPC向け】「太陽光パネルリサイクル法の最新動向と（12/15）"
   ],
-  "at": "12/16 16:29"
+  "at": "12/16 17:58"
  }
 }
