@@ -1,5 +1,5 @@
 {
- "updated": "12/18 3:05",
+ "updated": "12/18 4:59",
  "fx": {
   "usdjpy": 161.19,
   "date": "2026-12-17"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,471,880",
+    "value": "7,400,923",
     "unit": "円",
-    "diff": "+7.9%"
+    "diff": "+4.3%"
    },
    {
     "name": "日経平均",
@@ -46,13 +46,21 @@
    },
    {
     "name": "NYダウ",
-    "value": "48,914",
+    "value": "48,931",
     "unit": "$",
-    "diff": "-234"
+    "diff": "-217"
    }
   ]
  },
  "items": [
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅価格、供給懸念で1年ぶり安値から急反発 - Investing.com",
+   "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DTHNKTmptM005X1l5d3ZGSDVmUXpqek9CaERpa1hqVTJBSHZHdlNwTnpad1lBSkVkckNfdEgxWWJ6YmJsYUVPczMwc0wycGNhX1JHTHphRTE2SkhEaENDb2s0eDZQYUJMU21yN21SZXZlbmNKOVE?oc=5",
+   "published": "2026-12-18T04:14:00+09:00"
+  },
   {
    "cat": "btc",
    "label": "ビットコイン",
@@ -86,14 +94,6 @@
    "published": "2026-12-17T18:38:54+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン急落で年末高期待後退 デジタル資産法案巡る違憲論争",
-   "source": "DigitalToday",
-   "link": "https://www.digitaltoday.co.kr/jp/view/140351/santa-rally-vanishes-constitutional-row-spreads-over-digital-asset-law",
-   "published": "2026-12-17T17:25:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "建設リサイクル法等に関する一斉パトロールの実施結果|12月",
@@ -108,6 +108,14 @@
    "source": "山口新聞 電子版",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLWFdZSTZ1NmpnRmdGQlUzMTJoaTJ6YmE3RlRHRmdjWHowc28wTUpua1M1bWtSVW1WUXBrZVk1cHpyOENnc2wwVGc0QnhmRWtDZlVBMHhoUi1wNEl1UWstcERIS042QVljTHc?oc=5",
    "published": "2026-12-17T17:00:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "公開鍵が露出したビットコイン、約92万BTC減少 バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
+   "source": "Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wb0hnNzJoSDlHdlllSGN2ZEdrSFg0Y2RuNkRfRjN2VlRmXzFUSWItOXNMS0pzRTJaUUNNZFBaR1FZNWpuTUJQM25LX041ekxH?oc=5",
+   "published": "2026-12-17T16:15:31+09:00"
   },
   {
    "cat": "mkt",
@@ -243,8 +251,8 @@
    "cat": "dc",
    "label": "AI・DC",
    "title": "データセンター向け DAC ケーブル市場：2026 年規模 10.17 億米ドル",
-   "source": "RBB TODAY",
-   "link": "https://www.rbbtoday.com/release/dreamnews/20261215/1426184.html",
+   "source": "アニメ！アニメ！",
+   "link": "https://animeanime.jp/release/dreamnews/20261215/334543.html",
    "published": "2026-12-15T17:00:00+09:00"
   },
   {
@@ -471,10 +479,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業停止に 対策法初適用",
+   "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業",
    "source": "産経ニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WMmhBY21IM21aQlQ1MTZvdHR3OG1rUkF3TzA1OXZTekFaNGEwbVM0MTF0Q0YwR1NIblo4YjB2WHI0bU5OempvUDRxeXVjTnhuUnF2cTlpWTZtQXNNX3F6NG94U01aaUNPMTBTZlBmMjF0SUM2c0E?oc=5",
-   "published": "2026-12-08T17:00:00+09:00",
+   "link": "https://www.sankei.com/article/20261208-UHZMGKHNGFLSPIPGWDSTLOEB4M/",
+   "published": "2026-12-08T17:45:00+09:00",
    "dups": 2
   },
   {
@@ -488,18 +496,18 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "客の本人確認せず銅線買い取り 都内の業者を初の営業停止処分",
-   "source": "NHKニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HOW1wU1BSakw3UmtGV0hRTktVaXZqUFFJQXk3OUdvbHNXWkZZczJqSDMtQzBnY2ZiWmhDVDg2cU9MMVREbUZVeEJfWm9KZjI1czVFeFo4cEljOG1ULUVj?oc=5",
-   "published": "2026-12-07T19:29:00+09:00",
+   "title": "本人確認せずに銅線ケーブルを買い取り…東京・あきる野市の金属買い取り業者に90日間の営業停止命令 「金属盗対策法」施行後全国初",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBENnpqRzQyX3U3QmRKZmdkWFhmUlV6b0ptVU9sN21sX2JxbVJ5Ulc2bm1KdjZLMDNQYXRrSWhRMXhqemVpV1hzam5RZ0otX1pFNkJqQjhtMA?oc=5",
+   "published": "2026-12-07T22:19:00+09:00",
    "dups": 1
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "銅線ケーブル買い取り業者に営業停止命令、新法初適用 本人確認せず",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ualdSdVhXNXBWVWZZNjNzY1JTUnJBZnRxM2NEcW9KSVg3dlZMcjJWaUkta3ZjWDN6Y21kamlGR0c4a19QdEFNUlkxMENiRWo1UzhwUVNzM2gzUWF3bnVORGRXWEJjZnRfaE5DRw?oc=5",
+   "title": "本人確認せず銅線買い取りか、全国初の営業停止処分 業者「客減る」（朝日新聞）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
    "published": "2026-12-07T17:00:00+09:00"
   },
   {
@@ -549,14 +557,6 @@
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
    "published": "2026-12-03T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
-   "source": "環境ビジネスオンライン",
-   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
-   "published": "2026-12-03T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -625,14 +625,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "家庭でできるフロン対策",
-   "source": "神奈川県",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QNnBrWmprYmN2dUc1OVFpR2VyR0xOTGVnY2w3dXBPQzBoTzFoZkRWRzNHX1pfX2NKWlh6ekNROU9JQTVJdTdHbktHbEhJYS12QkJkeDRhZC12cV9qM21ua0lNcw?oc=5",
-   "published": "2026-11-27T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "アニメ『秘密結社 鷹の爪』とコラボ！フロンの排出阻止を伝える動画を作成",
    "source": "神奈川県",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PRjAzQVhUdEc3RHUyRHZNTHhYYjlodXE2QjVYM19MYlJWcXFjeHdTaC0zMkQ1SUstVEhHTHZPN0NQTTUzaUhLeFpwSXFQY2dKek5NQl9ReGUtZ2dqbTRsSXVZdlVGQQ?oc=5",
@@ -676,14 +668,6 @@
    "title": "ヤード条例はわたしが掲げる政策のひとつ 藤沢市は「注視」から「行動」へ｜日本保守党 さとうひろかず",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pVXVTOUNwaXU5NzVrZWlqYW1kbVFUQVZKOHFtOHRqemVkSmNBZ1pLUHVMQktQUGw4alJSLUhhbFpmMWRRTXZXSGN6Qkp3dkxXM0MxQzBRZkVkSnpaa3VV?oc=5",
-   "published": "2026-11-24T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "全日本古物鑑定士協会の理事に誠報社代表の松尾匠が就任へ。買取現場の不正を、業界横断の仕組みで防ぐ",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbjNDUTJpUUY4XzRTMk43NmNOTnI3YVJkTFZyV2ZvOG1FR0w3UnZQNGpkYXVCd1l3Mm5mM2FPNnZLRlc5NDFfNl8zWk95M25DRVFMTzdQSVFzMUUxNVZIRGtLUXBaeVdQZ0E?oc=5",
    "published": "2026-11-24T17:00:00+09:00"
   },
   {
@@ -834,10 +818,26 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "古物商許可があれば出張買取はできる？買取できる場所・行商の",
+   "source": "note",
+   "link": "https://note.com/fabikobutsu/n/na2c672970d77",
+   "published": "2026-11-03T19:01:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "「身分確認すると客が来なくなる」盗まれた電線ケーブルを常習的に買い取りか 金属買取業者に家宅捜索 東京・あきる野市",
    "source": "日テレNEWS NNN",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4S2czUzdXM3BuVk9JaHhtN0gtdUc2M1dGLTU3OG44WTh5QjFZU1lhM3Y0Q2hYeFdhdVB3MDhPekFzbTQ5TGxPUWs4RUw2eHFWSGFGS082bEpGZ3FnanBsT2FJWENfMWprcllNaWZCVnpiS0ZvbjJLd2NBcHo?oc=5",
    "published": "2026-11-02T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "「明細を見ながら1行ずつ入力する」仕事をなくす。古物商",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000191744.html",
+   "published": "2026-11-01T01:16:00+09:00"
   },
   {
    "cat": "law",
@@ -2626,7 +2626,7 @@
     48499.55,
     47713.51,
     47916.42,
-    48906.96
+    48940.53
    ]
   },
   "ドル円": {
@@ -2954,7 +2954,7 @@
     7394518,
     7159552,
     7134108,
-    7495446
+    7434934
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4706,6 +4706,6 @@
    "・金20,808円（-135）、銀241.45円（+0.11）、ドル円161.19円",
    "・法規制：建設リサイクル法等に関する一斉パトロールの実施結果|12月（12/17）"
   ],
-  "at": "12/18 3:05"
+  "at": "12/18 4:59"
  }
 }
