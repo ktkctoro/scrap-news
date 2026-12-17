@@ -1,8 +1,8 @@
 {
- "updated": "12/17 9:59",
+ "updated": "12/18 3:05",
  "fx": {
-  "usdjpy": 162.01,
-  "date": "2026-12-16"
+  "usdjpy": 161.19,
+  "date": "2026-12-17"
  },
  "manual": {
   "tiles": [
@@ -34,21 +34,21 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,188,585",
+    "value": "7,471,880",
     "unit": "円",
-    "diff": "+0.2%"
+    "diff": "+7.9%"
    },
    {
     "name": "日経平均",
-    "value": "58,893",
+    "value": "59,766",
     "unit": "円",
-    "diff": "+1,328"
+    "diff": "+2,201"
    },
    {
     "name": "NYダウ",
-    "value": "47,916",
+    "value": "48,914",
     "unit": "$",
-    "diff": "-2,819"
+    "diff": "-234"
    }
   ]
  },
@@ -56,10 +56,66 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン「売られすぎの修正進む」 ビットバンクの長谷川氏",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oa1JLb3VxaVdIZEZNemIzRXBrQmpRMlJQMVQ1bGo2ZE5JV1hEM2YyazFKYmxhc05xZGx0QkI3RGZZTHJseXl6UTVmZDdacDNKdWhidzh2VnR6T0NpMXZ6X3A4bTgzTTNUS2EzdQ?oc=5",
-   "published": "2026-12-17T08:15:00+09:00"
+   "title": "BTCに最も不気味なシグナル点灯 過去の傾向は強気：Crypto Daily",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVJBYzZxbW1BUkJCTGJna0N4WTAteXNzeVFJeUtVNjVpOTZqUE9FZTJ1T1VWSk5GSC1VcDVVblFzZGZVNGhHbGtycUZJMUhheFdWNE9QcDVnNDZjNTZwLVZwcUpqYXlab1Y1X08zbGRoRDE4bWFpUlRScXBaV3dfMU5mUkg1QzJ6X0VpRGZkck0yVnRBQl84VHRza0VDZXY0YjUwZGprWC1JV0xhRGJhOEhn?oc=5",
+   "published": "2026-12-17T21:53:44+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル 現価格の約3倍",
+   "source": "Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lVXI1U3JRLUxOd2loNXVsR3hzVXBFUjFpYWVlZ3Npam56eHJNWUFFSjlXd2c0R1NLX0JMNGVCTV9STDZWdk1fbVNEam9UcjlG?oc=5",
+   "published": "2026-12-17T20:21:18+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、4万5000ドルでも700万円割れ？ 日銀の政策決定を前に円高の影響を試算",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2R0ptN0xrQ05kU2JzRzFWdmRscThNMkREb09LQUNiRTY0QWRfNXJLYVNMaE5WaGlsWW9qXy1sdE82dTRQMXFBOXFWREx0MjQ0ZGxwWFJFeXR1Qlc0NHA0S28xb053VjVPZEJuSklzUE8?oc=5",
+   "published": "2026-12-17T19:06:37+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "弱気相場のどん底でもビットコイン先物から誰も手を引かず その意味",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2xPV0h2LTVEUk03V1lNMUxhMnNQVW4yRDFmUENlUE94OFhIbmExSUJqUlhwemhLdDhBcmZsR3RCSERuc1BXYXg3cjhsNTA5VEFxTk1JS3R6N05oUXV1QlBHWVRvbFZVbjRwQW1oVjlXdHEzT193QTFmUnBrekRRMU8yX3ExX3J3eXJVdDI5TllhNHFDSzVMd3ZSdnMxX0NyTU81WF9OcXlNVzI2Nk84VHY2SVRWTlhHeFRtOEVBeTB5bnd3bHRYTUtPVQ?oc=5",
+   "published": "2026-12-17T18:38:54+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン急落で年末高期待後退 デジタル資産法案巡る違憲論争",
+   "source": "DigitalToday",
+   "link": "https://www.digitaltoday.co.kr/jp/view/140351/santa-rally-vanishes-constitutional-row-spreads-over-digital-asset-law",
+   "published": "2026-12-17T17:25:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "建設リサイクル法等に関する一斉パトロールの実施結果|12月",
+   "source": "都庁総合ホームページ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wNzhzM0hqSVd2SVpram5ISl9CN0NMQ3VKMVI4TS02b1JKajl5NFhoRUJnX3ZxZTRFYTVWQ2x5a1pIdUpsZG9xbDRFTjZ4czNfdjV6TnhGMmlvdEdBMlROeDJVeE1FSGtvbHJXd29IRC12Vlkx?oc=5",
+   "published": "2026-12-17T17:02:26+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "【先行】山口市に匿名市民が金地金を寄付/約３千万円相当「インフラ整備に」",
+   "source": "山口新聞 電子版",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLWFdZSTZ1NmpnRmdGQlUzMTJoaTJ6YmE3RlRHRmdjWHowc28wTUpua1M1bWtSVW1WUXBrZVk1cHpyOENnc2wwVGc0QnhmRWtDZlVBMHhoUi1wNEl1UWstcERIS042QVljTHc?oc=5",
+   "published": "2026-12-17T17:00:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅鉱山の買収：価格、コスト、株主還元 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjBpeXRjeHVfRUdkd2d6TE0xYjZoR3VmUUdsWkRRMG1Wdks4YngzMEw5NG8wdHRwUGVwRmhLMldweXVpWXk0cm92c2hOd05faHJITlFOTmZuMjh3SlhpeVNJUlJ6TWRNLWtEb0lXZFdqbmdZSGstRHVYSmhQQmdxUlJaN2V2WVRNSERIOUxfTE4?oc=5",
+   "published": "2026-12-17T04:32:47+09:00"
   },
   {
    "cat": "mkt",
@@ -68,38 +124,6 @@
    "source": "ダイヤモンド・オンライン",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kVXkzajRTYWJDemRPNnFGWlJxRHllUWsxLWlhTnUzeEIwOFB4bXlvU25IQl9SbWtEN2RNSmlwQ3NqbkNyalJyQkV5OW8?oc=5",
    "published": "2026-12-17T04:14:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、他の暗号資産を上回る下落率 3年ぶり",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmxwbTZ3bXJZZ2IxcHZxeENaNjlVNDBnMlcydlZMQ25ZTEw1WnVfNlJ3YmJZVmVaS0ZITDZYYzRRenVweGhKckFoREdNUmhtcWZ5OFVQRFp0dHAzeWllS2ZqRUxld2lHa2VxeUdrOTZVZ29oNGc4Nl9mNkN1SzZNUS1MazAxVzBHck1ETW55clZqTl94UklDdHZFN3dSTklKUU1CUlI5VURlN3dBRjFLdXR0QmNXVEtFZE5JQ3dCQWw?oc=5",
-   "published": "2026-12-17T03:22:25+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "2026年の市場総括 AIブームとその崩壊、ビットコイン暴落、ドル復活",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWtnaDNvdGZsYnVlT3B2ekZtV3d5bjg4Q0ZQMjdCRkVsSFFKRktUVm05dVUwMkVaODJrQkJHbXR0LXdseWloSmE0Y09uR3Q3d2R6UzcxYUpuUFQyUTBUWHc3Tm9TMS1pblUzOHVfcW1JSTdPY1d6ZTNlMkFEYlhEam0yU0VvYkV5S0ptUUFJZ3lSV0Q0SFV5X0RzcG1Ga0VhU3pLUVB3TV9OWVgwRFE?oc=5",
-   "published": "2026-12-17T01:01:47+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン終焉論が再浮上 むしろ朗報",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjJPTHdBNnFISTg0bFZmNnFrTnp2OGFmZlRQLVZCeDJDSGljaTFlejNGZFZPc19UaU9IcmM0TDNidzZCUWdNSXQwLWYxRFdFVVoteGJsT0RudlVINEUyTFFCbEd0WGZmU015bkJHOUdmV1RtNDRRcVA5LW9wYzg5a3lBb1NMMnNiU3huYmtON1FZZjg2MVBYYWhBcVEySHY1Ync?oc=5",
-   "published": "2026-12-16T23:00:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "イーサ（ETH）急落でステーブルコインのUSDTが暗号資産の時価総額2位に Crypto Daily",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2lyb1dPMFFZQ0ZxMFE4ek5EOW5uQzU1VjdEckp0WVA3SUtRZGY3RGtNYjljNzBDRkUtTnpCX3VCb0gyUlR2elJqS2VOekFFa1FKUUpHRmdISmlDa2NEa3VPMG12RzNlY0dySlhNZDNJeFlPQ3BiT3Q2MjJscjhjUnE2RWRQTUdhV0FwSE5aSEVzMHFCeVlmUHhabl9neE5FLU5uNUszYS1URW9OSUpRYkNUT3BNYmhT?oc=5",
-   "published": "2026-12-16T21:26:08+09:00"
   },
   {
    "cat": "gen",
@@ -124,6 +148,14 @@
    "source": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KMjV0TGZfQmFlSXRFckpYSlg2Y0k1Y1RERU5OWXNackFGUmVOMWhkd05HQ2Y3dzBFbnMw?oc=5",
    "published": "2026-12-16T15:22:16+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "【豊橋市 廃プラ参考ニュース】スクラップ保管・再生に許可制へ",
+   "source": "選挙ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1U0tHVWQ4R2tlbmNHa2VweEo4WEo4QkhNeWliNmZFUVQxcEw1VHk5QUdScUtLUnVUSnpnSmNhQXo4WklRclFfeDVKWFQzVlQxbHdsaXJiNTdUbTNBMWVB?oc=5",
+   "published": "2026-12-16T13:58:39+09:00"
   },
   {
    "cat": "gen",
@@ -164,7 +196,7 @@
    "title": "大畑商事、全4ヤードで「クリスマス大抽選会」を12月24日・25日に開催",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PYjhHOFgyRHRkWFV3c0VOc3Y1UnBSTHQ4bmdRWExrTHJyLUdVc0YxcTdoTFY1QTJUZXdwOE1RcTk5aWtqMmo3eWpnNTFQQzhiYnVlaThfQlFKS240N1dzTl83YlNwYm9obGxiZGVjS3kxQQ?oc=5",
-   "published": "2026-12-15T22:40:02+09:00",
+   "published": "2026-12-16T04:40:00+09:00",
    "dups": 1
   },
   {
@@ -174,6 +206,22 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ZVZKeWZQM2daUjhIZjNJdTMyVVVmUk5SX0cyRGtZdFRxVnVIQXVWTjI0Tm5UenRRZ1l6Z2tkVHRkem1jVjB6YXdUTjF4SUthLWVtZWpuWHN3NlNMczItVjEwN1VqLUpqQVYzQg?oc=5",
    "published": "2026-12-15T18:55:37+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "田中貴金属、2027年1月から店頭で金を売り買いするにも会員登録が必須に。50gの地金を買ってすぐ売るといくら減る？（LIMO）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UWltaWdDTEhRcHhrRkprRU9UZlJNZVpTRS10dC1WMDZubFd6WlpCN05IVTloVGpQTkc4cS1jRXRmbVBGUUpra25mMG5ITVB2eFdYR0F3Vm4xWTFlUk1UQkNKLXdreEhBek05TGdkdUVmeGZIdWRzY1VfdkRTRWM?oc=5",
+   "published": "2026-12-15T18:18:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅建値6万円安 196万円に改定 海外大幅続落受け",
+   "source": "産業新聞社",
+   "link": "https://www.japanmetal.com/news-h20261215151956.html",
+   "published": "2026-12-15T18:05:00+09:00"
   },
   {
    "cat": "mkt",
@@ -195,8 +243,8 @@
    "cat": "dc",
    "label": "AI・DC",
    "title": "データセンター向け DAC ケーブル市場：2026 年規模 10.17 億米ドル",
-   "source": "アニメ！アニメ！",
-   "link": "https://animeanime.jp/release/dreamnews/20261215/334543.html",
+   "source": "RBB TODAY",
+   "link": "https://www.rbbtoday.com/release/dreamnews/20261215/1426184.html",
    "published": "2026-12-15T17:00:00+09:00"
   },
   {
@@ -246,14 +294,6 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LNHo2cFI0aVV2WGotNFFLTU5qX1FkNXlSaktONmZRZnZTZ2ZmbDVkQWIzeXZEQS1mdV9BQ01MNEUyXzRpSmRoTE9CWm1haTlSOW1MNg?oc=5",
    "published": "2026-12-15T11:15:25+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【豊橋市 廃プラ参考ニュース】スクラップ保管・再生に許可制へ",
-   "source": "選挙ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1U0tHVWQ4R2tlbmNHa2VweEo4WEo4QkhNeWliNmZFUVQxcEw1VHk5QUdScUtLUnVUSnpnSmNhQXo4WklRclFfeDVKWFQzVlQxbHdsaXJiNTdUbTNBMWVB?oc=5",
-   "published": "2026-12-15T10:52:25+09:00"
   },
   {
    "cat": "mkt",
@@ -321,14 +361,6 @@
    "dups": 1
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略",
-   "source": "PwC",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnJqU3dsWENwamdjcDE1dUY0V2g3Z0NBRm04YzVIV1lVMWc3Z2xKN3BXLTNISU9hZXdCc2xMM2VHUFZMZ25aVlFLazdRd3YzeHFBWG5zQmM5RS1lWkpzVDBtVWd0d0VWLWQ4cXQtV3VENXVKczd2WXJ3THh1S1hZSVVmVTBEbmFBR1N0UHNhYlJVaGpoZVNrVXBfelFOZw?oc=5",
-   "published": "2026-12-14T09:17:45+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "アーレスティ Research Memo（5）：地金価格転嫁の遅れと中国減速で2027年3月期中間期は営業損失計上 執筆 Fisco - Investing.com",
@@ -371,14 +403,6 @@
    "published": "2026-12-13T00:00:00+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【環境省・スクラップヤード環境対策技術検討会】 改正廃掃法を踏まえた具体的な基準について議論 資源循環の促進も両立する最小限の規制を目指す",
-   "source": "プラジャーナル",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51Y003SUpBQjdvOEpCb1k4SHgzLTNqbng0TUMycFJEcHVObXZ5N3VZTm50TWNET05jZWRaUnhtY0ZZVG81cUJSTA?oc=5",
-   "published": "2026-12-11T17:00:00+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "関東鉄スクラップ市況 弱気ムード 需給緩み電炉買値下げか（日刊産業新聞）",
@@ -393,22 +417,6 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QR0lhcE9ZU1p2dU5oYk5ZcVF1WkNlMDFxdjFHa2FVTi14SjlsRzNqTy1md25SRm1rMU5lbjlKcjc3T0tZN3BTVjJ1aVpRMFZpVkp3eURKZjVEMllhWGNJ?oc=5",
    "published": "2026-12-11T10:15:44+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AIデータセンターの電力変換に新技術 半導体変圧器を実証",
-   "source": "エコノミックニュース",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QeVdGS0dKOVFibzdneDhkTVRVUlpldHFDekpleWhOb0x0NGxnZmZuam9SUXUxc3dXckpMLUhwN0JRUQ?oc=5",
-   "published": "2026-12-11T09:27:00+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "日本のアクティブ光ケーブル（AOC）市場が成長機会を拡大",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZXhYWUMwc1E0M0QycGNidVZzOWdXVnFfUkZuUGhJLXl3ZkpPZkdiaTdCaEdocDNod1ljdW53MmJGZXlvZFIxeE1CN0tJZUlFblEyQ3NPbk42dklxRHI2Q3MwZkMtUVdaZzVrOTVQWHZzeHNZQ1E?oc=5",
-   "published": "2026-12-11T09:15:32+09:00"
   },
   {
    "cat": "gen",
@@ -427,60 +435,12 @@
    "published": "2026-12-11T05:00:00+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AI開発競争に伴い銅の需要が増加",
-   "source": "ja.laodong",
-   "link": "https://ja.laodong.vn/cong-nghe/nhu-cau-dong-gia-tang-cung-cuoc-dua-phat-trien-ai-1815036.ldo",
-   "published": "2026-12-10T21:46:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "田中貴金属、2027年1月から店頭で金を売り買いするにも会員登録が必須に。50gの地金を買ってすぐ売るといくら減る？（LIMO）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UWltaWdDTEhRcHhrRkprRU9UZlJNZVpTRS10dC1WMDZubFd6WlpCN05IVTloVGpQTkc4cS1jRXRmbVBGUUpra25mMG5ITVB2eFdYR0F3Vm4xWTFlUk1UQkNKLXdreEhBek05TGdkdUVmeGZIdWRzY1VfdkRTRWM?oc=5",
-   "published": "2026-12-10T16:01:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "金の地金を年末に売るか、年明けに売るか。田中貴金属は2027年1月から店頭の売買も会員登録が必須で、本人確認は原則マイナンバーカード",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OWHVXa21ST1hZNmVKdF8wMGZrMnF3UDNKNTFqY0JJajF4aEVOR085NzdDU1RheGVxdkZRQWliTHliNFVEZDVvSFNCT2s?oc=5",
-   "published": "2026-12-10T16:01:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "亜鉛建値61万9000円 2.1万円安",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/a56e61921e777464603e1d3ea7ea81367a8bf309",
-   "published": "2026-12-10T14:27:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "中国鉄スクラップ価格 直近反発、下げ止まり",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/090e89e45b1edc2dadd87ae362da766634c03231",
-   "published": "2026-12-10T14:21:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "温室効果ほぼ0＋高い冷凍能力＋フロン法対象外 新冷媒R474Bの冷凍設備",
    "source": "環境ビジネスオンライン",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nd2VWdVkyR1V4LWJQcHhOZER6Z25lRXU1aExXM1JGVmplaVpMTXVQcGxEa0luWUhPelNDWUpfZWVzcDIyUTU3ZjFVNVlESWFfcEhrX0NmVG1ZR3JhSFRESXl1MkpmcVVVM0FfOTg1UnJ5aXpWN1A2MlJWbzY?oc=5",
    "published": "2026-12-10T13:38:43+09:00"
-  },
-  {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "資源循環に戦略的シフト 銅もタングステンもリサイクル原料を強化 田中徹也・三菱マテリアル社長",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZmcxaWtyR0pZQ0hHNTJTSGFHRnBBcXhCcXVHckdjaEN6WVNOcWFPcWMydUFjV2VrQllmQnoyaGNwS3JtUUNPQkt3c0pYNUdUSGNEU1FFVTRiZWhJWWs0WVNrcTZaRS14T3VZa0gxb1NRb0YzTF9OWFBIM0RKazA?oc=5",
-   "published": "2026-12-10T10:11:29+09:00"
   },
   {
    "cat": "law",
@@ -502,14 +462,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "環境省 太陽光パネル再資源化の判断基準案 多量廃棄者に計画届け出義務",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ySzM0NWlpT3ZkUW90MlNwTHZQTkZDT3dOaWp3dkpnVEZGMDBoZEhKVWFMdTBiaVFLZ1hfMS1peXdFc0QwdFJQcWwyZTBxQmRHdnJwTmJXaUFCdnp5ZnhVMnF0NlpUYXlhbU5iZDd5Z2UzMTRFQ3NUWW9XZw?oc=5",
-   "published": "2026-12-09T07:00:38+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "第２回「資源循環と環境を考える全国大会」開催 循環経済実現へ鹿児島で業界の役割を共有",
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BekgxMDZSbk1WM0RRdUd0SS11ZkZHaGE4UENyTGNiRFBBUXJnZFU1SWVaOGJsMlhQYm1DSFpVNUIzR2dBR1loUWtpcjdSMm90ZjZVTHVBVi01SkxyUWxlalZadEpBc3RoZzNkajdnRWF4ajdpZzBiMUJRTQ?oc=5",
@@ -522,8 +474,8 @@
    "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業停止に 対策法初適用",
    "source": "産経ニュース",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WMmhBY21IM21aQlQ1MTZvdHR3OG1rUkF3TzA1OXZTekFaNGEwbVM0MTF0Q0YwR1NIblo4YjB2WHI0bU5OempvUDRxeXVjTnhuUnF2cTlpWTZtQXNNX3F6NG94U01aaUNPMTBTZlBmMjF0SUM2c0E?oc=5",
-   "published": "2026-12-08T16:45:45+09:00",
-   "dups": 1
+   "published": "2026-12-08T17:00:00+09:00",
+   "dups": 2
   },
   {
    "cat": "law",
@@ -536,19 +488,11 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "本人確認せずに銅線ケーブルを買い取り…東京・あきる野市の金属買い取り業者に90日間の営業停止命令 「金属盗対策法」施行後全国初 (TBS NEWS DIG Powered by JNN)",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVotVGtla0xPVy1tQ2t6ZjB5dUIzRVl6YnlYMjlSSWR3VnI4RVVOT0ZZU0ZzX0RUWmxSZk91WmIyU0JOZDBqVG81M2p6VmFUaHFkcGwycnBkcmF4Rk1lNjU1UlRSX0RwVTNyX0g1ejY3dE40aThXR2QyRUZ3T3FRZ1FNdy1pM09va21fWFFR?oc=5",
-   "published": "2026-12-07T22:19:05+09:00",
+   "title": "客の本人確認せず銅線買い取り 都内の業者を初の営業停止処分",
+   "source": "NHKニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HOW1wU1BSakw3UmtGV0hRTktVaXZqUFFJQXk3OUdvbHNXWkZZczJqSDMtQzBnY2ZiWmhDVDg2cU9MMVREbUZVeEJfWm9KZjI1czVFeFo4cEljOG1ULUVj?oc=5",
+   "published": "2026-12-07T19:29:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "本人確認せず銅線買い取りか、全国初の営業停止処分 業者「客減る」（朝日新聞）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
-   "published": "2026-12-07T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -565,6 +509,14 @@
    "source": "選挙ドットコム",
    "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
    "published": "2026-12-07T01:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "警察署に2回行った。会社員のぼくが古物商許可を取るまでにやった",
+   "source": "note",
+   "link": "https://note.com/kimiken_55/n/nd309180de042",
+   "published": "2026-12-06T13:59:00+09:00"
   },
   {
    "cat": "law",
@@ -729,6 +681,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "全日本古物鑑定士協会の理事に誠報社代表の松尾匠が就任へ。買取現場の不正を、業界横断の仕組みで防ぐ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbjNDUTJpUUY4XzRTMk43NmNOTnI3YVJkTFZyV2ZvOG1FR0w3UnZQNGpkYXVCd1l3Mm5mM2FPNnZLRlc5NDFfNl8zWk95M25DRVFMTzdQSVFzMUUxNVZIRGtLUXBaeVdQZ0E?oc=5",
+   "published": "2026-11-24T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "お買い物ついでに不用品を売却！北千住マルイで「トレファク買取イベント」を12月1日(火)より開催",
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WUp6UzdVVnhoY3Jtc3RDT0hkX19ZNlI4V2NSR1VDNmdrdUUteVZjQzM4b3R6VzJsZDlRdlRXVzRTZU1sV2RETmRDaWI3blo1a1l5SkhYRy0xOEJxdHA0d1RrX19jaTJFWnc?oc=5",
@@ -756,6 +716,14 @@
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
+   "published": "2026-11-20T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "TASS2026 台湾最大級サステナ展開催 行政院のCE戦略 台湾政府環境部（環境省に相当）資源循環署副署長 許智倫氏 法改正、広報活動も強化",
+   "source": "WEB産業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NTlhaaU56M2xVa2NxT1NTeGZybDVjbS1zb2hCV2RsWmlTWlE1UzIzS3JCRHFLZzh6UHczVFd0M3lPY2NTV0pzcnNVU2k5dGFyeWI4RFRzVlRwNTQ5QWRnWWJGdw?oc=5",
    "published": "2026-11-20T17:00:00+09:00"
   },
   {
@@ -1363,11 +1331,11 @@
      },
      {
       "dealer": "大畑",
-      "value": 360,
+      "value": 350,
       "best": false
      }
     ],
-    "spread": 10,
+    "spread": 20,
     "diff": "0"
    },
    {
@@ -1381,7 +1349,7 @@
      },
      {
       "dealer": "大畑",
-      "value": 330,
+      "value": 310,
       "best": false
      },
      {
@@ -2365,13 +2333,13 @@
       "best": true
      },
      {
-      "dealer": "大畑",
-      "value": 170,
+      "dealer": "長澤",
+      "value": 160,
       "best": false
      },
      {
-      "dealer": "長澤",
-      "value": 160,
+      "dealer": "大畑",
+      "value": 150,
       "best": false
      },
      {
@@ -2590,7 +2558,8 @@
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "v": [
     51778.04,
@@ -2656,12 +2625,12 @@
     48993.88,
     48499.55,
     47713.51,
-    47916.42
+    47916.42,
+    48906.96
    ]
   },
   "ドル円": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-21",
@@ -2727,10 +2696,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
-    155.05,
     155.69,
     157.89,
     157.27,
@@ -2796,7 +2765,8 @@
     161.87,
     162.04,
     162.01,
-    162.01
+    161.19,
+    161.19
    ]
   },
   "ビットコイン": {
@@ -2890,7 +2860,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     12687243,
@@ -2982,12 +2953,12 @@
     7679469,
     7394518,
     7159552,
-    7188174
+    7134108,
+    7495446
    ]
   },
   "基板:マザーボード（Ｃ）": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3079,7 +3050,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     880.0,
@@ -3094,7 +3066,6 @@
     880.0,
     880.0,
     880.0,
-    880.0,
     1050.0,
     1050.0,
     1050.0,
@@ -3147,6 +3118,7 @@
     1050.0,
     1050.0,
     1050.0,
+    940.0,
     940.0,
     940.0,
     940.0,
@@ -3179,7 +3151,6 @@
   },
   "基板:メモリー": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3271,7 +3242,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     10070.0,
@@ -3286,7 +3258,6 @@
     10070.0,
     10070.0,
     10070.0,
-    10070.0,
     13000.0,
     13000.0,
     13000.0,
@@ -3339,6 +3310,7 @@
     13000.0,
     13000.0,
     13000.0,
+    12000.0,
     12000.0,
     12000.0,
     12000.0,
@@ -3371,7 +3343,6 @@
   },
   "基板:電源基板(鉄なし)": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3397,13 +3368,11 @@
     225.0,
     225.0,
     225.0,
-    225.0,
     225.0
    ]
   },
   "基板:Ｃクラス基板": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3495,7 +3464,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     1180.0,
@@ -3510,7 +3480,6 @@
     1180.0,
     1180.0,
     1180.0,
-    1180.0,
     2000.0,
     2000.0,
     2000.0,
@@ -3563,6 +3532,7 @@
     2000.0,
     2000.0,
     2000.0,
+    1800.0,
     1800.0,
     1800.0,
     1800.0,
@@ -3595,7 +3565,6 @@
   },
   "基板:ＣＰＵグリーン（下）": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3687,7 +3656,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     3600.0,
@@ -3702,59 +3672,59 @@
     3600.0,
     3600.0,
     3600.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
     3600.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
     3600.0,
     3600.0,
     3600.0,
@@ -3787,7 +3757,6 @@
   },
   "基板:Ｄクラス基板": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -3879,7 +3848,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     660.0,
@@ -3894,7 +3864,6 @@
     660.0,
     660.0,
     660.0,
-    660.0,
     1100.0,
     1100.0,
     1100.0,
@@ -3947,6 +3916,7 @@
     1100.0,
     1100.0,
     1100.0,
+    990.0,
     990.0,
     990.0,
     990.0,
@@ -4037,7 +4007,7 @@
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-17"
+    "2026-12-16"
    ],
    "v": [
     64136.25,
@@ -4098,12 +4068,11 @@
     57564.61,
     58683.56,
     58198.21,
-    58889.59
+    58033.11
    ]
   },
   "東鉄名古屋二級": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -4195,12 +4164,12 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
     48000.0,
     48000.0,
-    48000.0,
     48500.0,
     48500.0,
     48500.0,
@@ -4226,6 +4195,7 @@
     50000.0,
     50000.0,
     50000.0,
+    51000.0,
     51000.0,
     51000.0,
     51000.0,
@@ -4295,7 +4265,6 @@
   },
   "金": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -4387,10 +4356,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
-    23194.0,
     23445.0,
     23576.0,
     24247.0,
@@ -4482,12 +4451,12 @@
     20958.0,
     20962.0,
     20816.0,
+    20808.0,
     20808.0
    ]
   },
   "銀": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-19",
@@ -4579,10 +4548,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "v": [
-    328.24,
     333.85,
     338.36,
     362.45,
@@ -4674,6 +4643,7 @@
     231.11,
     229.46,
     227.04,
+    241.45,
     241.45
    ]
   },
@@ -4733,9 +4703,9 @@
  "ai": {
   "lines": [
    "・銅建値1,960,000円（-60,000）、鉄二級51,000円（変わらず）",
-   "・金20,808円（-135）、銀241.45円（+0.11）、ドル円162.01円",
-   "・法規制：【発電事業者・EPC向け】「太陽光パネルリサイクル法の最新動向と（12/15）"
+   "・金20,808円（-135）、銀241.45円（+0.11）、ドル円161.19円",
+   "・法規制：建設リサイクル法等に関する一斉パトロールの実施結果|12月（12/17）"
   ],
-  "at": "12/17 9:59"
+  "at": "12/18 3:05"
  }
 }
