@@ -1,5 +1,5 @@
 {
- "updated": "12/17 7:47",
+ "updated": "12/17 9:59",
  "fx": {
   "usdjpy": 162.01,
   "date": "2026-12-16"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,816",
+    "value": "20,808",
     "unit": "円/g",
-    "diff": "-47"
+    "diff": "-135"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "227.04",
+    "value": "241.45",
     "unit": "円/g",
-    "diff": "-9.90"
+    "diff": "+0.11"
    },
    {
     "name": "ビットコイン",
-    "value": "7,140,265",
+    "value": "7,188,585",
     "unit": "円",
-    "diff": "-1.6%"
+    "diff": "+0.2%"
    },
    {
     "name": "日経平均",
-    "value": "58,033",
+    "value": "58,893",
     "unit": "円",
-    "diff": "-1,781"
+    "diff": "+1,328"
    },
    {
     "name": "NYダウ",
@@ -53,6 +53,14 @@
   ]
  },
  "items": [
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン「売られすぎの修正進む」 ビットバンクの長谷川氏",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oa1JLb3VxaVdIZEZNemIzRXBrQmpRMlJQMVQ1bGo2ZE5JV1hEM2YyazFKYmxhc05xZGx0QkI3RGZZTHJseXl6UTVmZDdacDNKdWhidzh2VnR6T0NpMXZ6X3A4bTgzTTNUS2EzdQ?oc=5",
+   "published": "2026-12-17T08:15:00+09:00"
+  },
   {
    "cat": "mkt",
    "label": "相場",
@@ -80,9 +88,9 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=752488",
+   "title": "ビットコイン終焉論が再浮上 むしろ朗報",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjJPTHdBNnFISTg0bFZmNnFrTnp2OGFmZlRQLVZCeDJDSGljaTFlejNGZFZPc19UaU9IcmM0TDNidzZCUWdNSXQwLWYxRFdFVVoteGJsT0RudlVINEUyTFFCbEd0WGZmU015bkJHOUdmV1RtNDRRcVA5LW9wYzg5a3lBb1NMMnNiU3huYmtON1FZZjg2MVBYYWhBcVEySHY1Ync?oc=5",
    "published": "2026-12-16T23:00:00+09:00"
   },
   {
@@ -100,14 +108,6 @@
    "source": "Tokyo Brief",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2NTa3hVWlpqeGRyYkt0Q1pwV2JkZU5TRm8zNmVqS2R2Nk54QzFZVkNLa3pKUFR1dUgzeFo4dTVTM2FKaTZQTkE4YmEzQ1gwakVOc3hreFJSdWpGcW5zbXlDc1JacnZxUTdsOGN5dG56OG51Y19FS3ZtbXFMM2ZJcVV2MVNUdm5GU2k2d2t6ME95Q1U?oc=5",
    "published": "2026-12-16T20:00:19+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコインETFの上昇分が消失 = 4万ドルに2億5000万ドルの買い需要",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lTzBuakx2SDZheXdpREtjSVRQYW9ZLVNwbFpvTUg1Uk5jSUxUNFdrUXQ4WG1Zbk9YX25pemxjakJ0dkZDbXhTUVhCUHhXTVhQb3d5ejQzNzhFUDVIdURxaTNyUzgyWVNMb3JVSmk0eDM1cXc?oc=5",
-   "published": "2026-12-16T18:31:27+09:00"
   },
   {
    "cat": "dc",
@@ -240,6 +240,14 @@
    "published": "2026-12-15T12:40:00+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "【新店舗】高価買取おたからやが山形県新庄市の「ヤマザワ新庄店」に進出！｜「高価買取おたからやヤマザワ新庄店」2026年",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LNHo2cFI0aVV2WGotNFFLTU5qX1FkNXlSaktONmZRZnZTZ2ZmbDVkQWIzeXZEQS1mdV9BQ01MNEUyXzRpSmRoTE9CWm1haTlSOW1MNg?oc=5",
+   "published": "2026-12-15T11:15:25+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "【豊橋市 廃プラ参考ニュース】スクラップ保管・再生に許可制へ",
@@ -311,6 +319,14 @@
    "link": "https://www.nikkei.com/article/DGXZQOUB143XD0U6A211C2000000/",
    "published": "2026-12-14T18:03:00+09:00",
    "dups": 1
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略",
+   "source": "PwC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnJqU3dsWENwamdjcDE1dUY0V2g3Z0NBRm04YzVIV1lVMWc3Z2xKN3BXLTNISU9hZXdCc2xMM2VHUFZMZ25aVlFLazdRd3YzeHFBWG5zQmM5RS1lWkpzVDBtVWd0d0VWLWQ4cXQtV3VENXVKczd2WXJ3THh1S1hZSVVmVTBEbmFBR1N0UHNhYlJVaGpoZVNrVXBfelFOZw?oc=5",
+   "published": "2026-12-14T09:17:45+09:00"
   },
   {
    "cat": "mkt",
@@ -395,14 +411,6 @@
    "published": "2026-12-11T09:15:32+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "トウカイテイオー SR★★★ [UA59BT/UPD-1-039](ブースターパック「ウマ娘 プリティーダービー」)通販・買取・相場｜スニダン",
-   "source": "SNKRDUNK",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wYXRTUFJwNGJZM0YtcG5qZXBEWnpoUzUwdnhObUpVV09ibWpOQml4SktRYjBVNXcwbVkzanVHZHdibHBqZTNHMDhsYVk?oc=5",
-   "published": "2026-12-11T06:03:18+09:00"
-  },
-  {
    "cat": "gen",
    "label": "業界",
    "title": "平林金属",
@@ -425,14 +433,6 @@
    "source": "ja.laodong",
    "link": "https://ja.laodong.vn/cong-nghe/nhu-cau-dong-gia-tang-cung-cuoc-dua-phat-trien-ai-1815036.ldo",
    "published": "2026-12-10T21:46:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "マグネットコンベヤ市場2035年予測：リサイクルと金属加工の自動化が成長を牽引",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONzQ4M0ZTbjZZeEVERmdXUGJCWW91cHJPNHJrSkVHY3hyRm5JUG1aUVB1dndhYnpORkpLY0Q1cW1EUWZvTkVrUmcxUWZRcVdaN2lSaktsSGJUd3owVHBaV2hNOGZoRHZ4cFo2QTlxb2hTaGRrU3ZCbWlGMEwxcGFSalpsdy05RS03Zk5iV2ptTHg4RWJCeDFKdVFNc09kakM2MXJnb2h5a05UdmlJVnVRNDZmcmFVd2hZeWI3M0h2TWZWWTNMQlZERWlB?oc=5",
-   "published": "2026-12-10T20:51:20+09:00"
   },
   {
    "cat": "mkt",
@@ -545,17 +545,17 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "銅線ケーブル買い取り業者に営業停止命令、新法初適用 本人確認せず",
-   "source": "日本経済新聞",
-   "link": "https://www.nikkei.com/article/DGXZQOUD26ABH0W6A121C2000000/",
-   "published": "2026-12-07T20:00:00+09:00"
+   "title": "本人確認せず銅線買い取りか、全国初の営業停止処分 業者「客減る」（朝日新聞）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
+   "published": "2026-12-07T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "本人確認せず銅線買い取りか、全国初の営業停止処分 業者「客減る」（朝日新聞）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN05hbTlmblYxY2ZGQm5JaTZ6UVlKdFFkQ3RqYUJ1WHdYanlVNFQ5VUIyLXV3Wl9KSGo4OFdOdzlXZzkyX1hHVWVPcEtpaVU0U0FXc3RRdTZZUEdJRzVZYmYzRHVfUDFwc1FqcUlTdU0tYzh0OG1helpwTEItc3c?oc=5",
+   "title": "銅線ケーブル買い取り業者に営業停止命令、新法初適用 本人確認せず",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ualdSdVhXNXBWVWZZNjNzY1JTUnJBZnRxM2NEcW9KSVg3dlZMcjJWaUkta3ZjWDN6Y21kamlGR0c4a19QdEFNUlkxMENiRWo1UzhwUVNzM2gzUWF3bnVORGRXWEJjZnRfaE5DRw?oc=5",
    "published": "2026-12-07T17:00:00+09:00"
   },
   {
@@ -596,7 +596,7 @@
    "title": "買取専門店「ICHIGO BIYORI」が11月に2店舗を開業 東京・板橋に「仲宿店」、横浜・南区に「横浜橋商店街店」（PR TIMES）",
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
-   "published": "2026-12-03T09:22:49+09:00"
+   "published": "2026-12-03T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -637,6 +637,14 @@
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY2RlV1k4cmNRb2hiWk5UbUtwVERiTFRDUE9OQTNhbVUtenl4Sk9VSGEybVkwSU5DMXJvdHUtODRQNnYzWW85WUVla0VVak05dFlLaWoxZ283bEpKLXJYS2VfcjFrUlNEbkE?oc=5",
    "published": "2026-12-01T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
   },
   {
    "cat": "law",
@@ -2793,7 +2801,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-09-18",
     "2026-09-19",
     "2026-09-20",
     "2026-09-21",
@@ -2886,7 +2893,6 @@
     "2026-12-17"
    ],
    "v": [
-    11925885,
     12687243,
     12744163,
     12742937,
@@ -2976,7 +2982,7 @@
     7679469,
     7394518,
     7159552,
-    7126233
+    7188174
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -3973,7 +3979,6 @@
   },
   "日経平均": {
    "d": [
-    "2026-09-16",
     "2026-09-17",
     "2026-09-18",
     "2026-09-24",
@@ -4031,10 +4036,10 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
    "v": [
-    63923.0,
     64136.25,
     65018.95,
     65513.99,
@@ -4092,7 +4097,8 @@
     59814.04,
     57564.61,
     58683.56,
-    58198.21
+    58198.21,
+    58889.59
    ]
   },
   "東鉄名古屋二級": {
@@ -4476,7 +4482,7 @@
     20958.0,
     20962.0,
     20816.0,
-    20816.0
+    20808.0
    ]
   },
   "銀": {
@@ -4668,7 +4674,7 @@
     231.11,
     229.46,
     227.04,
-    227.04
+    241.45
    ]
   },
   "銅建値": {
@@ -4727,9 +4733,9 @@
  "ai": {
   "lines": [
    "・銅建値1,960,000円（-60,000）、鉄二級51,000円（変わらず）",
-   "・金20,816円（-47）、銀227.04円（-9.90）、ドル円162.01円",
+   "・金20,808円（-135）、銀241.45円（+0.11）、ドル円162.01円",
    "・法規制：【発電事業者・EPC向け】「太陽光パネルリサイクル法の最新動向と（12/15）"
   ],
-  "at": "12/17 7:47"
+  "at": "12/17 9:59"
  }
 }
