@@ -1,5 +1,5 @@
 {
- "updated": "12/20 2:18",
+ "updated": "12/20 4:18",
  "fx": {
   "usdjpy": 161.5,
   "date": "2026-12-18"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,607,513",
+    "value": "7,585,371",
     "unit": "円",
-    "diff": "+3.9%"
+    "diff": "+2.6%"
    },
    {
     "name": "日経平均",
@@ -121,9 +121,9 @@
    "cat": "gen",
    "label": "業界",
    "title": "ケーブルカッター隠し持つ 男逮捕 玉島署",
-   "source": "山陽新聞デジタル",
-   "link": "https://www.sanyonews.jp/article/2040743",
-   "published": "2026-12-18T20:07:00+09:00",
+   "source": "Excite エキサイト",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVTlXTmlxUzBHMWlZeURUS2dYZHUxRmN6ZUNzWGozVW4tQzhpN3RTWEFIOXJBSmJrdFpCTGVZT1RPeVZTc25zTHlUWGdsSENFVC1xcEVzY3c1b25GV3l4RDBKNTNTd3AtdkF5RE1qQkVZRWpBcGc?oc=5",
+   "published": "2026-12-18T19:20:00+09:00",
    "dups": 2
   },
   {
@@ -175,29 +175,12 @@
    "published": "2026-12-18T12:00:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "日本金属 福島で異形圧延能力増強 Iバー最大2倍に 半導体向けなど",
-   "source": "日刊産業新聞",
-   "link": "https://www.japanmetal.com/news-t20261218151986.html",
-   "published": "2026-12-18T06:57:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "店舗数は6年で8倍に…買取専門店急増の裏事情と利用時の注意点とは（ピンズバNEWS）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWXo2VTNwSXpKRXlKOEZITi1PdFZYOUVIUk5IS2dSajhBUnNod3dLM0tGZVctQlRtSm11RTV5dUFZa1hhNVNfYndIX2VmN2tPb0J3YXRpSm1Db2VUay1KMkVxN3JGZ3Q2SWloajhpQzduUjRPUHNqMEVUVk04R2M?oc=5",
    "published": "2026-12-18T06:00:36+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "東京／銅・黄銅屑／様子見、上値重い",
-   "source": "日刊鉄鋼新聞",
-   "link": "https://www.japanmetaldaily.com/articles/-/272674",
-   "published": "2026-12-18T06:00:00+09:00",
-   "dups": 1
   },
   {
    "cat": "mkt",
@@ -265,6 +248,14 @@
    "published": "2026-12-16T09:00:00+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "東京／アルミ合金屑／様子見、発生薄",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272527",
+   "published": "2026-12-16T06:00:00+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "TREホールディングス 、三井金属 から人工軽量骨材の日本メサライト工業を取得",
@@ -330,14 +321,6 @@
    "dups": 1
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "住友鉱山---大幅反落、軟調な金属市況を映して国内証券が格下げ 投稿日時： 2026/12/15 14:33[フィスコ]",
-   "source": "みんかぶ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HRnhSRU9uUm9XdFQtWmNIWGpOZE00dlNpZDZhQ2FIWU1MMkpIVGhLeXRDRVNGVVNpSzRxdDg4UmFUaWJOLVE?oc=5",
-   "published": "2026-12-15T14:33:11+09:00"
-  },
-  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "柔軟性と導電性を両立した電子部品外部電極向け樹脂銅ペーストを開発",
@@ -352,14 +335,6 @@
    "source": "産経ニュース",
    "link": "https://www.sankei.com/pressrelease/prtimes/354FYWMET5JUDCSBJ4BXWCMDOQ/",
    "published": "2026-12-15T12:40:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "UACJ金属加工・恵那 切削加工強化し付加価値 設投2年で3億円強",
-   "source": "日刊産業新聞",
-   "link": "https://www.japanmetal.com/news-h20261215151933.html",
-   "published": "2026-12-15T06:58:00+09:00"
   },
   {
    "cat": "mkt",
@@ -380,10 +355,10 @@
   {
    "cat": "mkt",
    "label": "相場",
-   "title": "売却価格4144万4000円に決定・匿名で寄付された金の地金2000グラム 山形・長井市",
-   "source": "Excite エキサイト",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VS19iaEMwaDh0MDBvMnFNY2ZPWGFTV2RNSkpZTUxOTDRlM1ZRTXNhSEQzQUhLdDlfMmNBNV9TVlVDOG9ua0RSMUdaQ0p1NlEyd3FsOVpkekhQVjJNRXg1cEZ4QkdYbVduWXZ3enp6QlBfVktmS2c?oc=5",
-   "published": "2026-12-14T18:58:00+09:00"
+   "title": "売却価格4144万4000円に決定・匿名で寄付された金の地金2000グラム 山形・長井市｜ニュース",
+   "source": "さくらんぼテレビ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ybU9zdnFsOHlneWR3THUyX1ptZG9UZ19XMFR4MF9NMVNjTjVnNVJmdm5XYkRrekl2eEZqdDBreVpMRE8waENkZUdCSjhVS1NpTjJUUzJkaldJekc0U3pNOF9GNWNsNmhjWGJDVzFCcng4bUU?oc=5",
+   "published": "2026-12-14T18:53:00+09:00"
   },
   {
    "cat": "dc",
@@ -409,6 +384,14 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aSEpPUnZNcHpzUzZ1b3RseEs5YU9HZmZveUthLXFGVm5DYWFwa0hmZUhoRjRyOVRZdGlnMEtPV1pRLXNnYWdiai04Z0oxdnRjQzVLR2h6YzRWYmpnQXBUaWFhYkUxVTZBMkhLU01fVDE?oc=5",
    "published": "2026-12-14T09:00:00+09:00",
    "dups": 1
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "東京／銅・黄銅屑、先行き不透明",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272390",
+   "published": "2026-12-14T06:01:00+09:00"
   },
   {
    "cat": "dc",
@@ -449,7 +432,8 @@
    "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は…愛知の金属盗は被害10億円超 5年前の7.4倍に",
    "source": "ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNmpnSGVER2MxVkVqNUZqUHRmei14d1pnUG40R2ZiVE5GU1BMMWNtdTcxMUNVTmNCVUV5c29JcmRNa2IwZzlEd2o0OEtDRmNEeV9IU21XR1ZmamJZd0pV?oc=5",
-   "published": "2026-12-09T19:50:20+09:00"
+   "published": "2026-12-09T19:50:20+09:00",
+   "dups": 1
   },
   {
    "cat": "law",
@@ -471,11 +455,19 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "「埋めたほうが安い」太陽光パネルを、国はどうやってリサイクル",
+   "source": "note",
+   "link": "https://note.com/goal_ishige/n/n49ab4e712350",
+   "published": "2026-12-09T12:06:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業",
    "source": "産経ニュース",
    "link": "https://www.sankei.com/article/20261208-UHZMGKHNGFLSPIPGWDSTLOEB4M/",
    "published": "2026-12-08T17:45:00+09:00",
-   "dups": 2
+   "dups": 1
   },
   {
    "cat": "law",
@@ -520,6 +512,15 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "神奈川県がアニメ『秘密結社 鷹の爪』とコラボ! フロンの排出阻止",
+   "source": "タウンニュース on MSN",
+   "link": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E3%81%8C%E3%82%A2%E3%83%8B%E3%83%A1-%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BE-%E9%B7%B9%E3%81%AE%E7%88%AA-%E3%81%A8%E3%82%B3%E3%83%A9%E3%83%9C-%E3%83%95%E3%83%AD%E3%83%B3%E3%81%AE%E6%8E%92%E5%87%BA%E9%98%BB%E6%AD%A2%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E5%8B%95%E7%94%BB%E3%82%92%E4%BD%9C%E6%88%90-%E5%8D%97%E8%B6%B3%E6%9F%84%E5%B8%82-%E5%A4%A7%E4%BA%95%E7%94%BA-%E6%9D%BE%E7%94%B0%E7%94%BA-%E5%B1%B1%E5%8C%97%E7%94%BA-%E9%96%8B%E6%88%90%E7%94%BA/ar-AA2iYNbQ",
+   "published": "2026-12-07T02:04:21+09:00",
+   "dups": 1
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "【ヤード問題】 違反を止める！ 日本一の基準を目指す越谷新党の",
    "source": "選挙ドットコム",
    "link": "https://go2senkyo.com/seijika/184187/posts/1592201",
@@ -548,14 +549,6 @@
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTGFXOFM2bnBqQzJRc1RzNVFQT094QlRDWDNMWUt6SGhxbWppR1F4eGl0amxrNkwzWGN2QWVVcWZNczM3bHR2YjUzVWhYNjdkV2wxRUo5Y2pHOFA0Y0VV?oc=5",
    "published": "2026-12-05T18:03:28+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "スクラップヤード公害についての院内集会を開催します",
-   "source": "note",
-   "link": "https://note.com/no_yard/n/n30af6d1e8fcb",
-   "published": "2026-12-04T13:37:00+09:00"
   },
   {
    "cat": "law",
@@ -656,14 +649,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "アニメ『秘密結社 鷹の爪』とコラボ！フロンの排出阻止を伝える動画を作成",
-   "source": "神奈川県",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PRjAzQVhUdEc3RHUyRHZNTHhYYjlodXE2QjVYM19MYlJWcXFjeHdTaC0zMkQ1SUstVEhHTHZPN0NQTTUzaUhLeFpwSXFQY2dKek5NQl9ReGUtZ2dqbTRsSXVZdlVGQQ?oc=5",
-   "published": "2026-11-27T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "2025年9月施行の金属盗対策法違反、滋賀県内で初摘発 ケーブルカッター隠し持った疑い、2人再逮捕",
    "source": "中日新聞Web",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Md1BYS1pGMXhWTlNnVzVlOFRHcmVCOWhITGY3TFdZbW1XY1dCemlad05tN2NtM2N3aVBjSnhESTh2QmE1Z0pqR2RZR0JVSUNJODJaSQ?oc=5",
@@ -720,6 +705,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "金属盗の多発受け“重点警戒” 沼津署が防犯パトロールなど実施",
+   "source": "静岡新聞DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DT1psb2xESHJhZFlLeHQyUTZmb0V1SVBYMXZYcEhTN2lxWXNXNFJITV9uRUxJbFk3U2dSYkt4UjVFcU1pd0VSdlJwQXotdw?oc=5",
+   "published": "2026-11-21T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "静岡：金属盗増「ヤード」警戒 県内１８０か所：地域ニュース",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zcGdwMVJaTlp1NF9scXFJaEdEcGVlSFE0MU13QlFFYWo3TWw0LWpWX2FpM0tYNTZiX0FMLU5TSW9sbFk0b0dGS2JHVWZ3UWxaYWpyYkVRUG9OWHZPVjhudXN1MGl1R2RnZzVHN0hSeVFITThL?oc=5",
@@ -772,14 +765,6 @@
    "source": "日経BP",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jYldGWVNyMVI5S3lPSk5uckdhNzRERmV2RnJJTFV6MzJuSVdVak5FT3FpQUFfU2Z6cTBCWktFSXN2Q2J0dndzSXpwb1MySDViVjlhQXdmNXduM29vam54cmlROE1mdmNWU3JGODduVXdrVHVJ?oc=5",
    "published": "2026-11-12T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "リネットジャパン、JX金属子会社やSGHDと資本業務提携",
-   "source": "リユース経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2blI0N1hyM2FKR0FFN3BwVDVSTjVHTHZHWWR1clZrNUtEdW1CTW9JcUpEOG9KSEVyRUlGbDFzV2MtNEhHRGFBYkdIWjRSdWtl?oc=5",
-   "published": "2026-11-11T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -880,14 +865,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "「世界のゴミ捨て場」健在！ タイ税関、港で金属スクラップに有害な電子廃棄物混入コンテナ発見。",
-   "source": "タイニュース・クロスボンバー",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPY3BCX25KcnNRdXgxWDkyQU9SWjljb2o0Qm9pZnhSUWtueGVTTWtUTTFfUm1yT0pUem0xekxBNlJESW8zR2lZVWU0Z0s4WXM?oc=5",
-   "published": "2026-10-27T16:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "初開催のフロン管理事例アワード、デンカが最優秀賞: ANAなど5社が優秀賞に",
    "source": "オルタナ",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MMGQ3RDNCNXlxeC1xSUV1WUlMbEZqUjBGako2dU1vNjA1V0FReDBWamFCdTNXOUJha0JGek9SVlk1M2R1bDBTbA?oc=5",
@@ -983,7 +960,7 @@
      }
     ],
     "spread": 190,
-    "diff": "+5"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1006,7 +983,7 @@
      }
     ],
     "spread": 200,
-    "diff": "+10"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1029,7 +1006,7 @@
      }
     ],
     "spread": 140,
-    "diff": "+10"
+    "diff": "0"
    },
    {
     "group": "銅",
@@ -1167,7 +1144,7 @@
      }
     ],
     "spread": 180,
-    "diff": "+10"
+    "diff": "0"
    },
    {
     "group": "真鍮・砲金",
@@ -2445,7 +2422,8 @@
       "best": true
      }
     ],
-    "spread": 0
+    "spread": 0,
+    "diff": "0"
    }
   ]
  },
@@ -2949,7 +2927,7 @@
     7134108,
     7230091,
     7394688,
-    7605538
+    7587356
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4697,6 +4675,6 @@
    "・金20,675円（-225）、銀229.35円（-15.51）、ドル円161.5円",
    "・法規制：太陽光パネル再生も対象、プラ・金属の資源循環設備に最大5割補助 5次…（12/18）"
   ],
-  "at": "12/20 2:18"
+  "at": "12/20 4:19"
  }
 }
