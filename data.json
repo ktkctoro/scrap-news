@@ -1,5 +1,5 @@
 {
- "updated": "12/22 7:45",
+ "updated": "12/22 10:39",
  "fx": {
   "usdjpy": 161.62,
   "date": "2026-12-21"
@@ -22,27 +22,27 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,634",
+    "value": "20,545",
     "unit": "円/g",
-    "diff": "-41"
+    "diff": "-330"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "229.02",
+    "value": "239.47",
     "unit": "円/g",
-    "diff": "-0.33"
+    "diff": "-6.49"
    },
    {
     "name": "ビットコイン",
-    "value": "7,291,321",
+    "value": "7,250,562",
     "unit": "円",
-    "diff": "-2.2%"
+    "diff": "-2.4%"
    },
    {
     "name": "日経平均",
-    "value": "61,439",
+    "value": "61,310",
     "unit": "円",
-    "diff": "+3,241"
+    "diff": "+3,277"
    },
    {
     "name": "NYダウ",
@@ -53,6 +53,14 @@
   ]
  },
  "items": [
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "「資源循環の促進のための再資源化事業等の⾼度化に関する法律」に基づく認定を取得",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZ2p6U2JNS09hcjVrR01EUUgxMGdUOGw2VHFoaXBSVy1RWmFjVHFnTDQ5TEVjWjVLcjZ6VHh3bmNWeHZUaG1YbERlNnFSbXFVcVVEYjhzcExlM2tUd3FnZFNVeGhkNF9TWG9J?oc=5",
+   "published": "2026-12-22T10:10:01+09:00"
+  },
   {
    "cat": "btc",
    "label": "ビットコイン",
@@ -83,15 +91,39 @@
    "title": "コインベースCEO、暗号資産の投機的トークン時代は終わったとの見方 業界首脳もおおむね同意",
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXNJSUpIck9SZFlsVlU0TFg5cG1WeHhnREJUZENyQlZZXzFVYjNfbi1MUWJqOWoxX3EtSmtZOUFQSFhqdHBTZHFpanV3eFo2eFlNWGZ3OVNmay1NWG5PMHhHQ2dpUENRWVRtZmptRzY4YXctMVRkUGVGQk8tblUzZm9MeWJsZVVfQ1RJNXZTMjRRQkthR25DS01PMFgtaHJ6dWZlb1RwazluMnM3bkhQQUxjWEgtMm41MVRtOXNxNk90eV94UmdPVmJfVDNIRDg?oc=5",
-   "published": "2026-12-21T21:02:08+09:00"
+   "published": "2026-12-22T02:59:52+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "国内鉄スクラップ小反落 4カ月ぶり 越向け価格下落映す",
+   "source": "日刊産業新聞",
+   "link": "https://www.japanmetal.com/news-t20261222152074.html",
+   "published": "2026-12-22T01:00:00+09:00"
   },
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコイン底打ちか ギャラクシーの13項目チェックリストが分析",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByaDFLTDhnVzJ6MVdrM3RFc2ZRUHgxbEJYUW81ckJzWUFvMjVaVGdGOVM5VFd1QVIyRk40d1BMZ2w1eDJZN1B5WE1PbGhBWTJULUVSWmpBYldJbTVJbEN4dV9hd2dOTDZ0cW5TdnIyMWRKeTQ?oc=5",
-   "published": "2026-12-21T19:00:00+09:00"
+   "title": "ビットコイン4.5万ドル割れ、金利高への警戒残り安値圏で推移",
+   "source": "nadanews",
+   "link": "https://www.nadanews.com/397589/",
+   "published": "2026-12-22T01:00:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン4万5000ドル割れ、米ETFから資金流出",
+   "source": "Chosunbiz",
+   "link": "https://biz.chosun.com/jp/jp-finance/2026/12/22/5TPIFU5HQBH25JOE6FGBYIA6QY/",
+   "published": "2026-12-22T00:39:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "分析：ビットコインの長期保有者の30日間のポジション量が約10%",
+   "source": "chaincatcher",
+   "link": "https://www.chaincatcher.com/ja/article/2314657",
+   "published": "2026-12-21T20:07:00+09:00"
   },
   {
    "cat": "law",
@@ -108,22 +140,6 @@
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15WmY1dGo1US1va2VJTHh4WlpXYkFBUEx0TTRFNndfckZfR2F3YkNRczdhREI2MFB3Q0VJWkdjNWVsRVZFY3MyRUtGR2I3Zw?oc=5",
    "published": "2026-12-21T18:51:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "米株の回復にまたも乗り切れないビットコイン その理由",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDBwSWtuZHQwcExNWXpac2ctUWRlNm04VWpPdFIyZUxxTE1iSW84MEpLQ2F4ZGhUMlJUOFBKaTBrZ1NqZUtyaWdQanFLcXllaTlYNDNVVTl1eEJjQ1ZMSE1vMVR5ellJTkJRQVI1MHB2c1FRbkJYNVNuS3Q3czhLNUE4eW91SjJqazk3bUtELV9vUXJxelFuNUQ2bk44TzlXZTI2RTJ0ZWJ5VjRkOW5DeGNtOU54eWoxTHc?oc=5",
-   "published": "2026-12-21T18:18:10+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "サトシを巡るアダム・バック氏の推測 ビットコイン（BTC）投資家が吟味",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWFYY3hWR1U1UGE4VjQyY1lLbkRiOXpjZTg2REZ1RjhrM3J0cGpHekZuQkVwa0VqLUhiY0tRSGhoWnBCSjR5VGVkdFR4dFQwM3drMVJQM1JoRTAxZ1pYeHVmTElLa2t3RFpSdk9TR0ZTWTFtNFU5eTNwXzNWcmNfcnhoRU01clRiVlhuWVNVMURYZC1xQ0dlcmxOZzhYMVFBN2ZEb1FpTHU3ZDNtWlF6VVM1MlBIc0l6eVJSNWRidw?oc=5",
-   "published": "2026-12-21T17:30:48+09:00"
   },
   {
    "cat": "dc",
@@ -157,14 +173,6 @@
    "source": "ashu-chinastatistics.com",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15YTVMV2QtUXhFQmFnUEtzdFhSUXBjOElkbE01Z1lEa1p1OXJfZlI0aENJNXZBb01QTE4zQ1dqMnNIQ3o1bldLUVA5YjlZWEJOSnNkUmxZdkVzRS1heDhHWEdfZk12UWY3?oc=5",
    "published": "2026-12-21T12:18:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "国内鉄スクラップ小反落 4カ月ぶり 越向け価格下落映す",
-   "source": "日刊産業新聞",
-   "link": "https://www.japanmetal.com/news-t20261222152074.html",
-   "published": "2026-12-21T11:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -239,8 +247,7 @@
    "title": "銅建値、7万円上げ JX金属",
    "source": "日本経済新聞",
    "link": "https://www.nikkei.com/article/DGXZQOUB1838E0Y6A211C2000000/",
-   "published": "2026-12-18T15:37:00+09:00",
-   "dups": 1
+   "published": "2026-12-18T15:37:00+09:00"
   },
   {
    "cat": "mkt",
@@ -291,6 +298,14 @@
    "published": "2026-12-17T17:02:26+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "銅先物が1月末以来の大幅高－テック株反発でショートカバー フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PR0JsN0twWVBEaGdwUGkyNHJ1VGE1NTZVZEFFQXlybHpyall2dUlzUGcyRkhqLWR1c3pjcF80a1dKVDRZS0JSOEwxa2VLTVdoV215MExMM0o0SWQ0VWZxQnFodHgybUFJRGxsdHBtc3B0Wlh4Y2RmOW40aWg?oc=5",
+   "published": "2026-12-17T14:19:27+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "銅価格「史上最高値」1万4875ドルから2カ月半で2割強下落！AI関連株の急落が直撃しても今後の銅相場は底堅いとみる理由",
@@ -330,6 +345,14 @@
    "source": "日刊鉄鋼新聞",
    "link": "https://www.japanmetaldaily.com/articles/-/272527",
    "published": "2026-12-16T06:00:00+09:00"
+  },
+  {
+   "cat": "gen",
+   "label": "業界",
+   "title": "大畑商事、全4ヤードで「クリスマス大抽選会」を12月24日・25日に開催",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PYjhHOFgyRHRkWFV3c0VOc3Y1UnBSTHQ4bmdRWExrTHJyLUdVc0YxcTdoTFY1QTJUZXdwOE1RcTk5aWtqMmo3eWpnNTFQQzhiYnVlaThfQlFKS240N1dzTl83YlNwYm9obGxiZGVjS3kxQQ?oc=5",
+   "published": "2026-12-16T04:40:00+09:00"
   },
   {
    "cat": "law",
@@ -404,15 +427,6 @@
    "published": "2026-12-15T12:40:00+09:00"
   },
   {
-   "cat": "gen",
-   "label": "業界",
-   "title": "大畑商事、全4ヤードで「クリスマス大抽選会」を12月24日・25日に開催",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Z1JDekhINnMzSXJvelVhOXo0MjNvQXV3c2hlQkZqaEF5UTNnazBYOXVDYVhJOVlBSzAtWDlTSmRkNTJLME9wZUV3U2hwNGpyOFlSX2xVN0EzbUctTTUyTWFaR0dLUW43OHRJ?oc=5",
-   "published": "2026-12-15T10:10:02+09:00",
-   "dups": 1
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "新たな収益源「船舶解体」、世界の海運大手も参入",
@@ -441,9 +455,9 @@
    "cat": "law",
    "label": "法規制",
    "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は…愛知の金属盗は被害10億円超 5年前の7.4倍に",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNmpnSGVER2MxVkVqNUZqUHRmei14d1pnUG40R2ZiVE5GU1BMMWNtdTcxMUNVTmNCVUV5c29JcmRNa2IwZzlEd2o0OEtDRmNEeV9IU21XR1ZmamJZd0pV?oc=5",
-   "published": "2026-12-09T19:50:20+09:00",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DR0lUQjhQeEdVVGtBX2R2RGZnMTdZZFpOaXpPeW5xRWxDVUptdkFQYXI5cVZ2ZTIxRjFGZkZOM3k4TWtlMnIxSFJpTFNJbXZIYkd1WEwtTl9FQWpzMzRQRFdEZw?oc=5",
+   "published": "2026-12-09T18:44:00+09:00",
    "dups": 1
   },
   {
@@ -525,15 +539,7 @@
    "title": "廃棄物処理法が変わります【豊橋市 廃プラ問題】",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTGFXOFM2bnBqQzJRc1RzNVFQT094QlRDWDNMWUt6SGhxbWppR1F4eGl0amxrNkwzWGN2QWVVcWZNczM3bHR2YjUzVWhYNjdkV2wxRUo5Y2pHOFA0Y0VV?oc=5",
-   "published": "2026-12-05T18:03:28+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【周南】使用済みパネルの適正処理へ 県太陽光パネル資源循環協議会発足",
-   "source": "新周南新聞社",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40M0FLS1BTd1VhSHJJX1YzNEtnZGdXRFZxSmlmRFRoZjJKd2lxZHN4X3Z3QjExbFpTRkYyTnJWQkZjajZOMG5PT3B1dXM5YzZ0bnBoSWUtVVhrdGVZTkdSVVgzdmtSRXRCVXFLZmI3MFIwanFRUkE?oc=5",
-   "published": "2026-12-04T17:00:00+09:00"
+   "published": "2026-12-05T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -822,22 +828,6 @@
    "source": "Tokyo Brief",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHB1R1ROQmJTWVlRbHJvUlFOOHNsb2UwUFJhMm1CcFc4d3BGYmV3aV8wM2UtbFpNaUUzaEdGNEwzdmtQYlNYNkoxd1FmdGt3WnJvdlpJSWQ4aDY0X25ZanZFQVRZT3dqZ0VpbVFhRjk2VVN0Y09mUmgyU0cxUWFXVDM3dlRXUzBxWnc?oc=5",
    "published": "2026-11-04T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "古物商許可の取り方",
-   "source": "selectra",
-   "link": "https://selectra.jp/pro/kaigyo/furugiya",
-   "published": "2026-11-04T16:19:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "古物商許可があれば出張買取はできる？買取できる場所・行商の",
-   "source": "note",
-   "link": "https://note.com/fabikobutsu/n/na2c672970d77",
-   "published": "2026-11-03T19:01:00+09:00"
   },
   {
    "cat": "law",
@@ -2739,7 +2729,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -2832,7 +2821,6 @@
     "2026-12-22"
    ],
    "v": [
-    13570594,
     13354961,
     13402441,
     13224692,
@@ -2922,7 +2910,7 @@
     7394688,
     7609425,
     7505469,
-    7289464
+    7245321
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -3967,7 +3955,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-22"
    ],
    "v": [
     65513.99,
@@ -4028,7 +4017,8 @@
     58198.21,
     58033.11,
     59765.96,
-    60482.35
+    60482.35,
+    61327.71
    ]
   },
   "東鉄名古屋二級": {
@@ -4412,7 +4402,7 @@
     20653.0,
     20675.0,
     20675.0,
-    20634.0
+    20545.0
    ]
   },
   "銀": {
@@ -4604,7 +4594,7 @@
     227.15,
     229.35,
     229.35,
-    229.02
+    239.47
    ]
   },
   "銅建値": {
@@ -4663,9 +4653,9 @@
  "ai": {
   "lines": [
    "・銅建値2,030,000円（+70,000）、鉄二級51,000円（変わらず）",
-   "・金20,634円（-41）、銀229.02円（-0.33）、ドル円161.62円",
-   "・法規制：【金属盗】牧之原市の神社で屋根･鳥居などの銅板剝ぎ取られる被害…敷地…（12/21）"
+   "・金20,545円（-330）、銀239.47円（-6.49）、ドル円161.62円",
+   "・法規制：「資源循環の促進のための再資源化事業等の⾼度化に関する法律」に基づく…（12/22）"
   ],
-  "at": "12/22 7:45"
+  "at": "12/22 10:39"
  }
 }
