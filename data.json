@@ -1,5 +1,5 @@
 {
- "updated": "12/23 4:39",
+ "updated": "12/23 6:02",
  "fx": {
   "usdjpy": 161.68,
   "date": "2026-12-22"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,319,682",
+    "value": "7,588,043",
     "unit": "円",
-    "diff": "+1.2%"
+    "diff": "+5.0%"
    },
    {
     "name": "日経平均",
@@ -46,13 +46,21 @@
    },
    {
     "name": "NYダウ",
-    "value": "49,719",
+    "value": "49,782",
     "unit": "$",
-    "diff": "+2,005"
+    "diff": "+2,068"
    }
   ]
  },
  "items": [
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "１１月の伸銅品生産／６カ月連続増、６万トン",
+   "source": "日刊鉄鋼新聞 Japan Metal Daily",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iQjZMT2RlT3A0Nm94Ykdvd0w0Z0hUbmhqeHFwVG5SLThEeTdhWmVXaTYtcnZfLWx4cnNtdUNuSEo4ODNjYTBmckNGbHd6U2ZOYWZ0enZGckFaRzVxS3c?oc=5",
+   "published": "2026-12-23T05:00:00+09:00"
+  },
   {
    "cat": "btc",
    "label": "ビットコイン",
@@ -78,20 +86,13 @@
    "published": "2026-12-22T17:44:00+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "Glassnode：ビットコインは4.1万〜5.1万米ドルの間で整理の可能性",
-   "source": "techflowpost",
-   "link": "https://www.techflowpost.com/ja-JP/newsletter/150867/bitcoin-may-trade-between-41k-and-51k-dollars",
-   "published": "2026-12-22T17:23:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "【金属盗抑止へ期待】電線や銅板など金属狙いの窃盗被害相次ぐ中 県警が対策として新たな試み（静岡）",
    "source": "ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4R0hYb2VfcFQ5QVpJQ2hUQlptdF93TmhmU2xLeEFJUmJhSDJjWEpON1pzSmRvVWV3ZHBDdFBVVTZ6ZjJUZmFmd29pck51bEtDMkZlSnZGTDM0bXJBS2hR?oc=5",
-   "published": "2026-12-22T17:11:00+09:00"
+   "published": "2026-12-22T17:11:00+09:00",
+   "dups": 1
   },
   {
    "cat": "mkt",
@@ -100,6 +101,14 @@
    "source": "ｄメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVTkwOHRqS2ZUUTJzOUlZeEZIbTY1TEhQOFB0MnAwcWxJM2o4VVE1Mm5kVGxta2VuYTA2QWpUeGEwOFVuWkZuRUljdncwM1VVTldrdFRXclN1ZkVhaHNzY19qTzU1aTM0QWxtSlFNemVZaWxHcFMxWm5zRlrSAYIBQVVfeXFMTkJvVjJaT0NpMkdEUXg3Wk84NjFuZ2tiYWxfX3gzZGRJaUJTUkxGYXJnOG9xM0ZGUC1tQkFoUzdaZlptQ0E4TDd0TG04eV9VaW4yYVo0RUVyOFVHVWloTlJjM2otZG9pb3ZsbXNOWTh3NkVGX2JWeC1Ia1hzYk9TUTg1dw?oc=5",
    "published": "2026-12-22T16:11:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "記者座談会／鉄鋼この1年／5／原料・労働／鉄スクラップ、改正",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272942",
+   "published": "2026-12-22T16:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -135,15 +144,6 @@
    "published": "2026-12-22T14:21:53+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "日精鉱 Research Memo（1）：アンチモン相場の調整下、金属粉末の収益拡大が事業を支える",
-   "source": "dメニューニュース",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUtXeWpueUtIZV84WXE0Z2dnNU1FbVU0TjJySGdicVd3dk81YVkwemRzdjk4cm9mcUYwRHB4c3VtR0c2V1JGTkdVMi1ZYW04dDRfaHFRR2V5YU8xZkxjWHpORGZHakp3QlZXSDctNEF3bEg1SE1sblJSQXYwaDI1Q2ZWNVFpZWfSAYwBQVVfeXFMTkFVdEdHTWtSakVscDlCdmhaYllDUEpRZzRMREF5SmZpeFZhak1QNUlVOUdDNUhNUERiVEx2d3VQUFpjclA3dkI2UTJDakQxM25KdTg4dDRoUjBNbVdIbmtHb1ZLbXNZMlBtendsSk5uSWVwYTV1X3I5b2E3UDh5R1BENHk3Tk1TT0VQeG8?oc=5",
-   "published": "2026-12-22T13:02:00+09:00",
-   "dups": 3
-  },
-  {
    "cat": "btc",
    "label": "ビットコイン",
    "title": "ビットコイン、週末の上げ失い一時4万5000ドル割れ｜ナスダック4日",
@@ -154,11 +154,27 @@
   {
    "cat": "mkt",
    "label": "相場",
+   "title": "日精鉱 Research Memo（3）：2027年3月期中間期はアンチモンが大幅減益、金属粉末は増収増益",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUEFtNG9TLU5xR2RBRUpqd2t1LXNlNVZfdUxNRm5PQVJ4U1R3SjVSUG9UTW9vWjZUYUlfRnNNYU5oWnlXSWhFV3RES05UX25BR1VlbUhWS3pYQ2ZEdEhTSkhBRmwxT2RjbkFqeUUzc3Izc1BBdF8wb0VFUmZKRUhKdHZLOEVXOFAwTkVZWTJwYXDSAYwBQVVfeXFMTklaaTJIRDRESUZoeG1qQldfcHpzQTlqSVJtRk9YTDJFell6eWtmN2JMdTR0Y0dZOUxXUzdBa29tenFFQWp3WE9oNmxtNHJneVRPUl9aMFZwbnpPX2RRN1FaczBxam55a1VwYlVtdXItQTNfZXNmMHc0UGd3bFBveURSMVhnY3B3WktYRnA?oc=5",
+   "published": "2026-12-22T12:03:00+09:00",
+   "dups": 1
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "破綻するビットコイン、1年で価値半減 暗号解読の脅威で揺らぐ",
+   "source": "CNN.co.jp",
+   "link": "https://www.cnn.co.jp/business/35256744.html",
+   "published": "2026-12-22T12:00:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
    "title": "鉄スクラップ電炉買値／関東地区で500円下落／東鉄値下げ、弱基調",
    "source": "日刊鉄鋼新聞",
    "link": "https://www.japanmetaldaily.com/articles/-/272869",
-   "published": "2026-12-22T06:00:00+09:00",
-   "dups": 1
+   "published": "2026-12-22T06:00:00+09:00"
   },
   {
    "cat": "law",
@@ -216,8 +232,7 @@
    "title": "大畑商事、12月24・25日に全4ヤードでクリスマス大抽選会",
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJU0taYmdxdWxyLWxadnEtWVllODA1Q2c3dnRnSnJaZm00NVVGeGt2UlRxa3ZzMTNWWlJjTzJvMnRKVllNbkhV?oc=5",
-   "published": "2026-12-21T16:42:52+09:00",
-   "dups": 1
+   "published": "2026-12-21T16:42:52+09:00"
   },
   {
    "cat": "gen",
@@ -244,6 +259,15 @@
    "published": "2026-12-19T21:28:19+09:00"
   },
   {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "山口市に金地金（インゴット）1．5キロ寄付 匿名市民から3千万円",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/articles/ee00d1d72a2cae28ed9933190b19f9d22e709096",
+   "published": "2026-12-19T17:32:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "買取専科 8月に全国4エリアに新店舗を順次オープン決定！(東京都・愛知県・大阪府・広島県）",
@@ -252,13 +276,12 @@
    "published": "2026-12-19T17:00:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "山口市に金地金（インゴット）１．５キロ寄付 匿名市民から３千万円相当 「少子高齢化社会に対応できるインフラ整備に」",
-   "source": "47NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWXNZSGY2TWZGOTUzWXdxLUxISTRWZ0xzTVRmOGFLYk9XZWZYdHJzSUR1bVlDUDR1Xzk2Sk9ZZXlyQ0VsdEplRnNNdw?oc=5",
-   "published": "2026-12-19T16:31:00+09:00",
-   "dups": 1
+   "cat": "law",
+   "label": "法規制",
+   "title": "水銀廃棄物の適正処理について",
+   "source": "函館市",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41bnFDWklnakMtVS1Fa0dFOTdXeElzaTNQcTNBOV9vU2I0M2dnQ2hMdVZpLTZyRjdWTnNIRVVfWHItVGhFdzVDZHo3RUxhcWtMajJGbUVwV0ZUZnFNM05LLXlFNFk3NFAt?oc=5",
+   "published": "2026-12-19T17:00:00+09:00"
   },
   {
    "cat": "gen",
@@ -272,10 +295,18 @@
   {
    "cat": "gen",
    "label": "業界",
-   "title": "フェンスに足をかけて登ろうとしているところを発見 指定金属切断工具のケーブルカッターを隠し持っていた疑いで広島市の男（26）を逮捕【岡山】（RSK山陽放送）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNS1GSm5KZktFR1VhcHY2Y1JyV2lKZkRkQl9Xcjk2aHpWdjVJRkVmSkkzN1hOdHdYVEYtWWdYVWlwS28zQTBCN295bzgweHVZa3JFbDZQcFk3T3AzY29faWtlSVdkb01Eb2xXMjZYUWQwRUxtRy1SR05haFdpOGs?oc=5",
-   "published": "2026-12-18T16:22:12+09:00"
+   "title": "フェンスに足をかけて登ろうとしているところを発見　指定金属切断工具のケーブルカッターを隠し持っていた疑いで広島市の男（26）を逮捕【岡山】",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94VTZwNXFxRjZIVEhFUzQtQlBvLXpOV05jcnp2SHhTMUpoNlBoWWdsRDdFQ3ZOZjFNR3dvb2pKZDV5eWxHb3FjN1A1WFpuZXg3ZjQ4UEVZU2tfYlVLOUJ3N3Jzdzlvbl9qeDl3QUxoRdIBdEFVX3lxTE85eEJuSWhlQ3pWZU9oX01ackdla21XSkYtcjJUVVFlQkxDaGRabllnUVUtUEk0YXhEM0dvQUZpdFNOR09FSmtsSkdweUFlcS1GOUtGXzJoVEJaLTBEOXlBVVpadDBmaFl1Wl81VVc5NUpra3Bm?oc=5",
+   "published": "2026-12-18T18:31:10+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "太陽光パネル再生も対象、プラ・金属の資源循環設備に最大5割補助 5次公募",
+   "source": "環境ビジネスオンライン",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRDMzZ1JSNE9TWEtFekZiWHgzWjlyM09pMVhFRkRBOFRUbkJhQzhITWgtd19mLWIwTWpDY2pvWXJRejFjY2NBbkZXQnJ0RWZXZlIyamp5MHNLMTl0OUZiNmR4YjBRMm5sTzYyVGkyYWVsV29lMVVQVF9nUms?oc=5",
+   "published": "2026-12-18T15:44:48+09:00"
   },
   {
    "cat": "mkt",
@@ -401,6 +432,14 @@
   {
    "cat": "gen",
    "label": "業界",
+   "title": "JX金属、InP基板に1200億円投資",
+   "source": "https://plantdb.jp/",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QNjhuQXZHeXhsQ3g1WjB6cXlja3hOTHR0cTBmbHBNaWVsbmpsaU9Ja1U2eU5pVTV2QzEtUW4xWGJ3anlNelYwV0swdzJiWlVhbDMyc0Y3aVhPcHlLZmhDYzNiWFY4b3VQNVcxSG1UY1g?oc=5",
+   "published": "2026-12-16T10:19:57+09:00"
+  },
+  {
+   "cat": "gen",
+   "label": "業界",
    "title": "名古屋駅前のシンボルだったモニュメント「飛翔」、移設断念しスクラップに…９４０万円で売却済み",
    "source": "ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JT1JqdU1Hck9IVUE2YmhqN1oyaXZjZ0xsSHpQOE55OG95MkoyN3BGSXBoeTNJN2NGblNUVjBqOE1fTzFJaFZCdW9ndGZRYTZxbEcxeXpQLWlJTEIxWFZB?oc=5",
@@ -475,10 +514,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業",
-   "source": "産経新聞",
-   "link": "https://www.sankei.com/article/20261208-UHZMGKHNGFLSPIPGWDSTLOEB4M/",
-   "published": "2026-12-08T17:45:00+09:00",
+   "title": "「客減るから」本人確認せずに銅線買取、金属買取店を90日間営業停止に 対策法初適用",
+   "source": "産経ニュース",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WMmhBY21IM21aQlQ1MTZvdHR3OG1rUkF3TzA1OXZTekFaNGEwbVM0MTF0Q0YwR1NIblo4YjB2WHI0bU5OempvUDRxeXVjTnhuUnF2cTlpWTZtQXNNX3F6NG94U01aaUNPMTBTZlBmMjF0SUM2c0E?oc=5",
+   "published": "2026-12-08T17:00:00+09:00",
    "dups": 1
   },
   {
@@ -604,6 +643,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "金属盗難の増加で変わるリサイクルの現場。本人確認が果たす役割とは？",
    "source": "DNP 大日本印刷株式会社",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSFZYaVZtblpGanNsWkJPMW1oNlVTb0FmaTRkLV9JWHFKOXJCRTZOSVpNWmFBZ0JMS1NvSGRGZWs0SkhvWnVhX3ZQRmI3X3FpRHo5c3JmWUo0Q0d1S1RTaWUwb3M1Um14SXc?oc=5",
@@ -612,10 +659,26 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "環境省、高品位鉄スクラップ生産の実証事業に2件採択。解体時の選別とシュレッダー処理で不純物低減へ",
+   "source": "Circular Economy Hub",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMHhBQzJfNWNVYm4xaWliUlgxZzY2X2lQa0tqRXNSNUdlZ0VfZVVsMnR2eTNYaWxpbWpIeWxWSW1qSEFoVG9vMHNuYzVVLVZCS2R5NFI4RE5NbnZjRW9jZUQ1aGRwa2Vtb3BhY25ra1ViZl9BRkhiRTNaZw?oc=5",
+   "published": "2026-11-30T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "電子廃棄物管理の市場シェアと業界の成長 [2034 年]",
    "source": "Fortune Business Insights",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0Z1bVlBV05CZi10am0wQnlUblVELWNQb3BLSVg2VWZ6aHozSHJWZ1pMbmtUcXRkd1lZUml6TGJFNHd0VHN3VXNtWjVRSFpaOFZKeF80elZlN2x5Ny1OSmZCbzlCN2lDSjU5UTU2X2hvbTRtMVpRVlBxcHo5OW1Oel9GazVxYk4zcXo5WWdjcTJjbVhTTlJHN2dxT0NZeEw4TTZuejI2MWlaLXBMcmc4Q0s3ZUVocWJGeGRTaUdrVnlFSTVyUXlQZzEwQ0xmMVRFLXA5bWxOMFlWWEMyMkhlZ0JFZw?oc=5",
    "published": "2026-11-30T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "金属売り主、確認厳格化 茨城県警、盗難多発で条例改正提案へ",
+   "source": "47NEWS",
+   "link": "https://www.47news.jp/10199894.html",
+   "published": "2026-11-30T12:00:00+09:00"
   },
   {
    "cat": "law",
@@ -668,18 +731,18 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VWlEY1NrakJzVUhZaHMwbE10ZFZLcmJZNUhvSTYxVzdwanJGUk1ZVlMyYUVCRnIyZlItdGpiOXBoT3ptdUc4SlNVNTh3SG8yT1JCYW12NmFyTmJQX2VWX0lZNEZhcHZXZ3c?oc=5",
+   "title": "共英製鋼、難処理廃棄物を再資源化 “エシカルスチール”ブランドに",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45MERCeHlGZGY2aXdzVVNLeG5ONGl6aThyT2FQdTcyaVNjUktjWks5eFcyLXlQUjlpV3lTdzQ4YU1EVkVUQXdmdmI2MU9fUjg4ZnJIRmFNcFI?oc=5",
    "published": "2026-11-26T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "共英製鋼、難処理廃棄物を再資源化 “エシカルスチール”ブランドに",
-   "source": "日刊工業新聞",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45MERCeHlGZGY2aXdzVVNLeG5ONGl6aThyT2FQdTcyaVNjUktjWks5eFcyLXlQUjlpV3lTdzQ4YU1EVkVUQXdmdmI2MU9fUjg4ZnJIRmFNcFI?oc=5",
-   "published": "2026-11-26T12:00:00+09:00"
+   "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VWlEY1NrakJzVUhZaHMwbE10ZFZLcmJZNUhvSTYxVzdwanJGUk1ZVlMyYUVCRnIyZlItdGpiOXBoT3ptdUc4SlNVNTh3SG8yT1JCYW12NmFyTmJQX2VWX0lZNEZhcHZXZ3c?oc=5",
+   "published": "2026-11-26T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2483,7 +2546,6 @@
  "history": {
   "NYダウ": {
    "d": [
-    "2026-09-22",
     "2026-09-23",
     "2026-09-24",
     "2026-09-25",
@@ -2550,7 +2612,6 @@
     "2026-12-22"
    ],
    "v": [
-    51863.69,
     51511.59,
     51349.98,
     51828.62,
@@ -2614,7 +2675,7 @@
     48973.79,
     49574.63,
     49799.83,
-    49712.99
+    49781.58
    ]
   },
   "ドル円": {
@@ -2942,7 +3003,7 @@
     7609425,
     7505469,
     7275825,
-    7320627
+    7581956
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4686,6 +4747,6 @@
    "・金20,261円（-614）、銀219.67円（-26.29）、ドル円161.68円",
    "・法規制：【金属盗抑止へ期待】電線や銅板など金属狙いの窃盗被害相次ぐ中 県警が…（12/22）"
   ],
-  "at": "12/23 4:39"
+  "at": "12/23 6:02"
  }
 }
