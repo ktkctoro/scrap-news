@@ -1,8 +1,8 @@
 {
- "updated": "12/24 5:55",
+ "updated": "12/25 4:28",
  "fx": {
-  "usdjpy": 161.76,
-  "date": "2026-12-23"
+  "usdjpy": 161.95,
+  "date": "2026-12-24"
  },
  "manual": {
   "tiles": [
@@ -22,37 +22,118 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,350",
+    "value": "20,640",
     "unit": "円/g",
-    "diff": "-195"
+    "diff": "+237"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "220.44",
+    "value": "226.93",
     "unit": "円/g",
-    "diff": "-19.03"
+    "diff": "-8.69"
    },
    {
     "name": "ビットコイン",
-    "value": "7,610,379",
+    "value": "7,831,219",
     "unit": "円",
-    "diff": "+0.2%"
+    "diff": "+3.0%"
    },
    {
     "name": "日経平均",
-    "value": "60,197",
+    "value": "60,615",
     "unit": "円",
-    "diff": "+431"
+    "diff": "+133"
    },
    {
     "name": "NYダウ",
-    "value": "50,096",
+    "value": "50,539",
     "unit": "$",
-    "diff": "+2,180"
+    "diff": "+1,565"
    }
   ]
  },
  "items": [
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン上昇、4万8400ドル超－原油安とテック株高でリスク選好",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadTNjdmdJWjVMN0dNTldEdjU0Nno1TWlUbmJnaFVZam1hWk5IQWVDRFViWFV6VTFkMFdoOTRCWDZsM2I5Y3pWWUFTVjNFaVZlNTBGbU5zZmswUURyUlFjUG5iRkNyT2t5NV9vYkk4SnhEMklXLTJj?oc=5",
+   "published": "2026-12-24T23:46:34+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "「廃棄物処理法前の埋設に法的責任認め画期的」 岩手県と軽米町和解",
+   "source": "朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZzZZT0xMbjBraVNrNUxybEoxOWIydEp5dGR4VmVGUVoySmtDeUNHRVRhWGFOckNOYjRNV1N0NHdzd051MU5wVUxQUUtXamltTl9ZWmJrTlFlNmF3U1VGOU1yT25lZWM?oc=5",
+   "published": "2026-12-24T19:53:21+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコインの大型保有者が再び買いへ ウォール街も追随か",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLell2ZUlSclotN1AzbmpPQV9JUUZMMmJNeWtwUkQyVk9sa21JQks5c0lGOGoyQlJUS2dEek1fYk4yZmVVUmFmU2dTMHZMSHJLbEk4VVNmVmEwUGxUVThTdnFFeW01M0FmRGxndUNCTDdJZGs?oc=5",
+   "published": "2026-12-24T19:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "スクラップ保管・再生、許可制に 火災や悪臭トラブルで規制強化",
+   "source": "熊本日日新聞社",
+   "link": "https://kumanichi.com/articles/1977531",
+   "published": "2026-12-24T17:44:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "銅建値202万円 鉛建値36万9000円",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/articles/22ce552d0b4adda94a7ea7f145d0785d02e6fb42",
+   "published": "2026-12-24T16:47:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "BTC価格分析 三角持ち合いに注目",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTVFRGhiY0tObkZmdVB6RGtNelV3a045R2kzbW8wS2V3cUNQQnhTT2JkOXBaeVk0N2paY0hTY0VDYTZCUWpONlJmQVJQQ3RfNWJnRk9WenBOQjZlbjFrUTZPbDJ4Z0d3b2h2c1dGcjVHRW5uY0F3R3d3Q2J2X3ZQcVNhdHpFUmRWb1VJcWVnSE43SzJYcVVsVF9xTnhOdkthdUNoaUtmQ3lYcU1ONUF5UkJUUWhDZVpBTm03RHpyWW9WQnZiTDdFYXdaU2Nfa1FZc0Vz?oc=5",
+   "published": "2026-12-24T16:41:12+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "ＹＫＫＡＰ、営業益94％減 通期予想下振れ 地金価格高騰響く（日刊産業新聞）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BWDlQZjAxclhDMXJCTjBNZmVPbjJLR2RfemJYY2xyYmVsYW9Xek9maFRtTWhDM1NOZ3RLajlVWjRyVnMwTTUwVXZXaDMtUE5ZRTFQdHZwRTVEY1JJQ3ZoSW9aM1drZmJReGpvbkVaSVRzU0lTajZOWmZlbmk5ZFk?oc=5",
+   "published": "2026-12-24T15:47:21+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、米引き締めと量子リスクで下押し 2027年に反転シナリオ",
+   "source": "DigitalToday",
+   "link": "https://www.digitaltoday.co.kr/jp/view/143517/bitcoin-pressure-us-high-rates-quantum-fears-why-some-see-rebound-in-2027",
+   "published": "2026-12-24T13:30:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、今年50％急落…量子セキュリティが新たな変数に",
+   "source": "JKN News",
+   "link": "https://news.jkn.co.kr/editions/japanese/post/1192601",
+   "published": "2026-12-24T13:15:00+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "東京／黄銅丸棒／様子見のまま越年",
+   "source": "日刊鉄鋼新聞",
+   "link": "https://www.japanmetaldaily.com/articles/-/272954",
+   "published": "2026-12-24T06:00:00+09:00",
+   "dups": 1
+  },
   {
    "cat": "mkt",
    "label": "相場",
@@ -60,14 +141,6 @@
    "source": "化学工業日報 電子版",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZZ0pQdThwbUtuQThCZkRLcGpzYVdOVFRvN0JWTk9pY2RKc3FVN21yRnBoOXR3bzJJckk0YnlRVVVndzRlNUtLS3lqTHFmdnVuLVFZ?oc=5",
    "published": "2026-12-24T05:03:32+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン､クリスマスに年内最後の波乱か－1.4兆円オプション満期",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LR1VYZGJVMHBScW5yZi12RmJlaHFXN2wwaG5qTWJNdlpMN1VlOGZYMXZGNUxBX1pZU25lU3VUSHoxcE1RRzlhTTNzWmZEZWhqelZsSGhJYnliOGxYa0hKbkIzbXdoa1pjN0JLRUlmc19hbUlLU2Jr?oc=5",
-   "published": "2026-12-23T23:24:46+09:00"
   },
   {
    "cat": "mkt",
@@ -94,20 +167,13 @@
    "published": "2026-12-23T18:52:00+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "【血眼検証】大暴落中のビットコインはまだ「行ける」のか!?",
-   "source": "集英社",
-   "link": "https://wpb.shueisha.co.jp/news/economy/20261223-134023/",
-   "published": "2026-12-23T18:45:00+09:00"
-  },
-  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "伸銅品生産11月5.2％増 6万トン（日刊産業新聞）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR0tKSDAyMnNGTEJ2bFF1WUlCelBJa0ktRXhNSjZHVHoteENSTENlVk5KUWdCZ2lhSmNNUjg5a0F0NzNQd3pMRkVCMlJqdmIxNWh4eGNYU0YtTTRtczZyaEVaT2VORDRPVkRkN3VSSWdvYUhPRFFzNnpjZjY0aHM?oc=5",
-   "published": "2026-12-23T18:39:06+09:00"
+   "published": "2026-12-23T18:39:06+09:00",
+   "dups": 1
   },
   {
    "cat": "gen",
@@ -129,28 +195,11 @@
   {
    "cat": "mkt",
    "label": "相場",
-   "title": "東京／黄銅丸棒／様子見のまま越年",
-   "source": "日刊鉄鋼新聞",
-   "link": "https://www.japanmetaldaily.com/articles/-/272954",
-   "published": "2026-12-23T16:00:00+09:00",
-   "dups": 1
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
    "title": "今日のプラチナ価格｜本日の店頭プラチナ地金価格(円/g)",
    "source": "OANDA証券",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMXhtRFlMdDJsVldBX1A1QUZ0Vzk4T24tbFBLYWg0LXFqWDYwUkszUEdwTXlGN3VQS1VlZG03Wm4zR0Q1ZlJYbVV4c0ZqTFZhT3FvaktoaHd5R3hyY0dVNTZaMUlBcWdhWEJTWUZJUzh5blNGR2R4YjA5N01HQzhVbWVR?oc=5",
    "published": "2026-12-23T15:20:01+09:00",
    "dups": 1
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "暗号資産の直近の反発でビットコインを上回ったジーキャッシュ それだけでは見えない全体像",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWl3NlFzZW5qMXlBZzZqbnVkZXBuaVFCRWRlbE9GcThZcWMyX212OHhSMFpEXzFFa0NXQ2FBenlON0xNdGdWMXJ6TFdiT09ZQ3B2dnNpLWtSaEJGdVA3UTN1ekQzV3l6U0t4cXV6cnFLdGZiOGw2N2lNWW8yRmZWNDFuVVd6Yl9tNmphaFpZWFlCUThhZGhhWFR3ZTYxUi1JZk9rLUZNVVRQRGNTOTRGUnhJRkVVcFNBWHNTaGtfYjRZdjdm?oc=5",
-   "published": "2026-12-23T14:21:39+09:00"
   },
   {
    "cat": "law",
@@ -159,7 +208,7 @@
    "source": "室内装飾新聞",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VNmpnalNRVDJLVVkzRFQzSEdOWjZlT2NOYXZuM0hPQ3doZnFxZnp5ek8weXowREt4aUx1M2JxMjVKeDZQY3psWnBDal9XNklNME43bXA2VWQ?oc=5",
    "published": "2026-12-23T13:54:35+09:00",
-   "dups": 4
+   "dups": 3
   },
   {
    "cat": "dc",
@@ -168,15 +217,6 @@
    "source": "조선일보",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHhYTXlWRkFpOW5DWmlCTHNGMGcxZ2VfQmNZczZnWWZERjcySGpPMXJYcEltaVowRFhKallMeW1yblhEa19JR3pYZDUzNmg4eUlSR1VzZjJmNTdtZDFLLUlCcHBIWk05ekNWOGVOeTNjMjBDc1hMSDZHR19ycjZaVg?oc=5",
    "published": "2026-12-23T13:00:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、5万ドル視野 25日に94億ドルの大型オプション満期",
-   "source": "DigitalToday",
-   "link": "https://www.digitaltoday.co.kr/jp/view/143383/bitcoin-eyes-50000-test-christmas-options-expiry-in-focus",
-   "published": "2026-12-23T10:31:00+09:00",
-   "dups": 1
   },
   {
    "cat": "mkt",
@@ -212,21 +252,21 @@
    "published": "2026-12-22T23:12:28+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【金属盗抑止へ期待】電線や銅板など金属狙いの窃盗被害相次ぐ中 県警が対策として新たな試み（静岡）",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5USDVmVDU3MXItUUFHUW5NU1luVVppYzBrUzlURWVsYml1cHBiUHYxcmQtOEo4bGl0cWlhRVRXcERySC1BU3NvRGFQOFNLa2haTHFDTHhRYjlCVFNkZnc?oc=5",
-   "published": "2026-12-22T19:11:29+09:00",
-   "dups": 1
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "亜鉛建値、4万5000円上げ 三井金属",
    "source": "日本経済新聞",
    "link": "https://www.nikkei.com/article/DGXZQOUB225XT0S6A221C2000000/",
    "published": "2026-12-22T17:44:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "【金属盗抑止へ期待】電線や銅板など金属狙いの窃盗被害相次ぐ中で県警が対策として新たな試み（静岡）",
+   "source": "Excite エキサイト",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53MThKdEpiSjBqT3NzYjZsSkx5R2FSNmp3alJpRUF0U0lQamZGRzBhN0RYOU5INUlCSkdMNUxJMkZVeXJFX0hHWkVTQ01WdmJiaU4tVkRpcS1wbTNia2lfNjZEODJ1RXp1NlJFQUgwUXpFUQ?oc=5",
+   "published": "2026-12-22T17:12:00+09:00",
+   "dups": 1
   },
   {
    "cat": "mkt",
@@ -267,7 +307,15 @@
    "source": "dメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUtXeWpueUtIZV84WXE0Z2dnNU1FbVU0TjJySGdicVd3dk81YVkwemRzdjk4cm9mcUYwRHB4c3VtR0c2V1JGTkdVMi1ZYW04dDRfaHFRR2V5YU8xZkxjWHpORGZHakp3QlZXSDctNEF3bEg1SE1sblJSQXYwaDI1Q2ZWNVFpZWfSAYwBQVVfeXFMTkFVdEdHTWtSakVscDlCdmhaYllDUEpRZzRMREF5SmZpeFZhak1QNUlVOUdDNUhNUERiVEx2d3VQUFpjclA3dkI2UTJDakQxM25KdTg4dDRoUjBNbVdIbmtHb1ZLbXNZMlBtendsSk5uSWVwYTV1X3I5b2E3UDh5R1BENHk3Tk1TT0VQeG8?oc=5",
    "published": "2026-12-22T13:02:00+09:00",
-   "dups": 3
+   "dups": 2
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "日精鉱 Research Memo（3）：2027年3月期中間期はアンチモンが大幅減益、金属粉末は増収増益 執筆 Fisco - Investing.com",
+   "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13WWt2dmE4QURkaXh5dkVGNU85ZHRRdERMRmh1cVBKc1AtbzdNR25fWm1yeVN5UHRWV0V6bm9wVWZFc1VvUjFaSzFuT2E0SUhBLTJ1WUh1TkE4X0RvSklNcFlNblcyTVJGNjhYbG95bWM?oc=5",
+   "published": "2026-12-22T12:15:00+09:00"
   },
   {
    "cat": "mkt",
@@ -277,14 +325,6 @@
    "link": "https://www.japanmetaldaily.com/articles/-/272869",
    "published": "2026-12-22T06:00:00+09:00",
    "dups": 1
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "金地金取引の本人確認見直し、2027年度税制改正大綱に記載",
-   "source": "news.dellows.jp",
-   "link": "https://news.dellows.jp/1795828/",
-   "published": "2026-12-22T06:00:00+09:00"
   },
   {
    "cat": "mkt",
@@ -305,14 +345,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【金属盗】牧之原市の神社で屋根･鳥居などの銅板剝ぎ取られる被害…敷地内の｢はしご｣使われた可能性も(静岡)",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HZmUzSkpjMjAyb21xRHdjTldTQ3lndk5IaTVKeG5Ha3Z5dUhTRlJBZFhaazV3RjhQN280RDFEV1piRTJxUzZ2NXZKSTFMY0I3QlpkMlFUMTVscGt6OE1F?oc=5",
-   "published": "2026-12-21T18:51:29+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "多発する金属盗…ＡＩドローンで防げ 静岡県警が茶畑で実証実験 上空から捜索・追跡",
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15WmY1dGo1US1va2VJTHh4WlpXYkFBUEx0TTRFNndfckZfR2F3YkNRczdhREI2MFB3Q0VJWkdjNWVsRVZFY3MyRUtGR2I3Zw?oc=5",
@@ -327,6 +359,15 @@
    "published": "2026-12-21T18:30:00+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "日本の銅張積層板（CCL）市場：新興用途、業界の変革、長期的な",
+   "source": "アニメ！アニメ！",
+   "link": "https://animeanime.jp/release/dreamnews/20261221/336328.html",
+   "published": "2026-12-21T17:00:00+09:00",
+   "dups": 1
+  },
+  {
    "cat": "gen",
    "label": "業界",
    "title": "大畑商事、12月24・25日に全4ヤードでクリスマス大抽選会",
@@ -335,36 +376,12 @@
    "published": "2026-12-21T16:42:52+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "日本の銅張積層板（CCL）市場：新興用途、業界の変革、長期的な市場展望",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZEdZMjRmYnZDWjdsSmQwdWJobEdhZ2Z6T09UTzV2RjhlalNRMlRUUnZzY0lvWW9QSFVUR2w4bU5pVDRGcWY4TlhKS1BaOHFJdmlNSnNfaElfUmVJcGtyVmpaS3dHczZxMjVWeGJldm4yQzRFMXprTUE2ZUM?oc=5",
-   "published": "2026-12-21T16:00:00+09:00"
-  },
-  {
    "cat": "gen",
    "label": "業界",
    "title": "台湾：廃電池処理の三大未来科技、美琪瑪と戦略金属リサイクルで提携",
    "source": "ashu-chinastatistics.com",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15YTVMV2QtUXhFQmFnUEtzdFhSUXBjOElkbE01Z1lEa1p1OXJfZlI0aENJNXZBb01QTE4zQ1dqMnNIQ3o1bldLUVA5YjlZWEJOSnNkUmxZdkVzRS1heDhHWEdfZk12UWY3?oc=5",
    "published": "2026-12-21T12:18:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "【新店舗】高価買取おたからやが東京都狛江市の「Odakyu OX 狛江店」に進出！｜「高価買取おたからやOdakyu",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04WFN4MXZjNmMxb2Z6RnBDLTRacG5TMml4V2NtUTNzRFZLZzhQY19GWlNWb2kxNTk1WVB5Zk5YSjNaV1BacEUtSmh3aEtoc1ZTMld1SXM3SFNWRmhHQTFfM3dRdkpaNk82VDl2Rzh3V1VPc0FHODdFbWJXVQ?oc=5",
-   "published": "2026-12-20T11:30:36+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "JX金属の技術がAI時代に花開く？！｜キオックマ",
-   "source": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XVUNHdW1GT3JOMFBldTI4Sk84c3ZLOWVkaElfNmJrTExmVlVRZnVfaU1mUG5nMlo1bi1F?oc=5",
-   "published": "2026-12-19T21:28:19+09:00"
   },
   {
    "cat": "mkt",
@@ -383,14 +400,6 @@
    "published": "2026-12-19T17:00:00+09:00"
   },
   {
-   "cat": "law",
-   "label": "法規制",
-   "title": "水銀廃棄物の適正処理について",
-   "source": "函館市",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41bnFDWklnakMtVS1Fa0dFOTdXeElzaTNQcTNBOV9vU2I0M2dnQ2hMdVZpLTZyRjdWTnNIRVVfWHItVGhFdzVDZHo3RUxhcWtMajJGbUVwV0ZUZnFNM05LLXlFNFk3NFAt?oc=5",
-   "published": "2026-12-19T17:00:00+09:00"
-  },
-  {
    "cat": "mkt",
    "label": "相場",
    "title": "中国で銅不足進行、価格下落の背景",
@@ -404,8 +413,7 @@
    "title": "ケーブルカッター隠し持つ 男逮捕 玉島署",
    "source": "47NEWS",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BVldwQzRBcExQaDV2NHkyMFU5cktmMTVMdTVjbjQwdHVUbjhIQ0YwM2cwVVdwZ0MwdHJpVVV5UjNOQTVsRnhEM0xQQQ?oc=5",
-   "published": "2026-12-18T19:07:31+09:00",
-   "dups": 2
+   "published": "2026-12-18T19:07:31+09:00"
   },
   {
    "cat": "gen",
@@ -416,12 +424,20 @@
    "published": "2026-12-18T18:32:27+09:00"
   },
   {
+   "cat": "law",
+   "label": "法規制",
+   "title": "金地金取引の本人確認見直し、2027年度税制改正大綱に記載",
+   "source": "Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GdWloOC1NOGdwS3dGenlzekQtcUk2Qk5Ua0xXdkt4WDU2WGI1WXI2eGo5SGpEWmJOYzVCejZpek1WNzFfR05F?oc=5",
+   "published": "2026-12-18T17:00:00+09:00"
+  },
+  {
    "cat": "gen",
    "label": "業界",
-   "title": "フェンスに足をかけて登ろうとしているところを発見　指定金属切断工具のケーブルカッターを隠し持っていた疑いで広島市の男（26）を逮捕【岡山】",
-   "source": "ｄメニューニュース",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94VTZwNXFxRjZIVEhFUzQtQlBvLXpOV05jcnp2SHhTMUpoNlBoWWdsRDdFQ3ZOZjFNR3dvb2pKZDV5eWxHb3FjN1A1WFpuZXg3ZjQ4UEVZU2tfYlVLOUJ3N3Jzdzlvbl9qeDl3QUxoRdIBdEFVX3lxTE85eEJuSWhlQ3pWZU9oX01ackdla21XSkYtcjJUVVFlQkxDaGRabllnUVUtUEk0YXhEM0dvQUZpdFNOR09FSmtsSkdweUFlcS1GOUtGXzJoVEJaLTBEOXlBVVpadDBmaFl1Wl81VVc5NUpra3Bm?oc=5",
-   "published": "2026-12-18T18:31:10+09:00"
+   "title": "フェンスに足をかけて登ろうとしているところを発見 指定金属切断工具のケーブルカッターを隠し持っていた疑いで広島市の男（26）を逮捕【岡山】（RSK山陽放送）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNS1GSm5KZktFR1VhcHY2Y1JyV2lKZkRkQl9Xcjk2aHpWdjVJRkVmSkkzN1hOdHdYVEYtWWdYVWlwS28zQTBCN295bzgweHVZa3JFbDZQcFk3T3AzY29faWtlSVdkb01Eb2xXMjZYUWQwRUxtRy1SR05haFdpOGs?oc=5",
+   "published": "2026-12-18T16:22:12+09:00"
   },
   {
    "cat": "gen",
@@ -446,14 +462,6 @@
    "source": "日本経済新聞",
    "link": "https://www.nikkei.com/article/DGXZQOUB1838E0Y6A211C2000000/",
    "published": "2026-12-18T15:37:00+09:00"
-  },
-  {
-   "cat": "gen",
-   "label": "業界",
-   "title": "７６歳の女を逮捕 ７８歳の男と共謀し室外機を盗んだ疑い 窃盗事件相次いでいて余罪も捜査 宮崎北警察署",
-   "source": "Excite エキサイト",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wam9naUtDNWpCTW1WUGljZUN4OE4tTzdsQndhNkkxbnJUdHJQNkhKZlExMi1hNjA5bEZHWVViLVN1SDd1X2tEeFE5dkNaZjdKZFE0anMxd0tpdGJDb3NiLWJCTFUyNURyMU9pTVFB?oc=5",
-   "published": "2026-12-18T14:44:00+09:00"
   },
   {
    "cat": "mkt",
@@ -486,22 +494,6 @@
    "source": "日刊鉄鋼新聞 Japan Metal Daily",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zUTBENUtSMzZhRVFEc2lUZHBVNUp2SlcxNlNlNG5ndzRsSmxXY3F1YzNOZEdNSG53M3NzRDV1Y3VZZEgwTVNUZ2o1NXQ4S18wcTNxOTVvVTVubG9RZmc?oc=5",
    "published": "2026-12-18T05:00:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "銅価格、供給懸念で1年ぶり安値から急反発 - Investing.com",
-   "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DTHNKTmptM005X1l5d3ZGSDVmUXpqek9CaERpa1hqVTJBSHZHdlNwTnpad1lBSkVkckNfdEgxWWJ6YmJsYUVPczMwc0wycGNhX1JHTHphRTE2SkhEaENDb2s0eDZQYUJMU21yN21SZXZlbmNKOVE?oc=5",
-   "published": "2026-12-18T04:14:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "三井金属、貴金属など回収事業利益100億円目標 ノーベル賞技術活用",
-   "source": "日本経済新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZXZ2enNtWlV6QmdJMUhPSVRfRlhEY0xBbHh1T19UcmRjSTRQdzJ6dXJERVNOaF9kZ1RLelFwbjZSVHZ2M1cwR3pnNktLWUZJLTRvdlVyNks3X0tVbmpYckduajh0Uk5tNnd0NA?oc=5",
-   "published": "2026-12-17T17:41:34+09:00"
   },
   {
    "cat": "law",
@@ -590,7 +582,7 @@
    "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は…愛知の金属盗は被害10億円超 5年前の7.4倍に",
    "source": "TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DR0lUQjhQeEdVVGtBX2R2RGZnMTdZZFpOaXpPeW5xRWxDVUptdkFQYXI5cVZ2ZTIxRjFGZkZOM3k4TWtlMnIxSFJpTFNJbXZIYkd1WEwtTl9FQWpzMzRQRFdEZw?oc=5",
-   "published": "2026-12-09T18:44:00+09:00"
+   "published": "2026-12-09T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -605,8 +597,8 @@
    "label": "法規制",
    "title": "秘密結社 鷹の爪と神奈川県とのコラボ動画を公開！CO2よりヤバいやつ！？鷹の爪団と学ぶ「フロン」の影響と家庭でできるフロン対策！",
    "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Y2g2eTU5dXM0UWZWWjNDU3pCT2ZETDlQUVBLTTdRX29QX2NCWWQyZ3BUeFRab2VRc1R5eGo0TFNBc0RPUmVUc3ROZ2t0MFlPclBlQl9FRllYTmM0bnBRZEdSM0ZHU1FHVkFz?oc=5",
-   "published": "2026-12-09T17:00:00+09:00"
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpSmU1b3l3Vl9FMGtQZmw4YkljMTh1c1hsNHdvdGVVMFU2dmNkWjF6OHlGa1FRSk85X1lxSEN4cnN0elhrYmM5dm1Cd2FtYlAzZ29kcXdSdW5zbExrcVJBMnlVS3hTanVJLUE?oc=5",
+   "published": "2026-12-09T15:00:02+09:00"
   },
   {
    "cat": "law",
@@ -636,27 +628,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "本人確認せずに銅線ケーブルを買い取り…東京・あきる野市の金属",
-   "source": "dメニューニュース",
-   "link": "https://topics.smt.docomo.ne.jp/article/tbs/nation/tbs-3140617",
-   "published": "2026-12-07T14:19:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "日本のレアアース磁石リサイクル市場：EVモーターからの回収、政府の取り組み、先進的なレアアースリサイクル技術が新たなビジネス機会を創出",
    "source": "ZDNET Japan",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyejhQQlBMQlpEXzBVa1MwM3JKN0JOZnFuVHVESE1BX2NycGhGdmtxalB0NDN6Z0p4cEo3RHhUc1JORlBwLUJjV3FreXlaZ1ExRm5v?oc=5",
    "published": "2026-12-07T09:30:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "神奈川県がアニメ『秘密結社 鷹の爪』とコラボ! フロンの排出阻止",
-   "source": "タウンニュース on MSN",
-   "link": "https://www.msn.com/ja-jp/science/environmental-science/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E3%81%8C%E3%82%A2%E3%83%8B%E3%83%A1-%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BE-%E9%B7%B9%E3%81%AE%E7%88%AA-%E3%81%A8%E3%82%B3%E3%83%A9%E3%83%9C-%E3%83%95%E3%83%AD%E3%83%B3%E3%81%AE%E6%8E%92%E5%87%BA%E9%98%BB%E6%AD%A2%E3%82%92%E4%BC%9D%E3%81%88%E3%82%8B%E5%8B%95%E7%94%BB%E3%82%92%E4%BD%9C%E6%88%90-%E5%8D%97%E8%B6%B3%E6%9F%84%E5%B8%82-%E5%A4%A7%E4%BA%95%E7%94%BA-%E6%9D%BE%E7%94%B0%E7%94%BA-%E5%B1%B1%E5%8C%97%E7%94%BA-%E9%96%8B%E6%88%90%E7%94%BA/ar-AA2iYNbQ",
-   "published": "2026-12-07T02:04:21+09:00",
-   "dups": 1
   },
   {
    "cat": "law",
@@ -677,10 +652,11 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先",
+   "title": "年末大掃除の廃棄物処理法違反を防ぐ 26年法改正対応と委託先・契約書点検",
    "source": "環境ビジネスオンライン",
-   "link": "https://www.kankyo-business.jp/column/78b933ec-5dee-453c-bdf2-7feb8991a10d",
-   "published": "2026-12-03T01:00:00+09:00"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByRG9xcmhtS0UwclEyUDZleU03YzJKcjh5UDZVbWszR1Etcm5iMDJwZUltbWU3REhER1RGdkNfa21zeTBwV2VHVkJIOVJBTkc0dlpPa1BKZ1FaWkJmME9YMlI3WVdndVNDelA2SVlFaWNxOE9yMmIzcXJydEVkcTA?oc=5",
+   "published": "2026-12-03T15:15:53+09:00",
+   "dups": 1
   },
   {
    "cat": "law",
@@ -694,8 +670,8 @@
    "cat": "law",
    "label": "法規制",
    "title": "「廃棄物を売る」から「資源を循環させる」へ…物流大手NXが挑む新しい収益モデル",
-   "source": "au Webポータル",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUmhZN0U4clNBZWVqU2NIOXRweGpvZi1xb0pma3hwb1lSN3BudjZycXA5ODhhSEtJNC02U0c2RHlJc0ZROFlwVVoteEFtOFRaakc5UjJZeDBXZkJPa1plMGROWkdzcVFfMDBSUnRn?oc=5",
+   "source": "ビジネスジャーナル",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5eDBpUF9FbXNvU1RRT2NrM29CNDZRWkpwYzVkVDM2eW5jTEVxMXZLWWF1Uk81anpvbUhtVjVqVll4ZVltVi1DTVNnYnJOWjFxeEdMb1dUZVZmZVk?oc=5",
    "published": "2026-12-02T17:00:00+09:00"
   },
   {
@@ -733,10 +709,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "三菱総合研究所、「令和8年度 広域自治体による資源循環システムの構築に向けた実証事業」を開始",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UWHFmcks1VXJMU2NvMGMtR29CcGdza0RXenhMWVJzc1JSTWVYWGRyUThJbnFITXZTMDRsd0I4dElMSjJ0YzJ5OHJMYlF5eTh5LUEyUkItMk93Y1BvUEVORlpnRDF5TXc2eFBYY2FpM3dlZS1sbGI2SFJFT1M?oc=5",
-   "published": "2026-12-01T17:00:00+09:00"
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
   },
   {
    "cat": "law",
@@ -749,10 +725,26 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "環境省、高品位鉄スクラップ生産の実証事業に2件採択。解体時の選別とシュレッダー処理で不純物低減へ",
+   "source": "Circular Economy Hub",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMHhBQzJfNWNVYm4xaWliUlgxZzY2X2lQa0tqRXNSNUdlZ0VfZVVsMnR2eTNYaWxpbWpIeWxWSW1qSEFoVG9vMHNuYzVVLVZCS2R5NFI4RE5NbnZjRW9jZUQ1aGRwa2Vtb3BhY25ra1ViZl9BRkhiRTNaZw?oc=5",
+   "published": "2026-11-30T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "電子廃棄物管理の市場シェアと業界の成長 [2034 年]",
    "source": "Fortune Business Insights",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0Z1bVlBV05CZi10am0wQnlUblVELWNQb3BLSVg2VWZ6aHozSHJWZ1pMbmtUcXRkd1lZUml6TGJFNHd0VHN3VXNtWjVRSFpaOFZKeF80elZlN2x5Ny1OSmZCbzlCN2lDSjU5UTU2X2hvbTRtMVpRVlBxcHo5OW1Oel9GazVxYk4zcXo5WWdjcTJjbVhTTlJHN2dxT0NZeEw4TTZuejI2MWlaLXBMcmc4Q0s3ZUVocWJGeGRTaUdrVnlFSTVyUXlQZzEwQ0xmMVRFLXA5bWxOMFlWWEMyMkhlZ0JFZw?oc=5",
    "published": "2026-11-30T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "【日本】環境省、高品位の鉄スクラップ生産実証事業で2件採択。廃材の選別技術向上 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+   "source": "Sustainable Japan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2a1Nsakx2OERvNm0yczlxRUs2Q0hIR3VleExxTEhKQWJicW9nTHZjNG5pVWlOTGFOeGlGTnhqR2tnWEg2RDQyR1VtTFRKRXVrbURQaGtaT0dDVzl2Zl9VYkxaOVpianlIX1RHSFRsNUlyV05FeUHSAXtBVV95cUxNM2VheG9uaERHSFNaUmpUdGVwRjBIWllCWVRBNlpGd01TbTdaeGNGNmNNTy1naDhLakhpeWlZek1YSjJxaWREcTVKaGM3MWplWTg4NkRDdWI3RXlZaDYyMTdoc0IxSl9mQnlKLWZtb1JYTTZLal9SMUh1cXM?oc=5",
+   "published": "2026-11-28T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -776,6 +768,14 @@
    "title": "家庭でできるフロン対策",
    "source": "神奈川県",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QNnBrWmprYmN2dUc1OVFpR2VyR0xOTGVnY2w3dXBPQzBoTzFoZkRWRzNHX1pfX2NKWlh6ekNROU9JQTVJdTdHbktHbEhJYS12QkJkeDRhZC12cV9qM21ua0lNcw?oc=5",
+   "published": "2026-11-27T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "アニメ『秘密結社 鷹の爪』とコラボ！フロンの排出阻止を伝える動画を作成",
+   "source": "神奈川県",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PRjAzQVhUdEc3RHUyRHZNTHhYYjlodXE2QjVYM19MYlJWcXFjeHdTaC0zMkQ1SUstVEhHTHZPN0NQTTUzaUhLeFpwSXFQY2dKek5NQl9ReGUtZ2dqbTRsSXVZdlVGQQ?oc=5",
    "published": "2026-11-27T17:00:00+09:00"
   },
   {
@@ -885,6 +885,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "産業廃棄物破砕・選別ライン本格稼働へ！",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjd1UwdV9jN2lPRTBDeFVrSFEwV0x6VDB1MWJ0c29aRl9PclZiSEVlNC1PQjRmSzhvc0diYnhONS1tb1BCWG1hZ1NDZGRnS2haS1pMZ3Z2SVNld3RLWUxMVEZ6SHBvRWVJZnFj?oc=5",
+   "published": "2026-11-16T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "タイ政府、有害廃棄物の違法輸入に罰則強化へ！ 外国人の国外退去も検討。本当にやれるのか？！",
    "source": "タイニュース・クロスボンバー",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBTjZ2XzYtMmRqd0dvSXN4YnQxdVJ6WHRRY2pJWWlaNVZzYXc1Wjkta05pYnVkV0s1QTl6emYwZ2dmc3MtSmhsSTlkR2ZsMjg?oc=5",
@@ -973,14 +981,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "産業廃棄物処理・リサイクル会社向け「収益構造・事業成長支援",
-   "source": "毎日新聞",
-   "link": "https://mainichi.jp/articles/20261102/pr2/00m/020/687000c",
-   "published": "2026-11-02T07:23:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "防カメが捉えた金属盗難の一部始終…狙われる金属　神社の屋根から銅板盗む被害も　東海地方で相次ぐ被害",
    "source": "名古屋テレビ【メ～テレ】",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yd29XQjJNb0ZlNFJRUl9tYlhnUDlHbXhqaVpwUmVhR1JkcWdSYW9kQlJhYkdXaGhIUFpTTVVzTnBQZm9RUWN0bkhQandQbHRQMXfSAWRBVV95cUxPT0dMbktCRHgzVGNaUnBqMmN4Sm1zeWJpeUV1YWI1ajdTU1lJTWFJeENhNS1pMHpJdU1oRUk2Y1dwZnRJSzFjbzkyYTEya3AxZjVRQW42YzkxTEM0SmxTd1hlcGtY?oc=5",
@@ -1056,7 +1056,6 @@
  },
  "compare": {
   "dealers": [
-   "土金",
    "長澤",
    "大畑",
    "安城貿易",
@@ -1071,14 +1070,9 @@
     "name": "ピカ銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 2070,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1980,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1091,22 +1085,17 @@
       "best": false
      }
     ],
-    "spread": 190,
-    "diff": "+90"
+    "spread": 100,
+    "diff": "-90"
    },
    {
     "group": "銅",
     "name": "並銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1960,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1920,
-      "best": false
+      "best": true
      },
      {
       "dealer": "宝源",
@@ -1114,22 +1103,17 @@
       "best": false
      }
     ],
-    "spread": 200,
-    "diff": "+40"
+    "spread": 160,
+    "diff": "-40"
    },
    {
     "group": "銅",
     "name": "込銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1950,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1875,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1137,25 +1121,8 @@
       "best": false
      }
     ],
-    "spread": 80,
-    "diff": "+75"
-   },
-   {
-    "group": "銅",
-    "name": "下銅",
-    "cells": [
-     {
-      "dealer": "土金",
-      "value": 1750,
-      "best": true
-     },
-     {
-      "dealer": "宝源",
-      "value": 1660,
-      "best": false
-     }
-    ],
-    "spread": 90
+    "spread": 5,
+    "diff": "-75"
    },
    {
     "group": "電線",
@@ -1208,14 +1175,9 @@
     "name": "VA線・F線",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 890,
-      "best": true
-     },
-     {
       "dealer": "宝源",
       "value": 820,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1228,8 +1190,8 @@
       "best": false
      }
     ],
-    "spread": 115,
-    "diff": "+70"
+    "spread": 45,
+    "diff": "-70"
    },
    {
     "group": "電線",
@@ -1254,14 +1216,9 @@
     "name": "エアコンパイプ",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1080,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1055,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1274,22 +1231,17 @@
       "best": false
      }
     ],
-    "spread": 180,
-    "diff": "+25"
+    "spread": 155,
+    "diff": "-25"
    },
    {
     "group": "真鍮・砲金",
     "name": "砲金",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1830,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1800,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1297,22 +1249,17 @@
       "best": false
      }
     ],
-    "spread": 70,
-    "diff": "+30"
+    "spread": 40,
+    "diff": "-30"
    },
    {
     "group": "真鍮・砲金",
     "name": "込砲金",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1780,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1680,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1320,22 +1267,17 @@
       "best": false
      }
     ],
-    "spread": 260,
-    "diff": "+100"
+    "spread": 160,
+    "diff": "-100"
    },
    {
     "group": "真鍮・砲金",
     "name": "真鍮(上)",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1400,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1320,
-      "best": false
+      "best": true
      },
      {
       "dealer": "宝源",
@@ -1348,8 +1290,8 @@
       "best": false
      }
     ],
-    "spread": 160,
-    "diff": "+80"
+    "spread": 80,
+    "diff": "-80"
    },
    {
     "group": "真鍮・砲金",
@@ -1370,23 +1312,6 @@
     "diff": "0"
    },
    {
-    "group": "真鍮・砲金",
-    "name": "真鍮ダライ粉",
-    "cells": [
-     {
-      "dealer": "土金",
-      "value": 1000,
-      "best": true
-     },
-     {
-      "dealer": "長澤",
-      "value": 940,
-      "best": false
-     }
-    ],
-    "spread": 60
-   },
-   {
     "group": "アルミ",
     "name": "アルミ(上)",
     "cells": [
@@ -1394,11 +1319,6 @@
       "dealer": "長澤",
       "value": 445,
       "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 425,
-      "best": false
      },
      {
       "dealer": "宝源",
@@ -1432,14 +1352,9 @@
     "name": "アルミガラ",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 355,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 310,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1452,25 +1367,8 @@
       "best": false
      }
     ],
-    "spread": 125,
-    "diff": "+45"
-   },
-   {
-    "group": "アルミ",
-    "name": "アルミ缶(プレス)",
-    "cells": [
-     {
-      "dealer": "長澤",
-      "value": 320,
-      "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 305,
-      "best": false
-     }
-    ],
-    "spread": 15
+    "spread": 80,
+    "diff": "-45"
    },
    {
     "group": "アルミ",
@@ -1495,14 +1393,9 @@
       "dealer": "大畑",
       "value": 80,
       "best": false
-     },
-     {
-      "dealer": "土金",
-      "value": 75,
-      "best": false
      }
     ],
-    "spread": 145,
+    "spread": 140,
     "diff": "0"
    },
    {
@@ -1533,14 +1426,9 @@
     "name": "亜鉛",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 250,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 240,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1548,8 +1436,8 @@
       "best": false
      }
     ],
-    "spread": 40,
-    "diff": "+10"
+    "spread": 30,
+    "diff": "-10"
    },
    {
     "group": "亜鉛・鉛",
@@ -1559,11 +1447,6 @@
       "dealer": "大畑",
       "value": 260,
       "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 240,
-      "best": false
      },
      {
       "dealer": "長澤",
@@ -1578,23 +1461,6 @@
     ],
     "spread": 60,
     "diff": "0"
-   },
-   {
-    "group": "亜鉛・鉛",
-    "name": "鉛(下)・込鉛",
-    "cells": [
-     {
-      "dealer": "長澤",
-      "value": 140,
-      "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 100,
-      "best": false
-     }
-    ],
-    "spread": 40
    },
    {
     "group": "亜鉛・鉛",
@@ -2354,14 +2220,9 @@
     "name": "給湯器",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 430,
-      "best": true
-     },
-     {
       "dealer": "安城貿易",
       "value": 420,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -2379,18 +2240,13 @@
       "best": false
      }
     ],
-    "spread": 50,
-    "diff": "+10"
+    "spread": 40,
+    "diff": "-10"
    },
    {
     "group": "雑品",
     "name": "黒モーター",
     "cells": [
-     {
-      "dealer": "土金",
-      "value": 140,
-      "best": true
-     },
      {
       "dealer": "安城貿易",
       "value": 140,
@@ -2450,11 +2306,6 @@
      {
       "dealer": "安城貿易",
       "value": 130,
-      "best": false
-     },
-     {
-      "dealer": "土金",
-      "value": 110,
       "best": false
      },
      {
@@ -2522,35 +2373,12 @@
       "best": false
      },
      {
-      "dealer": "土金",
-      "value": 100,
-      "best": false
-     },
-     {
       "dealer": "大畑",
       "value": 35,
       "best": false
      }
     ],
     "spread": 180,
-    "diff": "0"
-   },
-   {
-    "group": "雑品",
-    "name": "鉄(B・ギロB)",
-    "cells": [
-     {
-      "dealer": "長澤",
-      "value": 47,
-      "best": true
-     },
-     {
-      "dealer": "宝源",
-      "value": 46,
-      "best": false
-     }
-    ],
-    "spread": 1,
     "diff": "0"
    }
   ]
@@ -2600,8 +2428,6 @@
  "history": {
   "NYダウ": {
    "d": [
-    "2026-09-23",
-    "2026-09-24",
     "2026-09-25",
     "2026-09-28",
     "2026-09-29",
@@ -2663,11 +2489,11 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-23"
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
    ],
    "v": [
-    51511.59,
-    51349.98,
     51828.62,
     51481.51,
     51349.92,
@@ -2729,12 +2555,13 @@
     48973.79,
     49574.63,
     49799.83,
-    50077.26
+    49781.23,
+    50106.46,
+    50539.15
    ]
   },
   "ドル円": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-28",
@@ -2800,10 +2627,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
-    157.92,
     158.85,
     157.59,
     156.88,
@@ -2869,12 +2696,12 @@
     161.62,
     161.68,
     161.76,
-    161.76
+    161.95,
+    161.95
    ]
   },
   "ビットコイン": {
    "d": [
-    "2026-09-25",
     "2026-09-26",
     "2026-09-27",
     "2026-09-28",
@@ -2964,10 +2791,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
-    13402441,
     13224692,
     13277483,
     13295037,
@@ -3057,12 +2884,12 @@
     7505469,
     7275825,
     7761141,
-    7601912
+    7606308,
+    7839169
    ]
   },
   "基板:マザーボード（Ｃ）": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3154,7 +2981,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     880.0,
@@ -3162,7 +2990,6 @@
     880.0,
     880.0,
     880.0,
-    880.0,
     1050.0,
     1050.0,
     1050.0,
@@ -3215,6 +3042,7 @@
     1050.0,
     1050.0,
     1050.0,
+    940.0,
     940.0,
     940.0,
     940.0,
@@ -3254,7 +3082,6 @@
   },
   "基板:メモリー": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3346,7 +3173,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     10070.0,
@@ -3354,7 +3182,6 @@
     10070.0,
     10070.0,
     10070.0,
-    10070.0,
     13000.0,
     13000.0,
     13000.0,
@@ -3407,6 +3234,7 @@
     13000.0,
     13000.0,
     13000.0,
+    12000.0,
     12000.0,
     12000.0,
     12000.0,
@@ -3446,7 +3274,6 @@
   },
   "基板:電源基板(鉄なし)": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3458,13 +3285,11 @@
     225.0,
     225.0,
     225.0,
-    225.0,
     225.0
    ]
   },
   "基板:Ｃクラス基板": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3556,7 +3381,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     1180.0,
@@ -3564,7 +3390,6 @@
     1180.0,
     1180.0,
     1180.0,
-    1180.0,
     2000.0,
     2000.0,
     2000.0,
@@ -3617,6 +3442,7 @@
     2000.0,
     2000.0,
     2000.0,
+    1800.0,
     1800.0,
     1800.0,
     1800.0,
@@ -3656,7 +3482,6 @@
   },
   "基板:ＣＰＵグリーン（下）": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3748,7 +3573,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     3600.0,
@@ -3756,59 +3582,59 @@
     3600.0,
     3600.0,
     3600.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
     3600.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
-    4000.0,
     3600.0,
     3600.0,
     3600.0,
@@ -3848,7 +3674,6 @@
   },
   "基板:Ｄクラス基板": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -3940,7 +3765,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     660.0,
@@ -3948,7 +3774,6 @@
     660.0,
     660.0,
     660.0,
-    660.0,
     1100.0,
     1100.0,
     1100.0,
@@ -4001,6 +3826,7 @@
     1100.0,
     1100.0,
     1100.0,
+    990.0,
     990.0,
     990.0,
     990.0,
@@ -4099,7 +3925,9 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "v": [
     65513.99,
@@ -4161,12 +3989,13 @@
     58033.11,
     59765.96,
     60482.35,
-    61438.76
+    61438.76,
+    61013.6,
+    60196.63
    ]
   },
   "東鉄名古屋二級": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -4258,7 +4087,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
     48500.0,
@@ -4270,7 +4100,6 @@
     48500.0,
     48500.0,
     48500.0,
-    48500.0,
     49000.0,
     49000.0,
     49000.0,
@@ -4282,6 +4111,7 @@
     50000.0,
     50000.0,
     50000.0,
+    51000.0,
     51000.0,
     51000.0,
     51000.0,
@@ -4358,7 +4188,6 @@
   },
   "金": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -4450,10 +4279,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
-    24247.0,
     24247.0,
     23707.0,
     23650.0,
@@ -4545,12 +4374,12 @@
     20675.0,
     20545.0,
     20261.0,
-    20350.0
+    20350.0,
+    20640.0
    ]
   },
   "銀": {
    "d": [
-    "2026-09-23",
     "2026-09-24",
     "2026-09-25",
     "2026-09-26",
@@ -4642,10 +4471,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "v": [
-    362.45,
     362.45,
     343.09,
     340.23,
@@ -4737,7 +4566,8 @@
     229.35,
     239.47,
     219.67,
-    220.44
+    220.44,
+    226.93
    ]
   },
   "銅建値": {
@@ -4798,9 +4628,9 @@
  "ai": {
   "lines": [
    "・銅建値2,020,000円（-10,000）、鉄二級51,000円（変わらず）",
-   "・金20,350円（-195）、銀220.44円（-19.03）、ドル円161.76円",
-   "・法規制：フロン機器800台を管理、担当者90人がチャットで情報共有（12/23）"
+   "・金20,640円（+237）、銀226.93円（-8.69）、ドル円161.95円",
+   "・法規制：「廃棄物処理法前の埋設に法的責任認め画期的」 岩手県と軽米町和解（12/24）"
   ],
-  "at": "12/24 5:55"
+  "at": "12/25 4:29"
  }
 }
