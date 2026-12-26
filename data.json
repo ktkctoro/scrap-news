@@ -1,5 +1,5 @@
 {
- "updated": "12/27 4:43",
+ "updated": "12/27 7:53",
  "fx": {
   "usdjpy": 161.95,
   "date": "2026-12-24"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,997,365",
+    "value": "7,961,146",
     "unit": "円",
-    "diff": "-0.0%"
+    "diff": "-1.2%"
    },
    {
     "name": "日経平均",
@@ -53,6 +53,30 @@
   ]
  },
  "items": [
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、価格の下支えが形成される兆し──15の市場指標から読み解く需給の変化【エックスウィン】（NADA NEWS）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xcHZ4M0lLR0ZzQmlmZEFkUmdham1VOGRTQUZtVjA3NE5rRlk1alNoRml5TEZIUjNDNFJMOTRFMFI4ZWRNT09heDBfV1dDWGZCNk1YZU9aQXd4ZEJwTHlORWxCd3NqZ3ZlcTQxVFJ5Sm1RbEJuTFhYSXVEM01SZDQ?oc=5",
+   "published": "2026-12-27T06:04:53+09:00"
+  },
+  {
+   "cat": "mkt",
+   "label": "相場",
+   "title": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面",
+   "source": "ニッキンONLINE",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TDJrZkJYRDBtM3dmbkt3dGNaR0wxbnMyWnMtSmZwZkdlUXQzUzMyYWNPeklxdVQ0RHRrNGlWOWRKRmxQSThTTEdQNFVxN2xtUzQ0RXdB?oc=5",
+   "published": "2026-12-27T05:10:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン4年周期は健在 次の下値予想",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvcHMtWFVCSm1KUld5NkxaWVlub0xfMWhtSVRYN3hIdjUyemZQOVd4c1c0Q0tIT0JiRVM4RTJ1UXNsclp3TkFsQ0o0dWQ4eDBkcDdEc0FaSlJtd0gyc3FTSm5FMXVTR2p4Tllqa3VXVnlhbEU?oc=5",
+   "published": "2026-12-27T00:13:49+09:00"
+  },
   {
    "cat": "btc",
    "label": "ビットコイン",
@@ -78,28 +102,12 @@
    "published": "2026-12-26T07:04:00+09:00"
   },
   {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、5万ドルを回復──大口の蓄積と2つのオンチェーン指標が示す市場の変化【エックスウィン】（NADA NEWS）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRUt0dk5nT21nWmlJcUo1cDNvNUJ5UFpUSGhJakN3OUZWVkFpdThtYXU2V1VCSmNmZmxfSDlYbl9nZGx3YkxNTVk4TnFMcFF6NDJQLVlPM3Bac3d0dW9sWDNwVlFud0FtM1NWc3RqcUc3Z3FXSnBSVnM0bklyakE?oc=5",
-   "published": "2026-12-26T06:00:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "【ビルド商事株式会社】地域への貢献を目指し、丁寧な仕事で資源循環を目指す",
    "source": "日刊CJ Monmo Web",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MTVNqSXdidU4yc2tfUVVxc0hhdmtaWWlBS3BJVG5Ydm9jeTR6RTAyQm5yNlIzX1BDQlRtUFEzZGxWcF81cUl0QzRZaVI1c0Fjd25BN29CUWRWVWNoNUFvZQ?oc=5",
    "published": "2026-12-26T02:08:28+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン7か月ぶり高値、FOMO加熱も2つの警戒サイン",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lZTJpazRZR1YtYllMbENaWjNtdGhoeGFQTjdkcnRHbnZfZm9xYmwxaEdDMWtaUU5FY0xtb21yOFEwdmFNNV9GLS1leS1XeUJ0MHBtQVdVeVdOSTUtaURTVVdESnhlUEJSeTZOdlUybnVQVThuamQ1VlJwcmhlQmM?oc=5",
-   "published": "2026-12-25T20:19:51+09:00"
   },
   {
    "cat": "law",
@@ -189,14 +197,6 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.yahoo.co.jp/articles/22ce552d0b4adda94a7ea7f145d0785d02e6fb42",
    "published": "2026-12-24T16:47:00+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "日軽金と神鋼、アルミ押出統合で物流費削減",
-   "source": "LOGISTICS TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hOHdnc21vMkhIUWdsOENrV0F3MGRtYVp4VXdYRlJsMVQxY292dVJrMVhEd0l1aGN2WEJiNGRmd3dSQ09iLUg0cnlR?oc=5",
-   "published": "2026-12-24T16:44:12+09:00"
   },
   {
    "cat": "mkt",
@@ -460,14 +460,6 @@
    "published": "2026-12-21T18:30:00+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "日本の銅張積層板（CCL）市場：新興用途、業界の変革、長期的な",
-   "source": "アニメ！アニメ！",
-   "link": "https://animeanime.jp/release/dreamnews/20261221/336328.html",
-   "published": "2026-12-21T17:00:00+09:00"
-  },
-  {
    "cat": "gen",
    "label": "業界",
    "title": "大畑商事、12月24・25日に全4ヤードでクリスマス大抽選会",
@@ -490,6 +482,14 @@
    "source": "函館市",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41bnFDWklnakMtVS1Fa0dFOTdXeElzaTNQcTNBOV9vU2I0M2dnQ2hMdVZpLTZyRjdWTnNIRVVfWHItVGhFdzVDZHo3RUxhcWtMajJGbUVwV0ZUZnFNM05LLXlFNFk3NFAt?oc=5",
    "published": "2026-12-19T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "フェンスに足をかけて登ろうとしているところを発見 指定金属切断",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/articles/68b69e4a93c95fe00e14eb16cef3af9f3257dc6d",
+   "published": "2026-12-18T08:21:00+09:00"
   },
   {
    "cat": "law",
@@ -559,10 +559,11 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は…愛知の金属盗は被害10億円超 5年前の7.4倍に",
-   "source": "TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DR0lUQjhQeEdVVGtBX2R2RGZnMTdZZFpOaXpPeW5xRWxDVUptdkFQYXI5cVZ2ZTIxRjFGZkZOM3k4TWtlMnIxSFJpTFNJbXZIYkd1WEwtTl9FQWpzMzRQRFdEZw?oc=5",
-   "published": "2026-12-09T17:00:00+09:00"
+   "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は",
+   "source": "Excite エキサイト",
+   "link": "https://www.excite.co.jp/news/article/cbc_article3146056/",
+   "published": "2026-12-09T19:44:00+09:00",
+   "dups": 1
   },
   {
    "cat": "law",
@@ -665,6 +666,14 @@
   {
    "cat": "law",
    "label": "法規制",
+   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
+   "source": "PR TIMES",
+   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
+   "published": "2026-12-01T14:55:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
    "title": "金属盗難の増加で変わるリサイクルの現場。本人確認が果たす役割とは？",
    "source": "DNP 大日本印刷株式会社",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSFZYaVZtblpGanNsWkJPMW1oNlVTb0FmaTRkLV9JWHFKOXJCRTZOSVpNWmFBZ0JMS1NvSGRGZWs0SkhvWnVhX3ZQRmI3X3FpRHo5c3JmWUo0Q0d1S1RTaWUwb3M1Um14SXc?oc=5",
@@ -748,14 +757,6 @@
    "title": "資源循環を担う業界へ、地域の声を力に 全産連会長 永田雄一氏に聞く 災害廃棄物、労働安全衛生、脱炭素化、人材育成に注力",
    "source": "環境新聞オンライン",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rV3V3cVF1dkVyZGFCUXRycmw4aUVUbk80QURQVFlFdkRWVnQyaUpaem9zQVQ4ZlVPTE5tNGFINkR3UW45TUtTcnN2QjlyTUJrSlRqa2k5WjNCMFhxOTFYLWUwRTE5MzBRZTJhODZJN25SQWYwQmZNbFNBOA?oc=5",
-   "published": "2026-11-25T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "循環経済への移行を支える新たな事業展開 産業廃棄物処理事業振興財団 循環経済への移行と産業廃棄物処理業の高度化を支える",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyVzIzUFNCbWhEekpCNHdhTFc2b0YxZFpZeERnTlRiOTJYU192SndkMzNNam5IMzA1b1hRWWJrdmxna2h1TDVUV0k1b0lja2xzLTRmZzRkTVdlY0VYNGtKQ3hudi05Y1NsNEdRdzk3bG1McEhfOFVoUHBjMA?oc=5",
    "published": "2026-11-25T17:00:00+09:00"
   },
   {
@@ -849,14 +850,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "廃棄物処理業者が生き残るための脱炭素経営（58） カーボンニュートラルビルが変える廃棄物処理業の役割 建物の終わりから、始まりへ",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCdWEtdTFTaExCblVfc3RMMHg0Ym9NUnNWX2tYREJIRHVSaUhkMWhBeWlMS21pWE9XS1ZISEVNU2tzQ21QVUNXdHMxcHBZYmQtdnU4R2lLN1ZaQTJCeVdYRFVQNjVnVDhWMFl0WTFwbEdzenh3VE0yNVVEcw?oc=5",
-   "published": "2026-11-11T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "杣川工業、金属加工会社が古家具リメイク",
    "source": "リユース経済新聞",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BMmtkNEdxVUdDME9nOWJqckZKWlZ3c0ltcU5tZVhEVzNZUkZ0a0w2aU5BSUJ2c0M3QjN2X2FyanBoNVVDTHJXN3JReGU0UUZ5?oc=5",
@@ -937,9 +930,9 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "今年はさらに拡大「銅の盗難被害」 盗まれた銅の売買を防ぐため規制を強化するも…課題が（2026年10月29日掲載）",
+   "title": "今年はさらに拡大「銅の盗難被害」 盗まれた銅の売買を防ぐため規制を強化するも…課題が",
    "source": "日テレNEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmJ3ZE5TaVc1REZwYTBwVzBXQzBqbjMzelJSUS1aVW1ZS0RfdlctY2FKTEkyN3NWMnpzOVJiYUQzOFFOM1pWSzZSNndTa0EzajBEa3kzdktkYnlTRjBMZFg5S3BGMzhWQnlGZEhjTzdyZlIzQnZHc3NYVjdnQzhtTG9ydTBEVTNNalF5ZQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEotdk1Kd0RkZXhxYW1uV0hxNERwRUZBbUVzTjJMc1k0dV9heXF5bENLY0JHNGFMSUdFQVdpb3ZDRnphZXh2dUhGV3U3bUQ5azZVSGpIT2ttc005Q2pBYS1DcmpIVEE4RERXa0F2QjdJWmVjYlFCTmE2bXEwUi1DMFZHSTRpY00?oc=5",
    "published": "2026-10-29T16:00:00+09:00"
   },
   {
@@ -2969,7 +2962,7 @@
     7606308,
     7963911,
     8071230,
-    8000479
+    7963201
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4709,6 +4702,6 @@
    "・金20,496円（-126）、銀226.49円（-15.95）、ドル円161.95円",
    "・法規制：【ビルド商事株式会社】地域への貢献を目指し、丁寧な仕事で資源循環を目…（12/26）"
   ],
-  "at": "12/27 4:43"
+  "at": "12/27 7:53"
  }
 }
