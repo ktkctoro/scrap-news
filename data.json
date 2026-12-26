@@ -1,5 +1,5 @@
 {
- "updated": "12/27 2:51",
+ "updated": "12/27 4:43",
  "fx": {
   "usdjpy": 161.95,
   "date": "2026-12-24"
@@ -34,7 +34,7 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,990,348",
+    "value": "7,997,365",
     "unit": "円",
     "diff": "-0.0%"
    },
@@ -157,14 +157,6 @@
    "source": "WEB産業新聞",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdkJONng1djJjUHB0R1VTOG5OSVVXbktLWUtuNlk2UTNWWHFjT2hqYTF2SmlaSTNqb2I5RnBqQWVGeF9sU3RKTzBmWVE0bFhOeVpQNDBBdENfNDJkRlBialJLbw?oc=5",
    "published": "2026-12-25T05:00:31+09:00"
-  },
-  {
-   "cat": "gen",
-   "label": "業界",
-   "title": "北山商事 非鉄スクラップ取扱量増 名古屋支店開設へ 今期売上高500",
-   "source": "日刊産業新聞",
-   "link": "https://www.japanmetal.com/news-h20261225152136.html",
-   "published": "2026-12-25T01:00:00+09:00"
   },
   {
    "cat": "law",
@@ -379,6 +371,14 @@
    "published": "2026-12-22T17:44:00+09:00"
   },
   {
+   "cat": "law",
+   "label": "法規制",
+   "title": "【金属盗抑止へ期待】電線や銅板など金属狙いの窃盗被害相次ぐ中で県警が対策として新たな試み（静岡）",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUb0VPQkhsRnpTbngxZDJGMm4tQkNuYXgtX210RzJ3UVFJejNfMnd3a2tMXzVSZmxiWW9oV0dLbWNWMXZ0Vk0tWWRZVUVSVHMtUVluclItdjlTTC1NcXpPTVhTT19mZTI10gFuQVVfeXFMUG5xSE93TDE0THJpdFktMDZqQVZTcEx1MzgwbmVxSVZ2dmFtSW9RNWhpUGNIMm5HcTZieml3MUVfX1FZWlF2RGlxWDJqaWhTNVNrRDIwYjZ0MVk3MjdGY2N1cG5oX2R0M0diZnFVbnc?oc=5",
+   "published": "2026-12-22T17:11:00+09:00"
+  },
+  {
    "cat": "mkt",
    "label": "相場",
    "title": "アルコニックスが売上350億円規模の非鉄金属流通新会社を設立",
@@ -428,6 +428,14 @@
    "published": "2026-12-22T06:00:00+09:00"
   },
   {
+   "cat": "law",
+   "label": "法規制",
+   "title": "金地金取引の本人確認見直し、2027年度税制改正大綱に記載",
+   "source": "news.dellows.jp",
+   "link": "https://news.dellows.jp/1795828/",
+   "published": "2026-12-22T06:00:00+09:00"
+  },
+  {
    "cat": "dc",
    "label": "AI・DC",
    "title": "ＪＸ金属／機能材料事業の成長戦略／正木信晴常務に聞く／チタン銅増産、新設備導入までＤＸ化などで対応／データセンターのサーバー向け需要増、コルソン合金・圧延銅箔の開発推進",
@@ -452,6 +460,14 @@
    "published": "2026-12-21T18:30:00+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "日本の銅張積層板（CCL）市場：新興用途、業界の変革、長期的な",
+   "source": "アニメ！アニメ！",
+   "link": "https://animeanime.jp/release/dreamnews/20261221/336328.html",
+   "published": "2026-12-21T17:00:00+09:00"
+  },
+  {
    "cat": "gen",
    "label": "業界",
    "title": "大畑商事、12月24・25日に全4ヤードでクリスマス大抽選会",
@@ -474,14 +490,6 @@
    "source": "函館市",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41bnFDWklnakMtVS1Fa0dFOTdXeElzaTNQcTNBOV9vU2I0M2dnQ2hMdVZpLTZyRjdWTnNIRVVfWHItVGhFdzVDZHo3RUxhcWtMajJGbUVwV0ZUZnFNM05LLXlFNFk3NFAt?oc=5",
    "published": "2026-12-19T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "フェンスに足をかけて登ろうとしているところを発見 指定金属切断",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.yahoo.co.jp/articles/68b69e4a93c95fe00e14eb16cef3af9f3257dc6d",
-   "published": "2026-12-18T08:21:00+09:00"
   },
   {
    "cat": "law",
@@ -657,14 +665,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "2月9日(火) AndTech「欧州の包装・包装廃棄物規則（PPWR）の適用開始後",
-   "source": "PR TIMES",
-   "link": "https://prtimes.jp/main/html/rd/p/000001925.000080053.html",
-   "published": "2026-12-01T14:55:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "金属盗難の増加で変わるリサイクルの現場。本人確認が果たす役割とは？",
    "source": "DNP 大日本印刷株式会社",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSFZYaVZtblpGanNsWkJPMW1oNlVTb0FmaTRkLV9JWHFKOXJCRTZOSVpNWmFBZ0JMS1NvSGRGZWs0SkhvWnVhX3ZQRmI3X3FpRHo5c3JmWUo0Q0d1S1RTaWUwb3M1Um14SXc?oc=5",
@@ -717,14 +717,6 @@
    "source": "神奈川県",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PRjAzQVhUdEc3RHUyRHZNTHhYYjlodXE2QjVYM19MYlJWcXFjeHdTaC0zMkQ1SUstVEhHTHZPN0NQTTUzaUhLeFpwSXFQY2dKek5NQl9ReGUtZ2dqbTRsSXVZdlVGQQ?oc=5",
    "published": "2026-11-27T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "ヤード規制で条例案…木材、金属などの「再生資源物」の屋外保管",
-   "source": "47NEWS",
-   "link": "https://www.47news.jp/10183572.html",
-   "published": "2026-11-27T10:12:00+09:00"
   },
   {
    "cat": "law",
@@ -2977,7 +2969,7 @@
     7606308,
     7963911,
     8071230,
-    7986450
+    8000479
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4717,6 +4709,6 @@
    "・金20,496円（-126）、銀226.49円（-15.95）、ドル円161.95円",
    "・法規制：【ビルド商事株式会社】地域への貢献を目指し、丁寧な仕事で資源循環を目…（12/26）"
   ],
-  "at": "12/27 2:52"
+  "at": "12/27 4:43"
  }
 }
