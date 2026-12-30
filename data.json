@@ -1,5 +1,5 @@
 {
- "updated": "12/31 4:55",
+ "updated": "12/31 6:41",
  "fx": {
   "usdjpy": 162.53,
   "date": "2026-12-30"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "7,842,558",
+    "value": "7,946,434",
     "unit": "円",
-    "diff": "+0.9%"
+    "diff": "+1.8%"
    },
    {
     "name": "日経平均",
@@ -46,13 +46,29 @@
    },
    {
     "name": "NYダウ",
-    "value": "49,919",
+    "value": "49,963",
     "unit": "$",
-    "diff": "+138"
+    "diff": "+181"
    }
   ]
  },
  "items": [
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "非鉄業界の再編進む…「銅精鉱」事業統合加速、中国勢に対抗",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9OaVR0aTZ1R1d4bWxOQmIzQ0xSOGJOT3pKVzhwRl8xcEdLTkpPS2kyTlBzeHBWcjJXOGtSWDRmMjJyZw?oc=5",
+   "published": "2026-12-31T06:02:00+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "「AI暗号解読リスク」でビットコインは終わるのか？ 2027年「4万ドル台で底打ち、8万ドル台回復」の条件",
+   "source": "JBpress",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82Z0JPYjZtdmw1NGwtakl6VGszSUpyeTk2RkhfWUV6Nk9BclJjN3RXM196bWtIVjlJM2l0bVZHa3RCa0cxc0phbkpSRXBWeWtxRXlxZkZn?oc=5",
+   "published": "2026-12-31T06:00:00+09:00"
+  },
   {
    "cat": "btc",
    "label": "ビットコイン",
@@ -64,9 +80,9 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "ビットコインはなぜ輝きを失ったのか | The Wall Street Journal発",
-   "source": "ダイヤモンド・オンライン",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKMlpXTVpJbkh2M2VpdElGT1VKaVZmWDdhaENVVlEwcmpLRk50b2lOSXVGd3U2cWRKQmVBZW1MOVc5RkgtYXNDOHdQaUo?oc=5",
+   "title": "ビットコインはなぜ輝きを失ったのか",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05bzg4OTlZN2xIdnRQdFFTTzAxWFJwLUNmTDhhNnlsbjA1alZ4U1BWd3JwTTJpaHlfVHhWQXZxQkJKc1ZhQjB4MzgwcHRHaHo2NUFacUYyS0hJMHgzNm1UQUN2QS1lUGp3YWhXQjFLMA?oc=5",
    "published": "2026-12-31T00:23:00+09:00",
    "dups": 1
   },
@@ -85,14 +101,6 @@
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDVvS25IdHgtZTBtdm9ZQVU1dnNUeGM2RVgzLXlSWUllTnZGY1JLRGdKR3c5SlR4cllBYmIycE9GMWtzWWtRSC1jQUxVcENsUUZVdHA1dDItOS03UlhHN2FLRXlOZmNlY3BOZGlTNm1HeHdjX1czaXZuaXcwNkFEMHJ3azEwbTZQclVFV3lsdXQyWlUxdWRfZHByX2MtbGVxZ1JVWHJfaEJVNlFnWW9NNGxZd0VxN1J4UVU3MHdUWHhDdw?oc=5",
    "published": "2026-12-30T14:47:50+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコインとXRP、深まる弱気相場 今後の行方は",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmF0WVlFTndSeVo3b0prUjMzWFNDVFFvYXNwa1I5cFhPdEh5UE4xcUZ2WU9QM1R2SlhvUkptbXp3X3Z6Z1g0NjJqSE9teUQ4aHlOeDZ4N0FIOUpzTHhzeEdwcTRPaVlMVllGZWp6dzZEZXkxbUxoYnhqTjQ3NEpPc3FhMlFlMjRpMFozbHRpS2tqd3ZNMjhOdXFzTHdPYzhrTGZVMUhoTVcyNkY4aVBOUVFscnE0dXZWcUE?oc=5",
-   "published": "2026-12-30T14:47:16+09:00"
   },
   {
    "cat": "mkt",
@@ -192,14 +200,6 @@
    "published": "2026-12-28T10:30:00+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "2026年に買った金、12月23日の買取価格で買値を上回るのは240日のうち「3日」だけ。3月の最高値で買った人は約32％減",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01TlRkdWcwZWVkSGdtVkVMeFZSQ1NmaEZJR285aW9ZTm5DUC1acXJKdV9GVExsY2xfUUNGOUJsSkkzeFBoMFFiS3lERkc?oc=5",
-   "published": "2026-12-28T10:01:00+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "トレジャー・ファクトリー、坂戸市の「空き家等一般廃棄物収集運搬特別許可」を取得",
@@ -223,14 +223,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWZGTDJmUUlBUTYwNjNzTzJ0b0RQdXp0azNRcHUxMVJpd2Z5YjdMS1RfbGpGSnhUcGlHWnJ1RXJtQTdCdzlQLV84elNTa2NJaFF4RWl4MVR4UVpqQm9saG1pQktXejNYUUxVby1GeFZEUWFobkt2emN6eFQwckJCQTRUNkg3VWRtbTk2S0tB?oc=5",
    "published": "2026-12-28T07:19:33+09:00",
    "dups": 1
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "【プラジャーナルで振り替える2026年】プラスチック資源循環に関する10大ニュース環境政策から産業政策へ、問われる静脈産業の競争力",
-   "source": "プラジャーナル",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90dTFXM09CbG9pRGpFUEtIc3VNZkl3U19XTjJDS0gzR1dDWEJBU0NiczUyMzFaRUFHd2pJRnJHbFViaFcxUmVGSkZabXgzMjhDbFRKRWNmNXdyUWZXeU15aklGNGNuUQ?oc=5",
-   "published": "2026-12-27T23:04:00+09:00"
   },
   {
    "cat": "mkt",
@@ -321,6 +313,14 @@
    "published": "2026-12-25T05:00:31+09:00"
   },
   {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "電鋳用銅光沢剤市場、2026年に2億3,800万米ドルへ拡大、電子基板・半導体向け高機能処方が競争軸に｜QYResearch",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zVzRGZ0Vzai1QdWc2c0M4UXlRQjVxRjNPa2EyTTh5Z2R2anlqd29HeEN5X2oyNDh5RVpJSDM1ekRDdWxKY1h5SVdUSVhqZHg5aEMtN0stbw?oc=5",
+   "published": "2026-12-24T20:30:00+09:00"
+  },
+  {
    "cat": "law",
    "label": "法規制",
    "title": "熊本市、井戸の500メートル内立地規制案 廃棄物処分や採石場対象 地下水保全条例改正で",
@@ -359,14 +359,6 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BWDlQZjAxclhDMXJCTjBNZmVPbjJLR2RfemJYY2xyYmVsYW9Xek9maFRtTWhDM1NOZ3RLajlVWjRyVnMwTTUwVXZXaDMtUE5ZRTFQdHZwRTVEY1JJQ3ZoSW9aM1drZmJReGpvbkVaSVRzU0lTajZOWmZlbmk5ZFk?oc=5",
    "published": "2026-12-24T15:47:21+09:00"
-  },
-  {
-   "cat": "mkt",
-   "label": "相場",
-   "title": "非鉄金属、高値圏で推移 先物在庫増も先行き不透明",
-   "source": "化学工業日報 電子版",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZZ0pQdThwbUtuQThCZkRLcGpzYVdOVFRvN0JWTk9pY2RKc3FVN21yRnBoOXR3bzJJckk0YnlRVVVndzRlNUtLS3lqTHFmdnVuLVFZ?oc=5",
-   "published": "2026-12-24T05:03:32+09:00"
   },
   {
    "cat": "law",
@@ -503,8 +495,7 @@
    "title": "新たな収益源「船舶解体」、世界の海運大手も参入",
    "source": "조선일보",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2dwdGtMTDBIWnJHZWtCek1RQkNvRFRZRlcwdnlZcDNhQnRwaDRpcXdISE9mQ2szU3Q5a3ZBa09FUk9uTktadUw3RFpDcmZqaERpaGZ1ZXBXV08zaWlQQl9UM2tGUmFmTWR6SGY5cWRVLXM2UzZZRm4yRkhrYzg2NQ?oc=5",
-   "published": "2026-12-14T17:00:00+09:00",
-   "dups": 1
+   "published": "2026-12-14T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -533,11 +524,10 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は",
-   "source": "Excite エキサイト",
-   "link": "https://www.excite.co.jp/news/article/cbc_article3146056/",
-   "published": "2026-12-09T19:44:00+09:00",
-   "dups": 1
+   "title": "銅高騰で狙われる水道蛇口などの“金属部品” 買い取りの現場は…愛知の金属盗は被害10億円超 5年前の7.4倍に",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DR0lUQjhQeEdVVGtBX2R2RGZnMTdZZFpOaXpPeW5xRWxDVUptdkFQYXI5cVZ2ZTIxRjFGZkZOM3k4TWtlMnIxSFJpTFNJbXZIYkd1WEwtTl9FQWpzMzRQRFdEZw?oc=5",
+   "published": "2026-12-09T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -545,6 +535,14 @@
    "title": "第2回 資源制約時代の主要国動向と日本企業が取るべき資源循環戦略",
    "source": "PwC",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnJqU3dsWENwamdjcDE1dUY0V2g3Z0NBRm04YzVIV1lVMWc3Z2xKN3BXLTNISU9hZXdCc2xMM2VHUFZMZ25aVlFLazdRd3YzeHFBWG5zQmM5RS1lWkpzVDBtVWd0d0VWLWQ4cXQtV3VENXVKczd2WXJ3THh1S1hZSVVmVTBEbmFBR1N0UHNhYlJVaGpoZVNrVXBfelFOZw?oc=5",
+   "published": "2026-12-09T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "秘密結社 鷹の爪と神奈川県とのコラボ動画を公開！CO2よりヤバいやつ！？鷹の爪団と学ぶ「フロン」の影響と家庭でできるフロン対策！",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Y2g2eTU5dXM0UWZWWjNDU3pCT2ZETDlQUVBLTTdRX29QX2NCWWQyZ3BUeFRab2VRc1R5eGo0TFNBc0RPUmVUc3ROZ2t0MFlPclBlQl9FRllYTmM0bnBRZEdSM0ZHU1FHVkFz?oc=5",
    "published": "2026-12-09T17:00:00+09:00"
   },
   {
@@ -698,6 +696,14 @@
    "title": "藤沢市のヤード問題、地上波で報道。今こそ「ヤード条例」を｜日本保守党 さとうひろかず",
    "source": "選挙ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDUlFjODVnd0JlVDFLWC1VODR5V3htQ0NXSUozZ21rVFBoTWVVLUdLdENTYUxaWXlGQjJjSzFaVGZWYWVIeGZvSURpYThMd2wwcFd4cHZkaE5XYkxId2JV?oc=5",
+   "published": "2026-11-27T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "家庭でできるフロン対策",
+   "source": "神奈川県",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QNnBrWmprYmN2dUc1OVFpR2VyR0xOTGVnY2w3dXBPQzBoTzFoZkRWRzNHX1pfX2NKWlh6ekNROU9JQTVJdTdHbktHbEhJYS12QkJkeDRhZC12cV9qM21ua0lNcw?oc=5",
    "published": "2026-11-27T17:00:00+09:00"
   },
   {
@@ -868,6 +874,14 @@
    "source": "静岡新聞DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VMVlFNFFwVV84WGZ6M1NhMkh3UVQ3QzN1dmJXMGxGUkJ6T0dUMEhQT0tERU5IV1hpeVBST2NBd0tJSE42aG1INE15UkdEdw?oc=5",
    "published": "2026-11-06T17:00:00+09:00"
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "【2026年最新調査】古物台帳を書いていない・記入漏れがある場合はどうする？「買取コージ」が過去取引・領収書・在庫・売却履歴から記帳を立て直す方法を調査",
+   "source": "アニメ！アニメ！",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pb3pBZEVFQWRFZEpUdVhEMjNXTGMtelVnTEZCS1c2V3gxb05MYlgtd1VJM2czUFFpTkhmWW05bUh6bkwzYkRFZXhBYllSRVJkY2pUVTgyYmgycy0xYnRBaEhIckpldUp0LUViTw?oc=5",
+   "published": "2026-11-05T17:00:00+09:00"
   },
   {
    "cat": "law",
@@ -2607,7 +2621,7 @@
     50539.15,
     50481.92,
     50455.94,
-    49905.36
+    49962.51
    ]
   },
   "ドル円": {
@@ -2933,7 +2947,7 @@
     7971857,
     7965164,
     7817545,
-    7867976
+    7953418
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4661,6 +4675,6 @@
    "・金20,124円（-332）、銀220.33円（-5.39）、ドル円162.53円",
    "・法規制：【日本】再資源化事業等高度化法、認定は8件止まり。簡易認定と再プラ集…（12/30）"
   ],
-  "at": "12/31 4:55"
+  "at": "12/31 6:41"
  }
 }
