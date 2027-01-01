@@ -1,5 +1,5 @@
 {
- "updated": "1/1 6:34",
+ "updated": "1/1 10:02",
  "fx": {
   "usdjpy": 162.6,
   "date": "2026-12-31"
@@ -34,9 +34,9 @@
    },
    {
     "name": "ビットコイン",
-    "value": "8,043,446",
+    "value": "8,010,721",
     "unit": "円",
-    "diff": "+1.4%"
+    "diff": "-2.8%"
    },
    {
     "name": "日経平均",
@@ -56,6 +56,15 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
+   "title": "ビットコインは2027年にどこまで回復するのか──3つの価格シナリオと5つのオンチェーン指標から読み解く【エックスウィン】",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nd0Jhb3FRLV93T0dWazJYaGVEWXFfY1dobFFMS1RvdGY5NEdLVFhQQVAzaHNxNzBjTFQxdGVZQzVGVUg5dzl0T1hnblc0WVNQRVR1TGVreDY3Mk1lMkNvVmp2c3hUUHlMWHR0WTl5bFVxLW9WVENheW1CUDZnVmM?oc=5",
+   "published": "2027-01-01T09:16:04+09:00",
+   "dups": 1
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
    "title": "ビットコイン急伸、5万1000ドル突破 ZECとDASHに脚光",
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDRWWWZzY0Uwa3V0UVdiRkFPNlFVMTJsc0l0M3U2cWctOFdPMGI4UWxqeGlpQ2tKZnpneEF0b2JnUUhsZWFSbG9LUjNwTkhheTZJRmdqSjhlVjN1TTN1NlRadjcyQzVxNDJDa1lRX1NIRHk0OEdHMERjNTE0MmRsZjl6d0p4QXppN0dkRWtGRDNiLW1tUjZQQnBQU2NRall3THQtNzhPUTZsWUYz?oc=5",
@@ -72,10 +81,10 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
-   "title": "モルガン・スタンレーはビットコイン上昇を予想も、2022年の暴落を的中させた企業は否定",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NQzJ5ZFlFNGdEckl3TVhld181ZnZOSk4zRk55N3FjcWJLV2V5am1jaEVJNnVJdHJ2ZHBGSm9EN1MzcHFodlFLbTRoR2VyNEVqTHB4b0Ftd2FsU0xNeU5FUGJsQzJobHhqRVF2a2JWRXNsSUc2eGNFR0t3?oc=5",
-   "published": "2027-01-01T00:04:01+09:00"
+   "title": "ビットコイン2027年予想は2.5万〜15万ドル｜明暗分ける3つの条件",
+   "source": "CRYPTO TIMES",
+   "link": "https://crypto-times.jp/news-bitcoin-2027-price-forecast/",
+   "published": "2027-01-01T01:00:00+09:00"
   },
   {
    "cat": "gen",
@@ -90,13 +99,13 @@
    "cat": "mkt",
    "label": "相場",
    "title": "トランプ政権が精製銅に15%の関税、1月から－銅価格はNY市場で一時18%上昇",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQzVKLTJ4RU5UeXhuOFdSenBmRW1kQ2NudlRoQnVpVG8xQktSRzFVM3hmdUZFbXVxOVlFX1kwTUs2c3E4aERXOHgyVVdqdnVDVXdDaURqS1RRX19UT2Y4dHRHUS1IcDlWWlhCMWJCaWZkb2lWYmU0?oc=5",
    "published": "2026-12-31T21:42:28+09:00"
   },
   {
-   "cat": "mkt",
-   "label": "相場",
+   "cat": "dc",
+   "label": "AI・DC",
    "title": "米銅先物、一時19%高 精製銅にトランプ関税",
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpOVpKTllSREtsZXVibEpyZm1qQTduZXRveENGUGsyalhQVmtXUVFCTFM2UEVfVkU1MDNnVDNCek9mVm1jS2RyZ0NMSjBqVHBuYTRjNV9UTzVKcWtiRm52SmpmQW9fa2VYd192ZQ?oc=5",
@@ -109,22 +118,6 @@
    "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rX0Z1Q3RLb2RZMkxPaFhGUzN5aGp4U3NFb2pNdDZhYmNNd0wzMlY0LXZqLS0wY1g4NmNQdEsyZThfVHdxY2tNbVE1azc1UWd2eThwQnVPVGFNQjBzN0xGY3VIRXJvSEtSZnc?oc=5",
    "published": "2026-12-31T12:59:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "2027年末のビットコイン価格はどうなる？有識者に予想を聞いた",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/crypto/bitcoin/price-forecast/",
-   "published": "2026-12-31T11:59:00+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "「下がったときに買え」と信じていたのに…ビットコイン、17年ぶりの2年連続下落に「衝撃」",
-   "source": "매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFc09RdVRDa09QU3R1RHB3M1QwakdITWpSTEJFcUE4X191cHVUQno1T2o1RVFTdUFTVFpFRkVqOUxFSlRBYWV4M25KdkRkNVE?oc=5",
-   "published": "2026-12-31T11:28:37+09:00"
   },
   {
    "cat": "dc",
@@ -153,10 +146,10 @@
   {
    "cat": "mkt",
    "label": "相場",
-   "title": "金地金5キロ1億円相当を匿名で市に寄付 新潟・五泉 入札で売却し事業費に",
-   "source": "テレ朝NEWS",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IcEhqZzdtNU14ZENqN2k3X3BTbFN3STlRaXRDVUMxQTlncEdIMVZaMkV2T3Z4Y3VZNWM2bENCV2JjZVBsNlp1V21HVjNFSXl1dzNKUDlmQ0VYUEp5X3VRQnZ4Zl9EcS1BcXMtaGVvNFk1Zw?oc=5",
-   "published": "2026-12-30T10:05:30+09:00"
+   "title": "金地金5キロ1億円相当を匿名で市に寄付　新潟・五泉　入札で売却し事業費に",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWFRNklGMXRkeGREYkl2SFNPSEF1ZnFEMERxQVZqbElzQ2ozYWV4TzBMNFdRaHNQM0JVMTMxa3YyMEc0OXFQZzhzUUZDeHdHSWdOWi1OVjFZbGE4a01WVURZdlZ4YnlvaTBLMnh3clRNRjZ4VHZoWkdwUDNvclpyQi0zSkE3WjI2eldKa3FNMUlMQm5FZXdKWlF30gGMAUFVX3lxTE1vR1p4a3dpQTBhY2FibHIxYTB1MTItVFhET2Vwc25fQnduZ3MzbE5KNWRoQzljNjhhdGJWQVVEbl9VOFJTa2VQTmV4Yjg2OVhGcF9XNnZhNW9QLXktdTlQX3JBMnhIR3FjYkF5Skl4MUc5UUVMejJQWHNDdHF6THNQaVBYLXltLWtxUWpJ?oc=5",
+   "published": "2026-12-30T10:05:00+09:00"
   },
   {
    "cat": "law",
@@ -890,7 +883,6 @@
  },
  "compare": {
   "dealers": [
-   "土金",
    "長澤",
    "大畑",
    "安城貿易",
@@ -905,14 +897,9 @@
     "name": "ピカ銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 2080,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1980,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -925,22 +912,17 @@
       "best": false
      }
     ],
-    "spread": 200,
-    "diff": "+100"
+    "spread": 100,
+    "diff": "-100"
    },
    {
     "group": "銅",
     "name": "並銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1970,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1920,
-      "best": false
+      "best": true
      },
      {
       "dealer": "宝源",
@@ -948,22 +930,17 @@
       "best": false
      }
     ],
-    "spread": 210,
-    "diff": "+50"
+    "spread": 160,
+    "diff": "-50"
    },
    {
     "group": "銅",
     "name": "込銅",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1960,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1875,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -971,25 +948,8 @@
       "best": false
      }
     ],
-    "spread": 90,
-    "diff": "+85"
-   },
-   {
-    "group": "銅",
-    "name": "下銅",
-    "cells": [
-     {
-      "dealer": "土金",
-      "value": 1750,
-      "best": true
-     },
-     {
-      "dealer": "宝源",
-      "value": 1660,
-      "best": false
-     }
-    ],
-    "spread": 90
+    "spread": 5,
+    "diff": "-85"
    },
    {
     "group": "電線",
@@ -1042,14 +1002,9 @@
     "name": "VA線・F線",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 900,
-      "best": true
-     },
-     {
       "dealer": "宝源",
       "value": 820,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1062,8 +1017,8 @@
       "best": false
      }
     ],
-    "spread": 125,
-    "diff": "+80"
+    "spread": 45,
+    "diff": "-80"
    },
    {
     "group": "電線",
@@ -1088,14 +1043,9 @@
     "name": "エアコンパイプ",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1080,
-      "best": true
-     },
-     {
       "dealer": "長澤",
       "value": 1055,
-      "best": false
+      "best": true
      },
      {
       "dealer": "大畑",
@@ -1108,22 +1058,17 @@
       "best": false
      }
     ],
-    "spread": 180,
-    "diff": "+25"
+    "spread": 155,
+    "diff": "-25"
    },
    {
     "group": "真鍮・砲金",
     "name": "砲金",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1830,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1800,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1131,22 +1076,17 @@
       "best": false
      }
     ],
-    "spread": 70,
-    "diff": "+30"
+    "spread": 40,
+    "diff": "-30"
    },
    {
     "group": "真鍮・砲金",
     "name": "込砲金",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1780,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1680,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1154,22 +1094,17 @@
       "best": false
      }
     ],
-    "spread": 260,
-    "diff": "+100"
+    "spread": 160,
+    "diff": "-100"
    },
    {
     "group": "真鍮・砲金",
     "name": "真鍮(上)",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 1400,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 1320,
-      "best": false
+      "best": true
      },
      {
       "dealer": "宝源",
@@ -1182,8 +1117,8 @@
       "best": false
      }
     ],
-    "spread": 160,
-    "diff": "+80"
+    "spread": 80,
+    "diff": "-80"
    },
    {
     "group": "真鍮・砲金",
@@ -1204,23 +1139,6 @@
     "diff": "0"
    },
    {
-    "group": "真鍮・砲金",
-    "name": "真鍮ダライ粉",
-    "cells": [
-     {
-      "dealer": "土金",
-      "value": 1000,
-      "best": true
-     },
-     {
-      "dealer": "長澤",
-      "value": 940,
-      "best": false
-     }
-    ],
-    "spread": 60
-   },
-   {
     "group": "アルミ",
     "name": "アルミ(上)",
     "cells": [
@@ -1228,11 +1146,6 @@
       "dealer": "長澤",
       "value": 445,
       "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 425,
-      "best": false
      },
      {
       "dealer": "宝源",
@@ -1266,14 +1179,9 @@
     "name": "アルミガラ",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 355,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 310,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1286,25 +1194,8 @@
       "best": false
      }
     ],
-    "spread": 125,
-    "diff": "+45"
-   },
-   {
-    "group": "アルミ",
-    "name": "アルミ缶(プレス)",
-    "cells": [
-     {
-      "dealer": "長澤",
-      "value": 320,
-      "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 305,
-      "best": false
-     }
-    ],
-    "spread": 15
+    "spread": 80,
+    "diff": "-45"
    },
    {
     "group": "アルミ",
@@ -1329,14 +1220,9 @@
       "dealer": "大畑",
       "value": 80,
       "best": false
-     },
-     {
-      "dealer": "土金",
-      "value": 75,
-      "best": false
      }
     ],
-    "spread": 145,
+    "spread": 140,
     "diff": "0"
    },
    {
@@ -1367,14 +1253,9 @@
     "name": "亜鉛",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 250,
-      "best": true
-     },
-     {
       "dealer": "大畑",
       "value": 240,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -1382,8 +1263,8 @@
       "best": false
      }
     ],
-    "spread": 40,
-    "diff": "+10"
+    "spread": 30,
+    "diff": "-10"
    },
    {
     "group": "亜鉛・鉛",
@@ -1393,11 +1274,6 @@
       "dealer": "大畑",
       "value": 260,
       "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 240,
-      "best": false
      },
      {
       "dealer": "長澤",
@@ -1412,23 +1288,6 @@
     ],
     "spread": 60,
     "diff": "0"
-   },
-   {
-    "group": "亜鉛・鉛",
-    "name": "鉛(下)・込鉛",
-    "cells": [
-     {
-      "dealer": "長澤",
-      "value": 140,
-      "best": true
-     },
-     {
-      "dealer": "土金",
-      "value": 100,
-      "best": false
-     }
-    ],
-    "spread": 40
    },
    {
     "group": "亜鉛・鉛",
@@ -2188,14 +2047,9 @@
     "name": "給湯器",
     "cells": [
      {
-      "dealer": "土金",
-      "value": 430,
-      "best": true
-     },
-     {
       "dealer": "安城貿易",
       "value": 420,
-      "best": false
+      "best": true
      },
      {
       "dealer": "長澤",
@@ -2213,18 +2067,13 @@
       "best": false
      }
     ],
-    "spread": 50,
-    "diff": "+10"
+    "spread": 40,
+    "diff": "-10"
    },
    {
     "group": "雑品",
     "name": "黒モーター",
     "cells": [
-     {
-      "dealer": "土金",
-      "value": 140,
-      "best": true
-     },
      {
       "dealer": "安城貿易",
       "value": 140,
@@ -2284,11 +2133,6 @@
      {
       "dealer": "安城貿易",
       "value": 130,
-      "best": false
-     },
-     {
-      "dealer": "土金",
-      "value": 110,
       "best": false
      },
      {
@@ -2356,11 +2200,6 @@
       "best": false
      },
      {
-      "dealer": "土金",
-      "value": 100,
-      "best": false
-     },
-     {
       "dealer": "大畑",
       "value": 35,
       "best": false
@@ -2385,7 +2224,7 @@
  "monthly": {
   "title": "ビットコインが1ヶ月で-16.3%",
   "paragraphs": [
-   "この1ヶ月の相場の動き。銅建値2,020,000（-0.5%）、鉄二級51,000（+0.0%）、金20,124（-0.6%）、銀220.3（-4.9%）、ドル円162.6（+0.8%）、日経平均61,060（+0.7%）、NYダウ49,521（-3.4%）、ビットコイン8,024,494（-16.3%）。",
+   "この1ヶ月の相場の動き。銅建値2,020,000（-0.5%）、鉄二級51,000（+0.0%）、金20,124（-0.6%）、銀220.3（-4.9%）、ドル円162.6（+0.8%）、日経平均61,060（+0.7%）、NYダウ49,521（-3.4%）、ビットコイン8,021,746（-16.3%）。",
    "上がったのは ドル円（+0.8%）、日経平均（+0.7%）。下がったのは ビットコイン（-16.3%）、銀（-4.9%）、NYダウ（-3.4%）。",
    "この1ヶ月の法規制の記事。【日本】再資源化事業等高度化法、認定は8件止まり。簡易認定と再プラ集約拠点の方針提示 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs（12/30）／個人情報漏洩で「買い取り店」を悩ませる古物営業法の高い壁（12/28）／【買取店の開業資格を徹底調査】買取専門店を始めるには資格が（12/28）／トレジャー・ファクトリー、坂戸市の「空き家等一般廃棄物収集運搬特別許可」を取得（12/28）／津島市、スクラップヤード条例改正案が可決（12/28）",
    "同業の価格差が大きい品目（きょう時点）。CPUセラ長方形(金足)は浜屋60,300円・ケイワイ18,900円で差41,400円、CPUセラ(上)は浜屋60,300円・大畑42,000円で差18,300円、CPU黒は浜屋24,200円・大畑15,000円で差9,200円。"
@@ -2688,7 +2527,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-10-03",
     "2026-10-04",
     "2026-10-05",
     "2026-10-06",
@@ -2781,7 +2619,6 @@
     "2027-01-01"
    ],
    "v": [
-    13338079,
     13375378,
     13643831,
     13548796,
@@ -2871,7 +2708,7 @@
     7965164,
     7817545,
     8115407,
-    8024494
+    8021746
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4599,6 +4436,6 @@
    "・金20,124円（-332）、銀220.33円（-5.39）、ドル円162.6円",
    "・法規制：【日本】再資源化事業等高度化法、認定は8件止まり。簡易認定と再プラ集…（12/30）"
   ],
-  "at": "1/1 6:34"
+  "at": "1/1 10:02"
  }
 }
