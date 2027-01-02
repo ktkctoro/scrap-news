@@ -1,5 +1,5 @@
 {
- "updated": "1/2 6:50",
+ "updated": "1/2 9:50",
  "fx": {
   "usdjpy": 162.6,
   "date": "2026-12-31"
@@ -22,21 +22,21 @@
   "rows": [
    {
     "name": "金（店頭買取）",
-    "value": "20,124",
+    "value": "20,363",
     "unit": "円/g",
-    "diff": "-332"
+    "diff": "+239"
    },
    {
     "name": "銀（店頭買取）",
-    "value": "220.33",
+    "value": "227.59",
     "unit": "円/g",
-    "diff": "-5.39"
+    "diff": "+7.26"
    },
    {
     "name": "ビットコイン",
-    "value": "7,756,083",
+    "value": "7,619,011",
     "unit": "円",
-    "diff": "-3.6%"
+    "diff": "-4.9%"
    },
    {
     "name": "日経平均",
@@ -56,10 +56,26 @@
   {
    "cat": "btc",
    "label": "ビットコイン",
+   "title": "ビットコイン回復時期、2報告が同月を指摘",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZzBoSjhWT3c0TkxfNG9lbnNNaWpuaGlTOW82QTEtbnpBaWFnSVhQcFJ5VWd4b2U1bzlaYmpEWGtYU3hMbUJUU1pyMWlIUkJyRmF4cldkWXdBVnEyNzhOeGF0VENRekxsbDlEcXEtbmhVVEpzSkE?oc=5",
+   "published": "2027-01-02T08:36:23+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
    "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
    "source": "CoinPost",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1nemU1R2tDdWJvUmZlbnlKSmNxQ2xXbFhtWHpuRUNjb1JNeXFjZW51SzB3RmtHQV9EWnozdnNpb3BGNW8?oc=5",
    "published": "2027-01-02T06:20:06+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "2027年、ビットコインが強気相場に転換する5つの条件──オンチェーンデータに現れ始めた回復の兆し【エックスウィン】",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3BrRU96dDZieV9iWlFVZTRrbUlqTUFhbDRmMkNKVnpubmZNMG9ocDhPaVhRRDRSaXRVUENhZ04tR0NaTG5LMG5BNnVFYV9HME0wN1RDRXN6MzZNTF84Tm9KNDZUTkhWODhWOTlHNmtBMHZzbzBfaWZiNXQ2MkxZbi1FTlZINEItZFBhT2R3?oc=5",
+   "published": "2027-01-02T06:07:33+09:00"
   },
   {
    "cat": "btc",
@@ -70,52 +86,28 @@
    "published": "2027-01-02T05:50:08+09:00"
   },
   {
-   "cat": "dc",
-   "label": "AI・DC",
-   "title": "AIデータセンターへの投資が拡大、変圧器やHBMの需要も急増",
-   "source": "재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zajlsa2plOVY0LXNGVWlKVmhmUU5rNTZ6ZThWQzhPWmRiTTU3cHJKbExqQzhlLUU5SEFjWnVkdE5JVVFEX214UUdtR2xBYW5vanhxcUVDRUtiUGh6M0c2S3FNVQ?oc=5",
-   "published": "2027-01-01T22:15:06+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン回復時期、2報告が同月を指摘",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZzBoSjhWT3c0TkxfNG9lbnNNaWpuaGlTOW82QTEtbnpBaWFnSVhQcFJ5VWd4b2U1bzlaYmpEWGtYU3hMbUJUU1pyMWlIUkJyRmF4cldkWXdBVnEyNzhOeGF0VENRekxsbDlEcXEtbmhVVEpzSkE?oc=5",
-   "published": "2027-01-01T17:15:24+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
-   "source": "CoinPost",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1vd2Q2d3NJU1U0WFQ2Qy1uQjd0QTFMWjJNYk1zdXVfaTJuMWxRcllyZHZlU29nZDFhRzFZNU05RjVxTlE?oc=5",
-   "published": "2027-01-01T14:00:20+09:00"
-  },
-  {
-   "cat": "btc",
-   "label": "ビットコイン",
-   "title": "ビットコイン、史上初の2年連続下落 2027年の正月相場はショート",
-   "source": "CoinPost",
-   "link": "https://coinpost.jp/?p=753899",
-   "published": "2027-01-01T13:16:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "平林金属、自動車破砕残さを再資源化へ ＲＳ玉島に樹脂選別のプラント新設",
-   "source": "山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LZmlReW85Y2xnQlZCUHJhd2x6cnM1MERTSWdlaUlyZ3hmQTRySHBHUV96NlJUVGkzVFZZcDFWRFFFY0dzY3VqRmtaX3lIV2xEX3c?oc=5",
-   "published": "2027-01-01T12:47:12+09:00"
-  },
-  {
    "cat": "law",
    "label": "法規制",
    "title": "新年特集号 廃掃法“大改正”が実現 不適正ヤードを規制",
    "source": "化学工業日報 電子版",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SdTFXNTBzbWtuREhHRVJJZ2xWZW56MVpGWjd1aTg5ejFWb3BVX0M4aHp2VlVNVHpWNDRWYUtlTGRlTG85RVVnWVR5SVNUMWVsbGhz?oc=5",
-   "published": "2027-01-01T10:28:23+09:00"
+   "published": "2027-01-02T03:09:32+09:00"
+  },
+  {
+   "cat": "btc",
+   "label": "ビットコイン",
+   "title": "ビットコイン、昨年43％下落…新年は6万〜10万ドルの見通し",
+   "source": "JKN News",
+   "link": "https://news.jkn.co.kr/editions/japanese/post/1221186",
+   "published": "2027-01-02T00:12:00+09:00"
+  },
+  {
+   "cat": "dc",
+   "label": "AI・DC",
+   "title": "AIデータセンターへの投資が拡大、変圧器やHBMの需要も急増",
+   "source": "JKN News",
+   "link": "https://news.jkn.co.kr/editions/japanese/post/1220521",
+   "published": "2027-01-01T23:15:00+09:00"
   },
   {
    "cat": "mkt",
@@ -179,8 +171,7 @@
    "title": "【日本】再資源化事業等高度化法、認定は8件止まり。簡易認定と再プラ集約拠点の方針提示 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
    "source": "Sustainable Japan",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rczkxY0JSeGFFdmJmRUd2Y2lJMERYV0sxZ1R4dHBGU1E0QmNfWDQxVkxLTWFYMXhKZkROTVBmc2xRLWdSOXZ2X29wZEs3b0pSaGRfcTRPamx3cnVmUzNGSmRWbEFJbXl1cUYteUYta21CT2VHZVZjc3d30gF_QVVfeXFMTnNIUUNRNjVXZmFjS0psOVBwem1iUHdkZ0xRNGhaNW5JMDFtSWFUdFZ0eUZPNElmdzJlWk55QTZrTUpiVWIwbjdQN2FNUmNhaDZRR2hBSXZqMFBkTzd5bHZiSng5ZS1vYnpJVVo3amsyeGxYXzhZTk1HQ0xCQmlqcw?oc=5",
-   "published": "2026-12-30T08:53:55+09:00",
-   "dups": 1
+   "published": "2026-12-30T08:53:55+09:00"
   },
   {
    "cat": "law",
@@ -262,6 +253,14 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWZGTDJmUUlBUTYwNjNzTzJ0b0RQdXp0azNRcHUxMVJpd2Z5YjdMS1RfbGpGSnhUcGlHWnJ1RXJtQTdCdzlQLV84elNTa2NJaFF4RWl4MVR4UVpqQm9saG1pQktXejNYUUxVby1GeFZEUWFobkt2emN6eFQwckJCQTRUNkg3VWRtbTk2S0tB?oc=5",
    "published": "2026-12-28T07:19:33+09:00",
    "dups": 1
+  },
+  {
+   "cat": "law",
+   "label": "法規制",
+   "title": "奥能登金属盗２倍 地震から３年、治安復興遠く １～１１月、５４件｜社会｜全国のニュース",
+   "source": "北國新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81bHhoRm04WHlhLXpHNDVSUXZ1Z2ttbngwSGo3VUVMNURPYlo4ZTFQdWs0dklCTTNsS0NTMnU2V3BwQ3V5YXowYlVwM0tLeVFWZjgtanFWQQ?oc=5",
+   "published": "2026-12-28T05:00:00+09:00"
   },
   {
    "cat": "law",
@@ -403,14 +402,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "産業廃棄物処理業許可申請・変更届",
-   "source": "札幌市",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DcFZUamxWS3NRY05Pcl83Zm1QODRCQk8xbGhpLXF0YU5WRDlFYUNJV0xpYTJWcUlTbXR4Nm1fVE9rZk9kOWZ0VjZ6ckpJT1NSSDhPZTl3?oc=5",
-   "published": "2026-12-21T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "売る前に知っておきたい！ 古本市場富田林店の買取評判と高く売るコツ",
    "source": "www.abvmucet25.co.in",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObS1aM2tHWHdMb2JjSTNNSjBNOXJud0x3c0N0OWktUU9nOG1tQzNIQzJNQ0lpVk1mUE1vcWtZVUNpSkhRMl80dU5GdU1wT1pWdk0wLVgxNkdaM3QwX1VMRXJxRDJaNVZrXzhfV3hTdXJPTHE0akYweTgybV96aTFnczRMVQ?oc=5",
@@ -455,14 +446,6 @@
    "title": "マンガ倉庫山口店は今どうなっている？2026年最新の営業状況・買取評判・閉店の噂を検証",
    "source": "abvmucet25.co.in",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMk1fWWZTaXNIWC1RbENzWVN4LU9ycjFNbHRXdW9RUzVJVElDWEp6c1dEQ2lWdy0zbHRGMTByemI4WnVxZXl5Z3M2WkliTHMwVDhwckJOY2dWUmNiMUZoclRNMVJuekxVb1B1R1NaN2QyeXM?oc=5",
-   "published": "2026-12-16T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "建築物等の解体等工事に係るアスベスト飛散防止対策について",
-   "source": "札幌市",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZDNaSEFIQ2NyNDNsRXV0dnFGOW1iRm4wbUpONkxPNmw2MVR2STd5MW84QW5QYUd5SmUtUzFRcndaamFPemEwaC05S2FaaEFkeVl1SXFn?oc=5",
    "published": "2026-12-16T17:00:00+09:00"
   },
   {
@@ -590,14 +573,6 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "【周南】使用済みパネルの適正処理へ 県太陽光パネル資源循環協議会発足",
-   "source": "新周南新聞社",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40M0FLS1BTd1VhSHJJX1YzNEtnZGdXRFZxSmlmRFRoZjJKd2lxZHN4X3Z3QjExbFpTRkYyTnJWQkZjajZOMG5PT3B1dXM5YzZ0bnBoSWUtVVhrdGVZTkdSVVgzdmtSRXRCVXFLZmI3MFIwanFRUkE?oc=5",
-   "published": "2026-12-04T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
    "title": "買取専門店「ICHIGO BIYORI」が11月に2店舗を開業 東京・板橋に「仲宿店」、横浜・南区に「横浜橋商店街店」（PR TIMES）",
    "source": "毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02MGNtaWRxR3QyNF9JV0FxdWd4cWxTRGJGNm81MDEwN3B4Qkc2Zk9HdEpSLVFnUG5sNFhoOFg4UHduek91RkpTS0JmZ2VfYWZkenhCeDdGeTlPeE82aVJPSjh6THNsSHJ6?oc=5",
@@ -622,17 +597,17 @@
   {
    "cat": "law",
    "label": "法規制",
-   "title": "「廃棄物を売る」から「資源を循環させる」へ…物流大手NXが挑む新しい収益モデル",
-   "source": "au Webポータル",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUmhZN0U4clNBZWVqU2NIOXRweGpvZi1xb0pma3hwb1lSN3BudjZycXA5ODhhSEtJNC02U0c2RHlJc0ZROFlwVVoteEFtOFRaakc5UjJZeDBXZkJPa1plMGROWkdzcVFfMDBSUnRn?oc=5",
+   "title": "スクラップヤードの保管・再生基準案 環境省が提示 屋外保管は高さ５メートルなど",
+   "source": "環境新聞オンライン",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueUFKSkxyWjBHanJCaFNJTDBZeWVNZE1TVzZpZDc0RVVVR29zSWNYMy12WjdQR3hpdnlkakduSEpHVUJza3VNVzRKNnRyZkRPOGlYUjRzYk15aDlyRkVqVFpKTkZ5bTdLTVlEMFhBMFJQSm5GWW5zNldpYw?oc=5",
    "published": "2026-12-02T17:00:00+09:00"
   },
   {
    "cat": "law",
    "label": "法規制",
-   "title": "スクラップヤードの保管・再生基準案 環境省が提示 屋外保管は高さ５メートルなど",
-   "source": "環境新聞オンライン",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueUFKSkxyWjBHanJCaFNJTDBZeWVNZE1TVzZpZDc0RVVVR29zSWNYMy12WjdQR3hpdnlkakduSEpHVUJza3VNVzRKNnRyZkRPOGlYUjRzYk15aDlyRkVqVFpKTkZ5bTdLTVlEMFhBMFJQSm5GWW5zNldpYw?oc=5",
+   "title": "「廃棄物を売る」から「資源を循環させる」へ…物流大手NXが挑む新しい収益モデル",
+   "source": "ビジネスジャーナル",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5eDBpUF9FbXNvU1RRT2NrM29CNDZRWkpwYzVkVDM2eW5jTEVxMXZLWWF1Uk81anpvbUhtVjVqVll4ZVltVi1DTVNnYnJOWjFxeEdMb1dUZVZmZVk?oc=5",
    "published": "2026-12-02T17:00:00+09:00"
   },
   {
@@ -721,14 +696,6 @@
    "title": "高品質スクラップを供給する「高度選別解体」の社会実装に向けた新法人設立、 および環境省実証事業 採択のお知らせ",
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhejZEMmZya2wtTEtCaU4wcUN4SlVneDUyTFNBOHdUWmJKZUZ4dVpEQXN3dGNWX0Y3NGMycDdjMXJxQlBGUU1LWWUwcXpxZmRWUHBlQXZCVGs5WVN2cHZ5RURpU0trVVZ5NWww?oc=5",
-   "published": "2026-11-26T17:00:00+09:00"
-  },
-  {
-   "cat": "law",
-   "label": "法規制",
-   "title": "共英製鋼、難処理廃棄物を再資源化 “エシカルスチール”ブランドに",
-   "source": "日刊工業新聞",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45MERCeHlGZGY2aXdzVVNLeG5ONGl6aThyT2FQdTcyaVNjUktjWks5eFcyLXlQUjlpV3lTdzQ4YU1EVkVUQXdmdmI2MU9fUjg4ZnJIRmFNcFI?oc=5",
    "published": "2026-11-26T17:00:00+09:00"
   },
   {
@@ -2720,7 +2687,6 @@
   },
   "ビットコイン": {
    "d": [
-    "2026-10-04",
     "2026-10-05",
     "2026-10-06",
     "2026-10-07",
@@ -2813,7 +2779,6 @@
     "2027-01-02"
    ],
    "v": [
-    13375378,
     13643831,
     13548796,
     13541623,
@@ -2903,7 +2868,7 @@
     7817545,
     8115407,
     8034437,
-    7749290
+    7621904
    ]
   },
   "基板:マザーボード（Ｃ）": {
@@ -4375,7 +4340,7 @@
     20124.0,
     20124.0,
     20124.0,
-    20124.0
+    20363.0
    ]
   },
   "銀": {
@@ -4567,7 +4532,7 @@
     220.33,
     220.33,
     220.33,
-    220.33
+    227.59
    ]
   },
   "銅建値": {
@@ -4624,9 +4589,9 @@
  "ai": {
   "lines": [
    "・銅建値2,020,000円（-10,000）、鉄二級51,000円（変わらず）",
-   "・金20,124円（-332）、銀220.33円（-5.39）、ドル円162.6円",
-   "・法規制：平林金属、自動車破砕残さを再資源化へ ＲＳ玉島に樹脂選別のプラント新…（1/1）"
+   "・金20,363円（+239）、銀227.59円（+7.26）、ドル円162.6円",
+   "・法規制：新年特集号 廃掃法“大改正”が実現 不適正ヤードを規制（1/2）"
   ],
-  "at": "1/2 6:50"
+  "at": "1/2 9:50"
  }
 }
